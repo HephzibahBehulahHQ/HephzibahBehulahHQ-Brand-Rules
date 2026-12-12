@@ -28,3 +28,11 @@ Every product Studio provides functional **language, theme, account and search**
 - **Search:** find meaningful native commands, tools or project content and focus/open actual results. Keep product account permissions and inert/locked-workspace guards in force. Do not expose a decorative search field or claim unsupported capabilities.
 
 Acceptance exercises all four controls on mobile and laptop, including translated-label geometry, preference continuity/reload, genuine account entry, executable search results and retained native work. Public navigation shortcuts must never alter a selected object in the hidden mounted Studio. Record precisely what passed and any owner-authenticated sign-in or backend capability that remains untested.
+
+## Four required interface languages
+
+Every product landing and native Studio must provide English (en), German (de), Yorùbá (yo) and Nigerian Pidgin (pcm). Do not remove Yoruba or Nigerian Pidgin when adding a new landing or a shared header. Keep the existing theme, account and search requirements.
+
+Each selection must change real common interface labels, learning instructions and navigation, remain legible on mobile and laptop, and persist across landing/Studio navigation and reload. Test all four choices; a selector that only changes its own label or the HTML language attribute is incomplete. Keep user-authored project text, engineering identifiers and quoted source editions unchanged. Disclose untranslated specialist material honestly.
+
+Reopen a previous release when any of these four languages is absent or nonfunctional. Documentation updates alone do not install translations in independent products.
