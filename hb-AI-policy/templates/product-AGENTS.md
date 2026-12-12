@@ -2,11 +2,11 @@
 
 > Adoption template: replace the bracketed fields with verified product values before adoption. Template fields are not finished product content.
 
-## Policy adoption
+## Local engineering instructions
 
-This product explicitly adopts **HB-AI-ENGINEERING-001 · v2.0** from [hb-AI-policy](https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-AI-policy), pinned to **[actual immutable commit SHA or verified release tag]**.
+This product follows its own local engineering instructions. Relevant notebook guidance may be copied here, but this product must not require access to any central standards repository to build, deploy or run.
 
-Adoption owner/date: **[owner and date]**. A link alone does not install policy globally. Follow the actual runtime instruction hierarchy and documented product constraints. Record future policy upgrades explicitly.
+Instruction owner/date: **[owner and date]**. Follow the actual runtime instruction hierarchy and documented product constraints. Record local instruction changes explicitly.
 
 ## Product scope
 
@@ -27,8 +27,8 @@ Make a useful first WIP push within five minutes of changed work, then push chan
 
 Perform routine commits, pushes, PR updates and approved deployments covered by standing permission without asking again. Respect runtime approvals and branch protections. WIP backup may include failing work; full merge/release gates must pass on their candidate SHA.
 
-Use the pinned [continuation and reporting standard](https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/main/hb-AI-policy/standards/continuation-and-reporting.md) for the five-field routine STATUS report; replace this navigation link with the same immutable revision during adoption. Record honest acceptance states and untested limitations.
+Keep one local status record identifying the goal, verified result, remaining work and actual blockers. Record honest acceptance states and untested limitations. Do not fetch a remote reporting policy.
 
 ## Adoption checklist
 
-Resolve the actual policy revision and replace every template field. Confirm scope, permissions and acceptance gates. Implement checkpoint scheduling and scoped synchronization in this product. Exercise the recovery scenarios, record receipts, then commit the adoption through the approved repository workflow. Until verified, mark the recovery mechanism NOT TESTED.
+Replace every template field with verified local product information. Confirm scope, permissions and acceptance gates. Implement checkpoint scheduling and scoped synchronization in this product. Exercise the recovery scenarios, record receipts, then commit the adoption through the approved repository workflow. Until verified, mark the recovery mechanism NOT TESTED.

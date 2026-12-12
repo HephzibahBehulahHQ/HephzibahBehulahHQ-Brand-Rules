@@ -7,20 +7,6 @@
     "repository": null,
     "legacyRepository": null
   },
-  "references": {
-    "corporateWebsiteRepository": "HephzibahBehulahHQ/HephzibahBehulahHQ.github.io",
-    "designSystemRepository": "HephzibahBehulahHQ/HephzibahBehulahHQ.github.io",
-    "divisionRepository": null,
-    "foundationPaths": {
-      "policy": "hb-AI-policy",
-      "design": "hb-design-system",
-      "canvas": "hb-canvas-and-symbols",
-      "navigation": "global-navigation",
-      "studio": "global-studio-interface",
-      "accounts": "global-accounts-and-trials",
-      "media": "global-media-and-content"
-    }
-  },
   "features": {
     "languages": [
       "en",
@@ -98,11 +84,6 @@
       "pointerVisible": false
     }
   },
-  "adoption": {
-    "immutableRevisionRequired": true,
-    "recordInProductRepository": true,
-    "sourceSnapshotManifest": "migration/source-manifest.json"
-  },
   "requirements": {
     "guestDurationMs": 240000,
     "guestStart": "studio-entry",
@@ -110,5 +91,11 @@
     "productAccountsIndependent": true,
     "studioBodyScroll": false,
     "componentDefaultZoom": 1.0
+  },
+  "guidance": {
+    "mode": "notes-only",
+    "runtimeDependency": false,
+    "remoteImports": false,
+    "localProductInstructions": true
   }
 }

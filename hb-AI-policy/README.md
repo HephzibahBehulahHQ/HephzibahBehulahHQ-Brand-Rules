@@ -9,7 +9,7 @@ Reusable engineering rules for Hephzibah Behulah products: bounded execution, ca
 
 Read [AGENTS.md](AGENTS.md), then use the [policy index](docs/policy-index.md) to select the relevant documents. [Governance](policies/governance.md) defines authority and adoption. [Checkpoint and recovery](policies/checkpoint-and-recovery.md) defines backup obligations. [Continuation and reporting](standards/continuation-and-reporting.md) defines the single current status and routine response format.
 
-Adopt through the [product AGENTS template](templates/product-AGENTS.md), recording this version and its actual immutable Git commit or release tag. A repository URL alone does not install these rules in other projects or override an agent's runtime instructions.
+Use the [product AGENTS template](templates/product-AGENTS.md) to write self-contained local instructions. Do not require a repository link, remote import or pinned central commit. Products remain independent; these notes never override actual runtime instructions.
 
 ## Ownership and history
 
