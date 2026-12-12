@@ -6,7 +6,7 @@
 
 This policy applies where a user or repository owner explicitly adopts it. System and developer instructions, runtime permissions and applicable user instructions remain authoritative. Respect branch protections and access controls. Product rules may add justified domain, legal, security or safety requirements; resolve conflicts according to the actual instruction hierarchy.
 
-Adoption records must identify the policy version and an actual immutable commit SHA or release tag resolved from this repository. Do not invent a tag, silently follow a moving branch, or present a link as a global installation. Upgrades require an explicit recorded adoption decision.
+The owner has designated this repository as a central notebook only. Copy applicable guidance into self-contained product instructions; no remote repository reference, commit pin, download or build dependency is required. Changes to product behaviour remain explicit local changes with that product’s own tests and release. Historical source snapshots preserve the earlier pinning policy for provenance only.
 
 ## Work within a bounded task
 

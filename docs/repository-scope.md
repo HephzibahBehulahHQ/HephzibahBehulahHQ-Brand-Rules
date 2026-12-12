@@ -4,7 +4,7 @@ The owner consolidated the eight brand/shared-foundation repositories into this 
 
 ## Product independence
 
-Products retain their own code, engineering definitions, tests, users, databases, server secrets, runtime services, domains and deployment workflows. Standards are adopted at reviewed immutable revisions. Do not load a mutable shared script into all products or merge their account stores. Existing product interface geometry and verified manufacturer data are not silently rewritten by a global document.
+Products retain their own code, engineering definitions, tests, users, databases, server secrets, runtime services, domains and deployment workflows. This is a central notebook only. Products implement applicable notes locally without remote imports, checkouts, mandatory pins or build dependencies. Do not load a mutable shared script into all products or merge their account stores. Existing product interface geometry and verified manufacturer data are not silently rewritten by a global document.
 
 ## Public boundary
 

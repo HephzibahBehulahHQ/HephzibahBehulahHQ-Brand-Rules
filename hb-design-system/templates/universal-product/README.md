@@ -1,6 +1,6 @@
 # Universal product configuration — consolidated edition
 
-Schema version4 records the central repository and separate folder paths. The original version3 configuration, named SPs example and guide remain byte-identical in the migration source snapshots. This is a configuration template, not an installed account backend, runtime package or product release.
+Schema version4 describes an independent product and explicitly marks this notebook as notes only. It adds no repository imports or external policy dependency. The original version3 configuration, named SPs example and guide remain byte-identical in the migration source snapshots. This is a configuration template, not an installed account backend, runtime package or product release.
 
 ## Files
 
@@ -10,7 +10,7 @@ Schema version4 records the central repository and separate folder paths. The or
 
 ## Adoption
 
-Resolve and record a real immutable central commit in the consuming product’s adoption record. The references object keeps repository identities separate from foundationPaths; do not treat a folder URL as a repository identifier. Keep the product’s schema/validator consistent with the adopted version. A legacy validator expecting version3 must be explicitly migrated and tested, not bypassed.
+Use these examples as human-readable guidance. Write the applicable requirements into the product’s own local instructions and implementation; no central commit pin, repository reference, download or build-time checkout is required. Existing products retain their own schemas and validators. Adapting this example requires a separately tested local change, never bypassing validation.
 
 Copy only needed templates/assets into the product repository. Keep its models, users, providers, secret values, tests and deployment independent. The requirements section records the owner’s mandatory interface/trial rules; it does not falsely enable an unconfigured service.
 
