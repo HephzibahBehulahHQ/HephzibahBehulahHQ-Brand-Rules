@@ -17,3 +17,14 @@ Leaving/re-entering via hashes/history retains the current mounted native work. 
 Fingerprint changed CSS, JS and imported dependencies by actual bytes. Warm an old release and navigate to the new HTML; check that old cached code cannot recreate giant logos, visible closed dialogs or mixed-layout failures. Preserve native import/export, examples, units, themes and language.
 
 Acceptance includes a genuine start-to-completion native task, short and wide screens, actual open panels/footer targets, history/draft behaviour, errors and cache-upgrade evidence. A screenshot or responsive CSS alone is not functional acceptance. See the copyable layout.css reference; adopting it still requires product-specific verification.
+
+## Required native workspace controls
+
+Every product Studio provides functional **language, theme, account and search** controls. Keep them reachable on laptop and mobile, including a locked workspace where appropriate. A compact native menu or closeable preferences panel may expose secondary controls; it must open, fit, close and return focus accessibly without hiding the device/editor.
+
+- **Language:** apply supported interface translations and preserve the choice across landing/Studio navigation and reload. Keep original project text, formula identifiers, units and source-reference language intact. State any untranslated specialist content honestly.
+- **Theme:** change real interface colours with readable active, disabled and focus states; persist the choice. Keep device signals, plotted measurements, rendered lighting and drawing-paper/project settings independent where those have native engineering meaning. Never filter a lighting simulation merely to imitate a light interface.
+- **Account:** open the existing genuine product-specific account/session flow and show its actual state. Preserve the server-authorised trial and mounted work. Do not invent a universal identity, fake sign-in or client-only access gate. A missing backend integration remains an explicit implementation gap.
+- **Search:** find meaningful native commands, tools or project content and focus/open actual results. Keep product account permissions and inert/locked-workspace guards in force. Do not expose a decorative search field or claim unsupported capabilities.
+
+Acceptance exercises all four controls on mobile and laptop, including translated-label geometry, preference continuity/reload, genuine account entry, executable search results and retained native work. Public navigation shortcuts must never alter a selected object in the hidden mounted Studio. Record precisely what passed and any owner-authenticated sign-in or backend capability that remains untested.
