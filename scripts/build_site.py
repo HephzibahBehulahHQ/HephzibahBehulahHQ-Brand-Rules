@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.parse import urlsplit,unquote,quote
 import re,html,json,sys,hashlib
 ROOT=Path(__file__).resolve().parents[1]
-SECTIONS=['hb-design-system','hb-canvas-and-symbols','hb-AI-policy','hb-elektroniker','hb-trading','hb-artificial-intelligence','hb-evangelism','hb-politics','global-navigation','global-studio-interface','global-accounts-and-trials','global-media-and-content']
+SECTIONS=['hb-design-system','hb-canvas-and-symbols','hb-AI-policy','hb-elektroniker','hb-trading','hb-artificial-intelligence','hb-evangelism','hb-politics','global-navigation','global-studio-interface','global-accounts-and-trials','global-media-and-content','global-landing-pages','design-studio']
 REPO='https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io'
 def route(path):
  p=Path(path);parts=p.with_suffix('').parts
@@ -72,7 +72,7 @@ def markdown(text,source):
 def chrome():
  nav=json.loads((ROOT/'global-navigation/navigation.config.json').read_text())
  brands=''.join('<a class="brand" title="'+b['name']+'" aria-label="'+b['name']+'" href="'+html.escape(b['url'],quote=True)+'"><span aria-hidden="true">'+b['icon']+'</span><span class="brand-name">'+b['name']+'</span></a>' for b in nav['brands'])
- head='<a class="skip" href="#content">Skip to content</a><header><a class="identity" href="/"><img width="68" height="40" src="/assets/images/hephzibah-behulah-banner.jpg" alt="Hephzibah Behulah"><span>HEPHZIBAH<br>BEHULAH</span></a><nav aria-label="Our five brands">'+brands+'</nav><a class="library-link" href="/standards/">Standards</a><button type="button" id="theme" aria-label="Change colour theme" title="Change colour theme">◐</button></header>'
+ head='<a class="skip" href="#content">Skip to content</a><header><a class="identity" href="/"><img width="68" height="40" src="/assets/images/hephzibah-behulah-banner.jpg" alt="Hephzibah Behulah"><span>HEPHZIBAH<br>BEHULAH</span></a><nav aria-label="Our five brands">'+brands+'</nav><a class="library-link" href="/#studio">Studio →</a><a class="library-link" href="/standards/">Standards</a><button type="button" id="theme" aria-label="Change colour theme" title="Change colour theme">◐</button></header>'
  foot='<footer><strong>HEPHZIBAH BEHULAH</strong><nav aria-label="Our five brands">'+brands+'</nav><nav aria-label="Contact and social links">'+''.join('<a href="'+html.escape(x['url'],quote=True)+'">'+x['name']+'</a>' for x in nav['footer'])+'</nav></footer>'
  return head,foot
 def page(title,body):
@@ -90,14 +90,27 @@ def outputs():
    result[output]=page(title,body);items.append((folder,title,route(rel)))
  cards=''.join('<li data-search="'+html.escape(folder+' '+title,quote=True)+'"><small>'+html.escape(folder)+'</small><a href="'+url+'">'+html.escape(title)+'</a></li>' for folder,title,url in items)
  result[Path('standards/index.html')]=page('Standards library','<p class="eyebrow">ONE COMPANY / FIVE CONNECTED BRANDS</p><h1>Build with a shared foundation.</h1><p class="lead">Brand standards, engineering governance and product templates. Each product keeps its independent application, accounts and deployment.</p><label for="filter">Find a standard</label><input id="filter" type="search" placeholder="Canvas, Studio, navigation, accounts…"><p id="results" role="status">'+str(len(items))+' documents</p><ul class="cards">'+cards+'</ul>')
- # Keep the corporate overview's chrome and asset fingerprints in sync too.
- head,foot=chrome();head=head.replace('<a class="skip" href="#content">Skip to content</a>','').replace('<header>','<header class="foundation-header">');foot=foot.replace('<footer>','<footer class="foundation-footer">')
- corporate=(ROOT/'index.html').read_text()
- corporate=re.sub(r'<header class="foundation-header">.*?</header>',lambda _:head,corporate,flags=re.S)
- corporate=re.sub(r'<footer class="foundation-footer">.*?</footer>',lambda _:foot,corporate,flags=re.S)
- for asset in ['company-chrome.css','standards.js']:
+ # The HQ overview is one fixed workspace. Documents open in its internal reader.
+ head,foot=chrome();head=head.replace('<a class="skip" href="#content">Skip to content</a>','').replace('<header>','<header class="foundation-header">').replace('href="/standards/"','href="#standards"');foot=foot.replace('<footer>','<footer class="foundation-footer">')
+ corporate=(ROOT/'design-studio/hq.html').read_text()
+ corporate=corporate.replace('<!--HQ_HEADER-->',head).replace('<!--HQ_FOOTER-->',foot)
+ document_index=json.dumps([{'folder':folder,'title':title,'url':url} for folder,title,url in items],ensure_ascii=False).replace('<','\\u003c')
+ corporate=corporate.replace('<!--HQ_INDEX-->',document_index)
+ for asset in ['company-chrome.css','hq-workspace.css','standards.js','hq-workspace.js']:
   digest=hashlib.sha256((ROOT/'assets'/asset).read_bytes()).hexdigest()[:16]
-  corporate=re.sub(r'/assets/'+re.escape(asset)+r'(?:\?v=[a-f0-9]+)?', '/assets/'+asset+'?v='+digest,corporate)
+  tag='<link rel="stylesheet" href="/assets/'+asset+'?v='+digest+'">' if asset.endswith('.css') else '<script defer src="/assets/'+asset+'?v='+digest+'"></script>'
+  corporate=corporate.replace('</head>',tag+'</head>')
+ # Rebuild the notebook's local reference Studio with exactly the same company chrome.
+ studio=(ROOT/'design-studio/interface.html').read_text()
+ studio_header=head.replace('id="theme"','id="studio-ui-theme"')
+ studio=studio.replace('<!--STUDIO_HEADER-->',studio_header).replace('<!--STUDIO_FOOTER-->',foot)
+ corporate=re.sub(r'<!--HB_STUDIO_START-->.*?<!--HB_STUDIO_END-->', '', corporate, flags=re.S)
+ corporate=re.sub(r'<link[^>]+href="/assets/design-studio.css[^>]+>\s*', '', corporate)
+ corporate=re.sub(r'<script[^>]+src="/assets/design-studio.js[^>]+></script>\s*', '', corporate)
+ css_hash=hashlib.sha256((ROOT/'assets/design-studio.css').read_bytes()).hexdigest()[:16]
+ js_hash=hashlib.sha256((ROOT/'assets/design-studio.js').read_bytes()).hexdigest()[:16]
+ corporate=corporate.replace('</head>','<link rel="stylesheet" href="/assets/design-studio.css?v='+css_hash+'"><script defer src="/assets/design-studio.js?v='+js_hash+'"></script></head>')
+ corporate=corporate.replace('</body>','<!--HB_STUDIO_START-->'+studio+'<!--HB_STUDIO_END--></body>')
  result[Path('index.html')]=corporate
  return result
 def build(check=False):

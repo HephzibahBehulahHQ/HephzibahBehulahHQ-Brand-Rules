@@ -19,3 +19,5 @@ exclude:
   - global-studio-interface
   - global-accounts-and-trials
   - global-media-and-content
+  - global-landing-pages
+  - design-studio

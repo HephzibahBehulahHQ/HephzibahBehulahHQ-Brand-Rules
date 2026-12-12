@@ -1,0 +1,36 @@
+# Global product landing pages
+
+Every public product must have its own useful, working landing page before its Studio. The landing teaches what the product does, lets visitors try a relevant interaction, and makes the next step clear. Each product remains independent. This folder is a notebook for engineers; no product imports this repository.
+
+## Identity and navigation
+
+Use one company header: the approved HB identity with five clickable brands beside it, in this order: ⚡ Elektroniker, 📈 Trading, 🤖 AI, ✝️ Evangelist, 🏛️ Politics. Preserve the same header and official contact/social footer across the product's public pages. Avoid duplicate bars, giant banners, clipped theme controls and inaccessible final menu entries. Keep the product name visible and place an explicit **Open Studio →** control at the right of the navigation, accessible on narrow screens too.
+
+The landing can scroll. The Studio must fit the viewport without whole-page scrolling. Hash/history navigation preserves the visitor's work. Product routes already in use stay compatible; new Studio entry uses /#studio unless the owner approved another route. Do not mix public guidance and privileged administration.
+
+## Required content
+
+- Explain the product in plain language: who it helps, the task it completes and the output the visitor can obtain. Use actual supported capabilities and correct brand placement.
+- Include one complete, relevant learning interaction. For a calculator, change inputs and display real calculated outputs; for a signal tool, change a waveform and measure it; for a lighting tool, keep scene controls and the changed scene visible together. Every displayed control works.
+- Provide a short practical lesson or challenge with feedback and multiple relevant questions where appropriate. Avoid meaningless points, invented live activity and decorative controls that do nothing.
+- Show a genuine example made in that product, with assumptions, units and model limits where these affect the result. Unavailable features are labelled honestly. An unfinished feature must not make a working product look entirely unavailable.
+- Add real full-viewport recordings where they explain the workflow better than text. Show the cursor, actual clicks, a starting state and a completed outcome. Captions and speech match the screen; playback stays in its own card. Provide downloads only for media actually available and approved for reuse.
+- End with a clear path to the Studio, an appropriate example and concise help. Do not turn the landing into a duplicate product catalogue, film directory or internal changelog.
+
+## Interaction and performance
+
+Keep preview and controls together on laptops and phones. A visitor must see the effect of an adjustment without scrolling back up. Use accessible drawers or compact internal panels where space is limited. Keep essential controls visible, with labelled inputs, keyboard operation, touch targets, visible focus and meaningful status feedback. Honour reduced motion. Do not autoplay audio.
+
+Use the approved sci-fi identity through deliberate typography, contrast, restrained accents and genuine product visuals. No stock imagery pretending to be the product, fake dashboards, unsupported AI claims or generic filler. A static picture must not masquerade as an interactive tool. Bundle practical assets locally and fingerprint changed files.
+
+## Accounts and privacy
+
+The educational landing is free to explore. Product account identity belongs to that product's Studio. Production product trials use the server-authorised 240-second Studio-entry contract in global-accounts-and-trials; an introductory landing must not spend that trial. Never invent authentication, a universal account or client-only access control.
+
+The HQ design notebook's theme Studio is a public, local reference editor, not a separately registered product. It contains no customer accounts, privileged actions or paid capabilities. It therefore does not pretend to implement a product sign-in/trial service. Product adoption of its exported theme does not waive that product's real account requirements.
+
+## Release acceptance
+
+Exercise a real task on phone and laptop, including short and wide screens, landscape, touch and keyboard. Verify every menu and CTA, the completed interaction's numerical or visual result, retained drafts across navigation, media playback/downloads, contrast and focus. Check document overflow, final sidebar controls, old-cache upgrades and console/network errors. Merge only the verified candidate and confirm the actual live page. A screenshot or a green build alone is insufficient.
+
+See the global-navigation, global-studio-interface, global-accounts-and-trials and global-media-and-content folders for the detailed companion notes. Use the [design Studio](https://hephzibahbehulahhq.hephzibahbehulah.com/#studio) to test a palette before implementation.

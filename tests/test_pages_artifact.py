@@ -8,7 +8,7 @@ class PublicationBoundary(unittest.TestCase):
   with tempfile.TemporaryDirectory() as temp:
    target=Path(temp)/'public';staging.stage(target)
    self.assertEqual({p.name for p in target.iterdir()},{'standards','assets','index.html','CNAME'})
-   self.assertEqual(len(list(target.rglob('*.html'))),47)
+   self.assertEqual(len(list(target.rglob('*.html'))),len(list((ROOT/'standards').rglob('index.html')))+1)
    self.assertEqual((target/'CNAME').read_bytes(),(ROOT/'CNAME').read_bytes())
    self.assertFalse(any(p.name in ('AGENTS.md','source-manifest.json') for p in target.rglob('*')))
  def test_refuses_source_tree_destination(self):
