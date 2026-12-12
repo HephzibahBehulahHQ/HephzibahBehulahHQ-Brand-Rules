@@ -1,22 +1,15 @@
-# Corporate repository scope
+# Repository scope and authority
 
-## Canonical responsibility
+The owner consolidated the eight brand/shared-foundation repositories into this repository on 12 December 2026. It now owns their named folders and the cross-product navigation, Studio, account and media contracts. This explicitly supersedes the former corporate-only repository boundary.
 
-`HephzibahBehulahHQ.github.io` is the public gateway for Hephzibah Behulah and its five divisions: Elektroniker, Trading, Artificial Intelligence, Evangelism and Politics. It may present the company, link to the organization and divisions, and document public corporate information.
+## Product independence
 
-## Ownership map
+Products retain their own code, engineering definitions, tests, users, databases, server secrets, runtime services, domains and deployment workflows. Standards are adopted at reviewed immutable revisions. Do not load a mutable shared script into all products or merge their account stores. Existing product interface geometry and verified manufacturer data are not silently rewritten by a global document.
 
-| Topic | Canonical repository |
-| --- | --- |
-| AI-agent governance, security, testing and collaboration | [hb-AI-policy](https://github.com/HephzibahBehulahHQ/hb-AI-policy) |
-| Visual tokens, approved assets and reusable components | [hb-design-system](https://github.com/HephzibahBehulahHQ/hb-design-system) |
-| Division mission and domain guidance | The matching `hb-*` division repository |
-| Product source, tests, deployment and product-specific rules | The matching product repository |
+## Public boundary
 
-## Non-goals
+The corporate overview and generated standards are public. Source snapshots contain only the owner's authorised shared standards, never product/customer data. Credentials, operational incidents, account lists and private archives do not belong here. Only generated standards pages and approved website files are deployed.
 
-Do not place product code, credentials, backend configuration, engineering specifications, financial advice, political research, Bible content, or operational AI policy here. Link to the responsible repository instead.
+## Current versus historical material
 
-## Public-content safeguards
-
-Keep claims current, attributable where needed and clear about whether a product is planned, available or verified. Preserve approved identity assets and the existing corporate visual presentation.
+Root README.md and global-* contracts describe current ownership and explicit cross-product requirements. Imported policy/domain standards remain applicable within that scope. migration/source-snapshots/ is an immutable record, not an instruction override or deployed website. Retire upstream repositories only after the recorded migration and preservation checks.

@@ -1,0 +1,21 @@
+# Keep the existing branch-based GitHub Pages publisher and CNAME.
+# Publish the corporate overview and generated standards, not source snapshots.
+exclude:
+  - migration
+  - scripts
+  - tests
+  - AGENTS.md
+  - README.md
+  - docs
+  - hb-design-system
+  - hb-canvas-and-symbols
+  - hb-AI-policy
+  - hb-elektroniker
+  - hb-trading
+  - hb-artificial-intelligence
+  - hb-evangelism
+  - hb-politics
+  - global-navigation
+  - global-studio-interface
+  - global-accounts-and-trials
+  - global-media-and-content

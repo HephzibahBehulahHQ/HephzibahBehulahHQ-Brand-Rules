@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light"><title>Global Adigun BOT — Floating AI Copilot Component Standard | HB Global Foundations</title><link rel="stylesheet" href="/assets/standards.css?v=4e9289929a6e726d"><script defer src="/assets/standards.js?v=b3ed688a4b4ce10b"></script></head><body><a class="skip" href="#content">Skip to content</a><header><a class="identity" href="/"><img width="68" height="40" src="/assets/images/hephzibah-behulah-banner.jpg" alt="Hephzibah Behulah"><span>HEPHZIBAH<br>BEHULAH</span></a><nav aria-label="Our five brands"><a class="brand" title="Elektroniker" aria-label="Elektroniker" href="https://hephzibahbehulah.com/products?brand=Elektroniker"><span aria-hidden="true">⚡</span><span class="brand-name">Elektroniker</span></a><a class="brand" title="Trading" aria-label="Trading" href="https://hephzibahbehulah.com/products?brand=Trading"><span aria-hidden="true">📈</span><span class="brand-name">Trading</span></a><a class="brand" title="AI" aria-label="AI" href="https://hephzibahbehulah.com/products?brand=AI"><span aria-hidden="true">🤖</span><span class="brand-name">AI</span></a><a class="brand" title="Evangelist" aria-label="Evangelist" href="https://hephzibahbehulah.com/products?brand=Evangelist"><span aria-hidden="true">✝️</span><span class="brand-name">Evangelist</span></a><a class="brand" title="Politics" aria-label="Politics" href="https://hephzibahbehulah.com/products?brand=Politics"><span aria-hidden="true">🏛️</span><span class="brand-name">Politics</span></a></nav><a class="library-link" href="/standards/">Standards</a><button type="button" id="theme" aria-label="Change colour theme" title="Change colour theme">◐</button></header><main id="content"><p class="eyebrow">GLOBAL FOUNDATIONS / hb-design-system</p><p><a href="/standards/">All standards</a> · <a href="https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/main/hb-design-system/components/AdigunBot/platform-integration-and-verification.md">View source</a></p><h1>Global Adigun BOT — Floating AI Copilot Component Standard</h1><article><p><strong>Standard ID:</strong> HB-UI-ADIGUNBOT-001   <strong>Version:</strong> 1.1   <strong>Scope:</strong> Reusable Adigun BOT component requirements for Hephzibah Behulah products.   <strong>Status:</strong> Mandatory design-system component standard.</p>
+<p>The global AI-agent policy in <a href="https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-AI-policy">hb-AI-policy</a> governs agent operation, security and approvals. These documents govern the reusable component and product-integration contract.</p>
+<h3 id="18-cloudflare-and-supabase-integration">18. CLOUDFLARE AND SUPABASE INTEGRATION</h3>
+<p>The owner authorizes development and configuration of the Adigun BOT integration with the existing Cloudflare and Supabase infrastructure, subject to actual connector access, security controls and the approval boundaries below.</p>
+<h4 id="cloudflare">Cloudflare</h4>
+<p>Where Cloudflare is part of the application architecture:</p>
+<ul>
+<li>Preserve the existing deployment architecture.</li>
+<li>Use appropriate server-side functions or Workers for AI requests where supported.</li>
+<li>Keep provider credentials server-side.</li>
+<li>Apply appropriate request validation and rate limiting.</li>
+<li>Preserve existing environment separation.</li>
+<li>Avoid exposing privileged credentials to browser code.</li>
+<li>Validate deployment compatibility before publishing.</li>
+</ul>
+<h4 id="supabase">Supabase</h4>
+<p>Where Supabase is already used:</p>
+<ul>
+<li>Integrate authenticated user preferences.</li>
+<li>Apply Row Level Security.</li>
+<li>Use safe migrations.</li>
+<li>Maintain owner-scoped project data.</li>
+<li>Reuse existing authentication sessions.</li>
+<li>Validate permission boundaries.</li>
+<li>Avoid unnecessary database duplication.</li>
+</ul>
+<h4 id="authorization-boundaries">Authorization boundaries</h4>
+<p>Approval to develop and integrate these services does not authorize:</p>
+<ul>
+<li>Publishing credentials.</li>
+<li>Disabling authentication or security policies.</li>
+<li>Deleting production data.</li>
+<li>Unreviewed destructive migrations.</li>
+<li>Unapproved paid resource provisioning.</li>
+<li>Changing billing plans.</li>
+<li>Unrestricted production deployment.</li>
+</ul>
+<p>Use the existing authorized project environments and report any required additional access.</p>
+<h3 id="19-required-tests">19. REQUIRED TESTS</h3>
+<p>Implement automated tests where technically feasible, plus documented manual verification for interaction behavior.</p>
+<h4 id="window-interaction-tests">Window interaction tests</h4>
+<ol>
+<li>Open the BOT from its launcher.</li>
+<li>Drag the window to another location.</li>
+<li>Reload and verify restored position.</li>
+<li>Resize the window.</li>
+<li>Reload and verify restored dimensions.</li>
+<li>Minimize and restore.</li>
+<li>Maximize and restore.</li>
+<li>Close and reopen.</li>
+<li>Confirm no duplicate windows appear.</li>
+<li>Confirm the underlying canvas remains interactive outside the BOT.</li>
+</ol>
+<h4 id="persistence-tests">Persistence tests</h4>
+<ol>
+<li>Guest preferences survive reload.</li>
+<li>Authenticated preferences persist correctly.</li>
+<li>One user&#x27;s preferences cannot be accessed by another user.</li>
+<li>Small viewport restoration clamps invalid desktop coordinates.</li>
+<li>Offline preference synchronization fails gracefully.</li>
+</ol>
+<h4 id="ai-behavior-tests">AI behavior tests</h4>
+<ol>
+<li>New suggestions do not force the window open.</li>
+<li>Notification badges update correctly.</li>
+<li>Sending a message reaches the actual configured AI backend.</li>
+<li>AI errors are handled without breaking the window.</li>
+<li>Consequential AI workspace actions require appropriate confirmation.</li>
+<li>Minimizing preserves an active conversation.</li>
+</ol>
+<h4 id="accessibility-tests">Accessibility tests</h4>
+<ol>
+<li>Keyboard-only open, navigate, minimize, close and reopen.</li>
+<li>Accessible window movement and resizing.</li>
+<li>Screen-reader labels and status announcements.</li>
+<li>Correct focus restoration.</li>
+<li>Reduced-motion behavior.</li>
+</ol>
+<h4 id="responsive-tests">Responsive tests</h4>
+<ol>
+<li>Desktop viewport.</li>
+<li>Tablet viewport.</li>
+<li>Mobile viewport.</li>
+<li>Mobile keyboard and orientation changes.</li>
+</ol>
+<h4 id="regression-tests">Regression tests</h4>
+<ol>
+<li>Existing canvas tools still work.</li>
+<li>Existing project saving still works.</li>
+<li>Existing AI tools still work.</li>
+<li>No unintended layout overflow.</li>
+<li>No critical browser-console errors.</li>
+</ol>
+<p>Record actual test outcomes. Do not claim tests passed if they were not executed.</p>
+<h3 id="20-documentation">20. DOCUMENTATION</h3>
+<p>Update the product&#x27;s <code>docs/HELP.md</code>.</p>
+<p>Add a Table of Contents entry:</p>
+<p><strong>Using the Adigun BOT Floating Window</strong></p>
+<p>Document:</p>
+<ul>
+<li>How to open the BOT.</li>
+<li>How to drag the window.</li>
+<li>How to resize it.</li>
+<li>How to minimize.</li>
+<li>How to maximize.</li>
+<li>How to restore.</li>
+<li>How to close.</li>
+<li>How to reopen.</li>
+<li>How notifications work.</li>
+<li>How position and size are remembered.</li>
+<li>How mobile behavior differs.</li>
+<li>How to use keyboard controls.</li>
+<li>How to clear chat history.</li>
+<li>What happens when the AI service is unavailable.</li>
+</ul>
+<p>Where supported, provide localized help content.</p>
+<h3 id="21-deliverables">21. DELIVERABLES</h3>
+<p>The agent must deliver:</p>
+<ol>
+<li>A reusable global floating Adigun BOT component.</li>
+<li>Working drag-and-drop positioning.</li>
+<li>Working resize controls.</li>
+<li>Working minimize, maximize, restore and close actions.</li>
+<li>Reliable launcher and unread-message behavior.</li>
+<li>Local preference persistence.</li>
+<li>Authenticated preference persistence where Supabase is configured.</li>
+<li>Nonintrusive proactive AI notifications.</li>
+<li>Existing functional AI chat and product-context integration.</li>
+<li>Accessibility and mobile support.</li>
+<li>Automated and documented manual tests.</li>
+<li>Updated help documentation.</li>
+<li>Integration instructions for other Hephzibah Behulah products.</li>
+<li>A concise report of actual changes, tests and remaining limitations.</li>
+</ol>
+<h3 id="22-implementation-order">22. IMPLEMENTATION ORDER</h3>
+<p>Implement progressively:</p>
+<p><strong>Phase 1 — Audit:</strong> Inspect the existing BOT, product UI, design system and AI backend.</p>
+<p><strong>Phase 2 — Shared component:</strong> Implement the floating non-modal window and launcher.</p>
+<p><strong>Phase 3 — Window management:</strong> Add dragging, resizing, minimizing, maximizing, restoring and closing.</p>
+<p><strong>Phase 4 — Persistence:</strong> Add local preferences and authenticated Supabase synchronization where applicable.</p>
+<p><strong>Phase 5 — AI integration:</strong> Preserve existing conversations, tool calls, context and proactive suggestions.</p>
+<p><strong>Phase 6 — Accessibility and responsive design:</strong> Complete keyboard, screen-reader, touch and mobile behavior.</p>
+<p><strong>Phase 7 — Verification:</strong> Run functional, regression, security and accessibility tests.</p>
+<p><strong>Phase 8 — Documentation and rollout:</strong> Update help documentation, prepare integration guidance and deploy only through the authorized workflow.</p>
+<p>Do not replace working functionality unnecessarily.</p>
+<p>Do not claim completion based only on the visual appearance of the window.</p>
+<h3 id="23-final-agent-directive">23. FINAL AGENT DIRECTIVE</h3>
+<p>Implement the Adigun BOT as a reusable, production-oriented floating AI copilot across the Hephzibah Behulah ecosystem.</p>
+<p>Preserve the existing AI capabilities.</p>
+<p>Make the workspace interactive while the BOT is open.</p>
+<p>Provide reliable window controls and state persistence.</p>
+<p>Follow corporate branding and four-language requirements.</p>
+<p>Integrate Cloudflare and Supabase securely where applicable.</p>
+<p>Test actual behavior.</p>
+<p>Use isolated Git branches and preserve existing work.</p>
+<p>Report only verified results.</p>
+<p><strong>Adigun BOT must behave like a professional floating engineering assistant, not a blocking chatbot modal or decorative AI button.</strong></p></article></main><footer><strong>HEPHZIBAH BEHULAH</strong><nav aria-label="Our five brands"><a class="brand" title="Elektroniker" aria-label="Elektroniker" href="https://hephzibahbehulah.com/products?brand=Elektroniker"><span aria-hidden="true">⚡</span><span class="brand-name">Elektroniker</span></a><a class="brand" title="Trading" aria-label="Trading" href="https://hephzibahbehulah.com/products?brand=Trading"><span aria-hidden="true">📈</span><span class="brand-name">Trading</span></a><a class="brand" title="AI" aria-label="AI" href="https://hephzibahbehulah.com/products?brand=AI"><span aria-hidden="true">🤖</span><span class="brand-name">AI</span></a><a class="brand" title="Evangelist" aria-label="Evangelist" href="https://hephzibahbehulah.com/products?brand=Evangelist"><span aria-hidden="true">✝️</span><span class="brand-name">Evangelist</span></a><a class="brand" title="Politics" aria-label="Politics" href="https://hephzibahbehulah.com/products?brand=Politics"><span aria-hidden="true">🏛️</span><span class="brand-name">Politics</span></a></nav><nav aria-label="Contact and social links"><a href="https://hephzibahbehulah.com/about">About</a><a href="https://hephzibahbehulah.com/contact">Contact</a><a href="https://hephzibahbehulah.com/">Website</a><a href="https://github.com/HephzibahBehulah">GitHub</a><a href="https://www.facebook.com/Hephzibahbehulah/">Facebook</a><a href="https://x.com/HephzibaBehulah">X</a><a href="https://www.instagram.com/hephzibahbehulah/">Instagram</a><a href="https://www.tiktok.com/@hephzibahbhehulah">TikTok</a><a href="https://www.linkedin.com/in/isaacoluwoleadigun/">LinkedIn</a></nav></footer></body></html>

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "canonicalRepository": "HephzibahBehulahHQ/HephzibahBehulahHQ.github.io",
+  "references": {
+    "hb-design-system": {
+      "folder": "hb-design-system",
+      "browse": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-design-system",
+      "snapshot": "migration/source-snapshots/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416"
+    },
+    "hb-canvas-and-symbols": {
+      "folder": "hb-canvas-and-symbols",
+      "browse": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-canvas-and-symbols",
+      "snapshot": "migration/source-snapshots/hb-canvas-and-symbols",
+      "sourceCommit": "12acae29e1772c12cde80635d18777141cbecb28"
+    },
+    "hb-AI-policy": {
+      "folder": "hb-AI-policy",
+      "browse": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-AI-policy",
+      "snapshot": "migration/source-snapshots/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e"
+    },
+    "hb-elektroniker": {
+      "folder": "hb-elektroniker",
+      "browse": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-elektroniker",
+      "snapshot": "migration/source-snapshots/hb-elektroniker",
+      "sourceCommit": "1daeed88df067a235b33516fb4cce111350ab80c"
+    },
+    "hb-trading": {
+      "folder": "hb-trading",
+      "browse": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-trading",
+      "snapshot": "migration/source-snapshots/hb-trading",
+      "sourceCommit": "65b28cfc20925494b056321d57955e304eb09ac7"
+    },
+    "hb-artificial-intelligence": {
+      "folder": "hb-artificial-intelligence",
+      "browse": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-artificial-intelligence",
+      "snapshot": "migration/source-snapshots/hb-artificial-intelligence",
+      "sourceCommit": "4d4eb7e9108f88f6a406cec52e3e9a551eb09bdd"
+    },
+    "hb-evangelism": {
+      "folder": "hb-evangelism",
+      "browse": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-evangelism",
+      "snapshot": "migration/source-snapshots/hb-evangelism",
+      "sourceCommit": "239352d924e27af6e8318afba65985e6a67b964a"
+    },
+    "hb-politics": {
+      "folder": "hb-politics",
+      "browse": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-politics",
+      "snapshot": "migration/source-snapshots/hb-politics",
+      "sourceCommit": "3fb28f5f7f3c7ccd0ad7e6fd90b9cf00659b744c"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+/* Copy/adapt inside each product; preserve approved native geometry. */
+html.studio-mode, html.studio-mode body { height:100%; margin:0; overflow:hidden; }
+html.studio-mode body { height:100vh; height:100dvh; display:grid; grid-template-rows:auto minmax(0,1fr) auto; }
+.studio-workarea { min-height:0; min-width:0; overflow:hidden; position:relative; }
+.studio-internal-panel { min-height:0; min-width:0; max-height:100%; overflow:auto; overscroll-behavior:contain; }
+.studio-hud { pointer-events:none; }
+.studio-hud :is(button,input,select,a,[tabindex]) { pointer-events:auto; }
+.studio-company-logo { width:68px; height:40px; object-fit:contain; flex:none; }
+[hidden] { display:none !important; }
+@supports (padding: env(safe-area-inset-bottom)) { .studio-footer { padding-bottom:env(safe-area-inset-bottom); } }

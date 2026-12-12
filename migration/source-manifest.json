@@ -1,0 +1,588 @@
+{
+  "version": 1,
+  "kind": "Complete tracked-file snapshots, not a Git history export",
+  "sources": [
+    {
+      "name": "hb-design-system",
+      "sha": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "tree": "e75650d8f4ed6e11568ea8c0f4e4fc26f455c35b"
+    },
+    {
+      "name": "hb-canvas-and-symbols",
+      "sha": "12acae29e1772c12cde80635d18777141cbecb28",
+      "tree": "d7edff4bc4d98a6573f89368bd613654b16b607a"
+    },
+    {
+      "name": "hb-AI-policy",
+      "sha": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "tree": "8f3dd590a34ddaa14006866a5f54bffbff1ffd89"
+    },
+    {
+      "name": "hb-elektroniker",
+      "sha": "1daeed88df067a235b33516fb4cce111350ab80c",
+      "tree": "c0cfe8ffb733e8e6a32389bec1aaed98027e7a87"
+    },
+    {
+      "name": "hb-trading",
+      "sha": "65b28cfc20925494b056321d57955e304eb09ac7",
+      "tree": "f5dd82291e9d75ab314c9345c905af6f6097781f"
+    },
+    {
+      "name": "hb-artificial-intelligence",
+      "sha": "4d4eb7e9108f88f6a406cec52e3e9a551eb09bdd",
+      "tree": "9fd5dd6cc3165eae8f4f22bf4a76bdc9d4c4e6b5"
+    },
+    {
+      "name": "hb-evangelism",
+      "sha": "239352d924e27af6e8318afba65985e6a67b964a",
+      "tree": "6c1cb81311e05b1272628dd9970c300aa3faf64d"
+    },
+    {
+      "name": "hb-politics",
+      "sha": "3fb28f5f7f3c7ccd0ad7e6fd90b9cf00659b744c",
+      "tree": "aae111faf884849bb0b7e359a1268b6159076e23"
+    }
+  ],
+  "files": [
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "components/AdigunBot/AGENTS.md",
+      "sourceBlob": "66acb38455aafef434145378c071375d8c4122e9",
+      "bytes": 695,
+      "sha256": "bdee1a0975606b5cc3af9a7b20d23d7c4dd85e51a3d7b68ba3ffb378311d80df",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/components/AdigunBot/AGENTS.md",
+      "activePath": "hb-design-system/components/AdigunBot/AGENTS.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "components/AdigunBot/README.md",
+      "sourceBlob": "123a5ce3aab751afafc1871be313ab7c7c9414a1",
+      "bytes": 903,
+      "sha256": "430eb296f401a816ac81271fa5c965d7599277615319076ec33350a792f3a909",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/components/AdigunBot/README.md",
+      "activePath": "hb-design-system/components/AdigunBot/README.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "components/AdigunBot/floating-window.md",
+      "sourceBlob": "ac82cca8df1c131a2d58399f1ba584e79a5995a1",
+      "bytes": 23352,
+      "sha256": "392519cab0325617342cadfd49c092dad1dfc0f6134eb23a398923d3f227135e",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/components/AdigunBot/floating-window.md",
+      "activePath": "hb-design-system/components/AdigunBot/floating-window.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "components/AdigunBot/live-copilot.md",
+      "sourceBlob": "718938032aa07257c5571849aa92d8dc99e1cdb4",
+      "bytes": 17334,
+      "sha256": "5ea44bd47f6c2442583d89fb4c141238e20040b56f18e2490233b3e993594734",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/components/AdigunBot/live-copilot.md",
+      "activePath": "hb-design-system/components/AdigunBot/live-copilot.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "components/AdigunBot/platform-integration-and-verification.md",
+      "sourceBlob": "1da56aacb89b226187e620d4c0dbde2a2d8bb23b",
+      "bytes": 6848,
+      "sha256": "420a70d1e796eea998caf83a6c8c9859b120a73246280000d25c8d4a7b043c62",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/components/AdigunBot/platform-integration-and-verification.md",
+      "activePath": "hb-design-system/components/AdigunBot/platform-integration-and-verification.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "components/AdigunBot/security-and-assurance.md",
+      "sourceBlob": "0f1b7a433527acda9290d2a0f0ff2c6a1c9f61c6",
+      "bytes": 8450,
+      "sha256": "176016ec1bcbe6d95e3b6e67923a2af94ced0bfc370c20bfc9fda49e5818476b",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/components/AdigunBot/security-and-assurance.md",
+      "activePath": "hb-design-system/components/AdigunBot/security-and-assurance.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "docs/brand-and-product-naming.md",
+      "sourceBlob": "dd4e9f64cc6ce2d517e0ef837302a0240da93e08",
+      "bytes": 2682,
+      "sha256": "63fc6e9140041123974bc5dc6eb4349baea1a0b165fd6a2b4a5f1f58836598e6",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/docs/brand-and-product-naming.md",
+      "activePath": "hb-design-system/docs/brand-and-product-naming.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "templates/universal-product/README.md",
+      "sourceBlob": "f87d658e6d962864d8fa6639ab7d4d0b7be63be1",
+      "bytes": 4066,
+      "sha256": "5c62153018b3641b42faaaad721ff5a78c65cdf21f02bf3eab68c4db9c7dc486",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/templates/universal-product/README.md",
+      "activePath": "hb-design-system/templates/universal-product/README.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "templates/universal-product/examples/adigun-sps.config.json",
+      "sourceBlob": "ef3110f703ef4ea1ec6a729a48a0c0496e12446b",
+      "bytes": 1924,
+      "sha256": "9dfadfd148165903c041c3714d03c2921c65dc580821ddcc4cd97f256c493b23",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/templates/universal-product/examples/adigun-sps.config.json",
+      "activePath": "hb-design-system/templates/universal-product/examples/adigun-sps.config.json"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "templates/universal-product/product.config.json",
+      "sourceBlob": "e86f6f5511b87bcf24b88ca9ef21ba374d0deedd",
+      "bytes": 2156,
+      "sha256": "7de41a8f3b6f02e12abadc9e4de5f2390da33bb0c3629cad133fb57479b11aed",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/templates/universal-product/product.config.json",
+      "activePath": "hb-design-system/templates/universal-product/product.config.json"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "templates/universal-product/public-showcase.schema.json",
+      "sourceBlob": "4e46ed594e2394a4da00f5f5de09c7a56113cdf9",
+      "bytes": 7819,
+      "sha256": "cf47e4db6d5688d93c9c4f2018dc3a07f42cd30bd5ed88822d4c0584edd388d7",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/templates/universal-product/public-showcase.schema.json",
+      "activePath": "hb-design-system/templates/universal-product/public-showcase.schema.json"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "tokens/brands.json",
+      "sourceBlob": "bf6c78e260a5afc166ef1a77cf595d020a2f09fb",
+      "bytes": 587,
+      "sha256": "c292f85d35094634218ead0bdc8ad6f0699a46faa1e9296c847a9abff9651e54",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/tokens/brands.json",
+      "activePath": "hb-design-system/tokens/brands.json"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "tokens/corporate.json",
+      "sourceBlob": "d64e6569331d01fad4c60204544c572107b678e8",
+      "bytes": 256,
+      "sha256": "e2c41116940e08c5c878666c3ae5f7a4b1267c95158db9f48e5ecd0d199f2c84",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/tokens/corporate.json",
+      "activePath": "hb-design-system/tokens/corporate.json"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-canvas-and-symbols",
+      "sourceCommit": "12acae29e1772c12cde80635d18777141cbecb28",
+      "sourcePath": "adigun bot copilot.md",
+      "sourceBlob": "57e80f90e3ad268b41f7480aeba0ed4f196d1e09",
+      "bytes": 10849,
+      "sha256": "3fe27c5e87b45f9d32958301ee67bf60aaa80472981691295e37bcc02ea18af2",
+      "snapshotPath": "migration/source-snapshots/hb-canvas-and-symbols/adigun bot copilot.md",
+      "activePath": "hb-canvas-and-symbols/adigun bot copilot.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-canvas-and-symbols",
+      "sourceCommit": "12acae29e1772c12cde80635d18777141cbecb28",
+      "sourcePath": "cleanup prompt.md",
+      "sourceBlob": "53ae104063bdec3e444ef629281099769484f278",
+      "bytes": 1676,
+      "sha256": "b280ef93687b3e565cb02f8ffdf316d141d0299bb71c4e57b6f7aca2d1a0ce06",
+      "snapshotPath": "migration/source-snapshots/hb-canvas-and-symbols/cleanup prompt.md",
+      "activePath": "hb-canvas-and-symbols/cleanup prompt.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-canvas-and-symbols",
+      "sourceCommit": "12acae29e1772c12cde80635d18777141cbecb28",
+      "sourcePath": "elect canvas sheet prompt.md.md",
+      "sourceBlob": "6fda23d3b5621f3a01a1478526e8a88ac4de8376",
+      "bytes": 18998,
+      "sha256": "df7cd0a0f32b5fb74f9ff6fcebb45c114f9178feab174c1d5cb0a076abe09677",
+      "snapshotPath": "migration/source-snapshots/hb-canvas-and-symbols/elect canvas sheet prompt.md.md",
+      "activePath": "hb-canvas-and-symbols/elect canvas sheet prompt.md.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-canvas-and-symbols",
+      "sourceCommit": "12acae29e1772c12cde80635d18777141cbecb28",
+      "sourcePath": "how component should connect.md",
+      "sourceBlob": "36eb097ee00e9474877c197358c64bce15c23aa9",
+      "bytes": 464,
+      "sha256": "09c061995a7115eb33461b2ebaeeb8f87083b0a58a5adf92c258477e7783558d",
+      "snapshotPath": "migration/source-snapshots/hb-canvas-and-symbols/how component should connect.md",
+      "activePath": "hb-canvas-and-symbols/how component should connect.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-canvas-and-symbols",
+      "sourceCommit": "12acae29e1772c12cde80635d18777141cbecb28",
+      "sourcePath": "mouse click and canvas feature.md",
+      "sourceBlob": "45fb095c849211095b187703e93ab74ff99a3d03",
+      "bytes": 43024,
+      "sha256": "edb00dada8d7528f6db5660c9b3d32b833f3af29789264c0cb08e57fcffc15a4",
+      "snapshotPath": "migration/source-snapshots/hb-canvas-and-symbols/mouse click and canvas feature.md",
+      "activePath": "hb-canvas-and-symbols/mouse click and canvas feature.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-canvas-and-symbols",
+      "sourceCommit": "12acae29e1772c12cde80635d18777141cbecb28",
+      "sourcePath": "wide canvas and big components rules.md",
+      "sourceBlob": "9c2c0ced12ccbdf2706a9b6465539d2e19c009c7",
+      "bytes": 4117,
+      "sha256": "2bc121dcccec5beca68b8452ff6ca906bf6e47c644bab9a74780aba91bbfa753",
+      "snapshotPath": "migration/source-snapshots/hb-canvas-and-symbols/wide canvas and big components rules.md",
+      "activePath": "hb-canvas-and-symbols/wide canvas and big components rules.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "AGENTS.md",
+      "sourceBlob": "b38c9d23211010a62bf7013b21a6b388e6d2d04f",
+      "bytes": 1153,
+      "sha256": "dc5d0c176152d2f57d5d72c2be786f6eb62f3742822565dd879726d09cf2b48c",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/AGENTS.md",
+      "activePath": "hb-AI-policy/AGENTS.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "README.md",
+      "sourceBlob": "c87ab9245d6b7f2b6fd27908fd007a152f846778",
+      "bytes": 1306,
+      "sha256": "d32bbdd8328e91694c8ed0554337a99ded9403fe5f6e7b175ef01585b61e4a79",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/README.md",
+      "activePath": "hb-AI-policy/README.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "docs/CHANGELOG.md",
+      "sourceBlob": "94f3402ab5094b13763ad782e18faffb823e61d3",
+      "bytes": 1481,
+      "sha256": "5bce075399a350230bbf59a3f201ef7c433d37153930fbeab45202a6e138cdaf",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/docs/CHANGELOG.md",
+      "activePath": "hb-AI-policy/docs/CHANGELOG.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "docs/migration-manifest.md",
+      "sourceBlob": "19e490a97190a9506b6ea2904c2b6f532c5e88c0",
+      "bytes": 2925,
+      "sha256": "e6e037a3361c46e222388129dbf9f7a1414cc2969a1d818d56bd23b2c1b2ed7b",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/docs/migration-manifest.md",
+      "activePath": "hb-AI-policy/docs/migration-manifest.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "docs/policy-index.md",
+      "sourceBlob": "a33233c68f7671399febee389b251e7ce512646b",
+      "bytes": 1586,
+      "sha256": "8739b24b7e68c69682fa4791dee19326b431c9253c1cdd9b8d82920b0853b87d",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/docs/policy-index.md",
+      "activePath": "hb-AI-policy/docs/policy-index.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "policies/checkpoint-and-recovery.md",
+      "sourceBlob": "0037dbf65f55392d8ed86c299866a1ec3e7ef6ee",
+      "bytes": 4619,
+      "sha256": "b6a11ee2ce205fb8264fa971b0c9cc94956a155d5561e26528a08fdcf1bfd198",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/policies/checkpoint-and-recovery.md",
+      "activePath": "hb-AI-policy/policies/checkpoint-and-recovery.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "policies/cloud-execution.md",
+      "sourceBlob": "04b1e5314331899498ac60f3732f5f0742a26afc",
+      "bytes": 2468,
+      "sha256": "c8ac7246b4d4c5a8b559f04bc46b0e9378596b23e73e10a7099f25c9aa0f460d",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/policies/cloud-execution.md",
+      "activePath": "hb-AI-policy/policies/cloud-execution.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "policies/governance.md",
+      "sourceBlob": "d93ed04e88f184e81b2a6e73dc70891f995dba0c",
+      "bytes": 3864,
+      "sha256": "d8001857874a529bbd27b345eed999f1b23b28bcfcebe7c20eeb0048b948a2d9",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/policies/governance.md",
+      "activePath": "hb-AI-policy/policies/governance.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "policies/model-and-token-efficiency.md",
+      "sourceBlob": "64a51a3957c8b14dfa0276820b2755a1e49fa951",
+      "bytes": 2825,
+      "sha256": "aebfdfd4dfb28813ccb7d312f2cef48e20ef0695952dab5bd214993c71d9175b",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/policies/model-and-token-efficiency.md",
+      "activePath": "hb-AI-policy/policies/model-and-token-efficiency.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "policies/multi-agent-collaboration.md",
+      "sourceBlob": "cbfd3befdd8829272d58bb69ba458499d37565b6",
+      "bytes": 2113,
+      "sha256": "cc4d5d565c43cc1ddec8da78c49724f58473dcb57de1d75f50d2d6a32525c9a0",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/policies/multi-agent-collaboration.md",
+      "activePath": "hb-AI-policy/policies/multi-agent-collaboration.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "policies/quality-and-testing.md",
+      "sourceBlob": "5d5ecc83d5d16ff797b9a6e1b584a65b886b9be0",
+      "bytes": 3978,
+      "sha256": "da2bfdda358a14723b14a491b0591a52e7532dc8d81e5c4966c8f8b4bdb31802",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/policies/quality-and-testing.md",
+      "activePath": "hb-AI-policy/policies/quality-and-testing.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "policies/security-and-approvals.md",
+      "sourceBlob": "64e1397fab24df2521b27cd9a8edc837cd679ed4",
+      "bytes": 2434,
+      "sha256": "836d239ec14bb80ac381c90390aca7971c5dacc7cbe0200fd5a2040e2fbfa309",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/policies/security-and-approvals.md",
+      "activePath": "hb-AI-policy/policies/security-and-approvals.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "standards/continuation-and-reporting.md",
+      "sourceBlob": "bcdd3d2a856c5d6c99e36e0e3e1b9a13c8930dd8",
+      "bytes": 3077,
+      "sha256": "1c3f0745a1346fb79a33e523ca25fa0cebc84c32cb75fe0a7d63f7ba5741201c",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/standards/continuation-and-reporting.md",
+      "activePath": "hb-AI-policy/standards/continuation-and-reporting.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "standards/repository-ownership.md",
+      "sourceBlob": "8a18183e61d1b2a0e404b17f844a0c347df0e8d8",
+      "bytes": 1044,
+      "sha256": "fd7b74fbf5a00e00792093dcb05274cb11356fdebd67cfa122b52444d64bf4f1",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/standards/repository-ownership.md",
+      "activePath": "hb-AI-policy/standards/repository-ownership.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-AI-policy",
+      "sourceCommit": "d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e",
+      "sourcePath": "templates/product-AGENTS.md",
+      "sourceBlob": "d8f25ce03cf0ea54ea0a1b547a91b0d91bc97a4b",
+      "bytes": 3147,
+      "sha256": "fed25ecbdb5b663ab1e4cc5a2d645f1a3228ec53049dc955c29a6952b5b71797",
+      "snapshotPath": "migration/source-snapshots/hb-AI-policy/templates/product-AGENTS.md",
+      "activePath": "hb-AI-policy/templates/product-AGENTS.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-elektroniker",
+      "sourceCommit": "1daeed88df067a235b33516fb4cce111350ab80c",
+      "sourcePath": "AGENTS.md",
+      "sourceBlob": "0c7ef222715bdc1569b49edd226ecf6ce24b328c",
+      "bytes": 896,
+      "sha256": "5d66bf141111b784a7f06209b2c17a1b1c98e62cdfe3e6a643e1f9e8e6275e9b",
+      "snapshotPath": "migration/source-snapshots/hb-elektroniker/AGENTS.md",
+      "activePath": "hb-elektroniker/AGENTS.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-elektroniker",
+      "sourceCommit": "1daeed88df067a235b33516fb4cce111350ab80c",
+      "sourcePath": "README.md",
+      "sourceBlob": "26bb4e00a0da14b095d4973ab04ba4a70b113564",
+      "bytes": 4369,
+      "sha256": "73cf69e7df752fd912b1c3d376e0e2717c35a074878072f59c7eb3875c0da75a",
+      "snapshotPath": "migration/source-snapshots/hb-elektroniker/README.md",
+      "activePath": "hb-elektroniker/README.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-elektroniker",
+      "sourceCommit": "1daeed88df067a235b33516fb4cce111350ab80c",
+      "sourcePath": "docs/engineering-guidance.md",
+      "sourceBlob": "47d1d98dd6145e4f4db09abf7546027715ba6b65",
+      "bytes": 635,
+      "sha256": "7ab2cd65faba2ab97a8e29caff43fa15c8ae2089bd8b2a079e3ef9db1879edbb",
+      "snapshotPath": "migration/source-snapshots/hb-elektroniker/docs/engineering-guidance.md",
+      "activePath": "hb-elektroniker/docs/engineering-guidance.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-trading",
+      "sourceCommit": "65b28cfc20925494b056321d57955e304eb09ac7",
+      "sourcePath": "AGENTS.md",
+      "sourceBlob": "0d78990758953ecf24ccd148911cfbc7aa606c26",
+      "bytes": 637,
+      "sha256": "007a697dbc10a9d2a3e2b548ec6c9962b39b73624c258cbc44abffae380368cf",
+      "snapshotPath": "migration/source-snapshots/hb-trading/AGENTS.md",
+      "activePath": "hb-trading/AGENTS.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-trading",
+      "sourceCommit": "65b28cfc20925494b056321d57955e304eb09ac7",
+      "sourcePath": "README.md",
+      "sourceBlob": "da5862b6c5f1d6bd3dc474818dc4d2580f96ab46",
+      "bytes": 4568,
+      "sha256": "6c45d1497159429af170d3d9def284e5e6855afc94b1ed3a0388a0b7257949ec",
+      "snapshotPath": "migration/source-snapshots/hb-trading/README.md",
+      "activePath": "hb-trading/README.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-trading",
+      "sourceCommit": "65b28cfc20925494b056321d57955e304eb09ac7",
+      "sourcePath": "docs/financial-guidance.md",
+      "sourceBlob": "54e77b4e7bc37a3c5a4c8f85659ffddafda48c0c",
+      "bytes": 668,
+      "sha256": "d37d6c99371a4429d8572d79ac36f5fe7d9d4c43a119024613fcf115ec968e02",
+      "snapshotPath": "migration/source-snapshots/hb-trading/docs/financial-guidance.md",
+      "activePath": "hb-trading/docs/financial-guidance.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-artificial-intelligence",
+      "sourceCommit": "4d4eb7e9108f88f6a406cec52e3e9a551eb09bdd",
+      "sourcePath": "AGENTS.md",
+      "sourceBlob": "0e1239bc324fa7037acd00ee7443b04310909ab2",
+      "bytes": 690,
+      "sha256": "7c3a883d90bd8f40ca1745e16fe00a5fb919c9e576037aefb75d3c901f88df3a",
+      "snapshotPath": "migration/source-snapshots/hb-artificial-intelligence/AGENTS.md",
+      "activePath": "hb-artificial-intelligence/AGENTS.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-artificial-intelligence",
+      "sourceCommit": "4d4eb7e9108f88f6a406cec52e3e9a551eb09bdd",
+      "sourcePath": "README.md",
+      "sourceBlob": "9f994c62c49186d93c7eaa51f5e7d356cc2f37f4",
+      "bytes": 5528,
+      "sha256": "f45418d7d9abecb641904d98eb36184ca75bc6da10918782f19ec3132c250fc4",
+      "snapshotPath": "migration/source-snapshots/hb-artificial-intelligence/README.md",
+      "activePath": "hb-artificial-intelligence/README.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-artificial-intelligence",
+      "sourceCommit": "4d4eb7e9108f88f6a406cec52e3e9a551eb09bdd",
+      "sourcePath": "docs/responsible-technology-guidance.md",
+      "sourceBlob": "2e7a5ee64d6526e645a593b92ab17613c717aee8",
+      "bytes": 585,
+      "sha256": "3af07092d71ed97ec3d4c9b8a25f5365eaa4e9d60b7096370e1380d804a45234",
+      "snapshotPath": "migration/source-snapshots/hb-artificial-intelligence/docs/responsible-technology-guidance.md",
+      "activePath": "hb-artificial-intelligence/docs/responsible-technology-guidance.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-evangelism",
+      "sourceCommit": "239352d924e27af6e8318afba65985e6a67b964a",
+      "sourcePath": "AGENTS.md",
+      "sourceBlob": "b5f2a717cf89a3808f4f5e2591b2818f1766aec7",
+      "bytes": 673,
+      "sha256": "999bbe8d852cd7b27cbdd74da2075aa5312945ea596f2059d557461adb961842",
+      "snapshotPath": "migration/source-snapshots/hb-evangelism/AGENTS.md",
+      "activePath": "hb-evangelism/AGENTS.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-evangelism",
+      "sourceCommit": "239352d924e27af6e8318afba65985e6a67b964a",
+      "sourcePath": "README.md",
+      "sourceBlob": "0f9a503eee36ecb42391932271346712bcd46155",
+      "bytes": 5908,
+      "sha256": "cbed731fbbd78a7645a23dd01a06f031854d6e8802c4634bed15fc4a0a70efc4",
+      "snapshotPath": "migration/source-snapshots/hb-evangelism/README.md",
+      "activePath": "hb-evangelism/README.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-evangelism",
+      "sourceCommit": "239352d924e27af6e8318afba65985e6a67b964a",
+      "sourcePath": "docs/content-guidance.md",
+      "sourceBlob": "a56104b5d52ae756eae3df83487b17a2f97ab1d2",
+      "bytes": 537,
+      "sha256": "b3bbf73922c7d806b61fcea0c80977cc8fcd847f91da44b8904527a7cc13a160",
+      "snapshotPath": "migration/source-snapshots/hb-evangelism/docs/content-guidance.md",
+      "activePath": "hb-evangelism/docs/content-guidance.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-politics",
+      "sourceCommit": "3fb28f5f7f3c7ccd0ad7e6fd90b9cf00659b744c",
+      "sourcePath": "AGENTS.md",
+      "sourceBlob": "3603bffdf22e0c1f7864ad6f83ed122f69510fb7",
+      "bytes": 608,
+      "sha256": "c33437ad6ee36fc0dfc75ee2bd80c974344c3e44fe6b97ed87550aec8d203176",
+      "snapshotPath": "migration/source-snapshots/hb-politics/AGENTS.md",
+      "activePath": "hb-politics/AGENTS.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-politics",
+      "sourceCommit": "3fb28f5f7f3c7ccd0ad7e6fd90b9cf00659b744c",
+      "sourcePath": "README.md",
+      "sourceBlob": "f8e6ed1c499ba122e977be6a8138e461f119fa0a",
+      "bytes": 5998,
+      "sha256": "bdfb622f1380b73da9e36db0fb5f150efde0ef05cd4443f1d35c6fecefe2fd49",
+      "snapshotPath": "migration/source-snapshots/hb-politics/README.md",
+      "activePath": "hb-politics/README.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "AGENTS.md",
+      "sourceBlob": "cc13fc4187eea0284e7f71d8bb9477a3d10a6f83",
+      "bytes": 1442,
+      "sha256": "3e11487e82cf0b90610cc948987c76baed33f8876fcf181206448fe13a4d2d27",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/AGENTS.md",
+      "activePath": "hb-design-system/AGENTS.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "README.md",
+      "sourceBlob": "2649954a97ca1175af0465c147fc8dc3eca9d9da",
+      "bytes": 1979,
+      "sha256": "7b8033107170c6449542407c8fc0af18d2eb5c5e8dcef42e0ae0afc3cc6fce57",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/README.md",
+      "activePath": "hb-design-system/README.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "UNIVERSAL MENU, ICON, DROPDOWN AND FLOATING PANEL BEHAVIOR.md",
+      "sourceBlob": "4998b7e8c71bf723fbecff3a681db3a399d7c035",
+      "bytes": 8615,
+      "sha256": "ac2634b6d776c3754f12c2f91c720509fe8c49ebf4a88109f6d8d148ad9f4f74",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/UNIVERSAL MENU, ICON, DROPDOWN AND FLOATING PANEL BEHAVIOR.md",
+      "activePath": "hb-design-system/UNIVERSAL MENU, ICON, DROPDOWN AND FLOATING PANEL BEHAVIOR.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "assets/corporate/README.md",
+      "sourceBlob": "24bf7e07e5052810eff69209dc894825977c312f",
+      "bytes": 209,
+      "sha256": "b6f5813532c4fbfcf7e595fb7087c5b6fd8202c11ce1b69b2bfef910b45473b1",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/assets/corporate/README.md",
+      "activePath": "hb-design-system/assets/corporate/README.md"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-design-system",
+      "sourceCommit": "a9b35f4739111ca75e9ba0360b303d853e445416",
+      "sourcePath": "assets/corporate/hephzibah-behulah-official.jpg",
+      "sourceBlob": "f7b0e4a650d861fb9d52ed91ea894edec030e03b",
+      "bytes": 54461,
+      "sha256": "409c401be5189b80593797cbaf00a3a42a91ab8c0645e3648ff91205b47d4c95",
+      "snapshotPath": "migration/source-snapshots/hb-design-system/assets/corporate/hephzibah-behulah-official.jpg",
+      "activePath": "hb-design-system/assets/corporate/hephzibah-behulah-official.jpg"
+    },
+    {
+      "repository": "HephzibahBehulahHQ/hb-politics",
+      "sourceCommit": "3fb28f5f7f3c7ccd0ad7e6fd90b9cf00659b744c",
+      "sourcePath": "docs/editorial-guidance.md",
+      "sourceBlob": "9496ed2a6423e3979b5de2df5eb29c867e64b3d7",
+      "bytes": 571,
+      "sha256": "2eac2e1b77d9e921614743779e060535507f262a155b42d4dde98f136bb93e2a",
+      "snapshotPath": "migration/source-snapshots/hb-politics/docs/editorial-guidance.md",
+      "activePath": "hb-politics/docs/editorial-guidance.md"
+    }
+  ]
+}

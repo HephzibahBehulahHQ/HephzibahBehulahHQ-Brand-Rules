@@ -1,0 +1,1285 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light"><title>GLOBAL UI/UX STANDARD | HB Global Foundations</title><link rel="stylesheet" href="/assets/standards.css?v=4e9289929a6e726d"><script defer src="/assets/standards.js?v=b3ed688a4b4ce10b"></script></head><body><a class="skip" href="#content">Skip to content</a><header><a class="identity" href="/"><img width="68" height="40" src="/assets/images/hephzibah-behulah-banner.jpg" alt="Hephzibah Behulah"><span>HEPHZIBAH<br>BEHULAH</span></a><nav aria-label="Our five brands"><a class="brand" title="Elektroniker" aria-label="Elektroniker" href="https://hephzibahbehulah.com/products?brand=Elektroniker"><span aria-hidden="true">⚡</span><span class="brand-name">Elektroniker</span></a><a class="brand" title="Trading" aria-label="Trading" href="https://hephzibahbehulah.com/products?brand=Trading"><span aria-hidden="true">📈</span><span class="brand-name">Trading</span></a><a class="brand" title="AI" aria-label="AI" href="https://hephzibahbehulah.com/products?brand=AI"><span aria-hidden="true">🤖</span><span class="brand-name">AI</span></a><a class="brand" title="Evangelist" aria-label="Evangelist" href="https://hephzibahbehulah.com/products?brand=Evangelist"><span aria-hidden="true">✝️</span><span class="brand-name">Evangelist</span></a><a class="brand" title="Politics" aria-label="Politics" href="https://hephzibahbehulah.com/products?brand=Politics"><span aria-hidden="true">🏛️</span><span class="brand-name">Politics</span></a></nav><a class="library-link" href="/standards/">Standards</a><button type="button" id="theme" aria-label="Change colour theme" title="Change colour theme">◐</button></header><main id="content"><p class="eyebrow">GLOBAL FOUNDATIONS / hb-canvas-and-symbols</p><p><a href="/standards/">All standards</a> · <a href="https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/main/hb-canvas-and-symbols/mouse%20click%20and%20canvas%20feature.md">View source</a></p><h1>GLOBAL UI/UX STANDARD</h1><article><h3 id="universal-menu-icon-dropdown-and-floating-panel-behavior">UNIVERSAL MENU, ICON, DROPDOWN AND FLOATING PANEL BEHAVIOR</h3>
+<p><strong>RULE ID:</strong> GLOBAL-UI-UX-001   <strong>SCOPE:</strong> ALL CURRENT AND FUTURE PROJECTS   <strong>PRIORITY:</strong> Mandatory Global Development Standard   <strong>APPLIES TO:</strong> All repositories, websites, web applications, dashboards, desktop applications, engineering software, CAD systems, and future products.</p>
+<hr>
+<h3 id="1-primary-objective">1. PRIMARY OBJECTIVE</h3>
+<p>Implement consistent, professional, lightweight, and predictable behavior for all interactive menus, icons, dropdowns, popovers, tooltips, and floating panels.</p>
+<p><strong>GOLDEN RULE:</strong></p>
+<p>Opening or closing a menu, icon panel, or dropdown must NEVER push, resize, reposition, or disturb the underlying application content.</p>
+<p>All temporary menus and panels must float above the existing interface.</p>
+<p>The underlying page, canvas, workspace, toolbar, sidebar, and other components must remain stationary.</p>
+<hr>
+<h3 id="2-universal-menu-and-icon-behavior">2. UNIVERSAL MENU AND ICON BEHAVIOR</h3>
+<p>Apply the following interaction rules to all applicable interactive menus and icons.</p>
+<h4 id="a-open-on-click">A. OPEN ON CLICK</h4>
+<ul>
+<li>Click a menu or icon → its associated content opens.</li>
+<li>Click the same menu or icon again → its content closes.</li>
+<li>Click another menu or icon → the currently open panel closes and the newly selected panel opens.</li>
+<li>Only one transient menu or icon panel may remain open at a time within the same menu system.</li>
+<li>Opening a panel must not alter the surrounding layout.</li>
+</ul>
+<h4 id="b-automatic-close-on-mouse-leave">B. AUTOMATIC CLOSE ON MOUSE LEAVE</h4>
+<ul>
+<li>When the mouse leaves the menu trigger and its associated panel, close the panel automatically.</li>
+<li>Moving the mouse from the trigger into its panel must NOT close it.</li>
+<li>Avoid flickering, accidental closing, or reopening loops.</li>
+<li>Use a short delay where necessary to allow natural mouse movement.</li>
+<li>Do not close a panel while the pointer is still interacting with its contents.</li>
+</ul>
+<h4 id="c-click-outside-to-close">C. CLICK OUTSIDE TO CLOSE</h4>
+<ul>
+<li>Clicking outside an open menu or panel closes it.</li>
+<li>Pressing Escape closes the active panel.</li>
+<li>Opening another transient panel closes the previous one.</li>
+<li>Closing a panel must not reset unrelated application state.</li>
+</ul>
+<h4 id="d-touchscreen-behavior">D. TOUCHSCREEN BEHAVIOR</h4>
+<ul>
+<li>Tap a menu or icon to open its content.</li>
+<li>Tap the same trigger to close it.</li>
+<li>Tap another trigger to switch panels.</li>
+<li>Tap outside to close.</li>
+<li>Do not rely on hover or mouseleave for touch devices.</li>
+<li>Support keyboard and accessibility interactions where applicable.</li>
+</ul>
+<hr>
+<h3 id="3-dropdown-display-standard">3. DROPDOWN DISPLAY STANDARD</h3>
+<p>All dropdown menus must:</p>
+<ol>
+<li>Open directly beneath or beside their associated trigger.</li>
+<li>Float above the underlying application interface.</li>
+<li>Display options in a clean, organized layout.</li>
+<li>Support vertical lists and appropriate horizontal arrangements.</li>
+<li>Remain fully interactive while open.</li>
+<li>Close after selecting a completed command, unless the command requires continued interaction.</li>
+<li>Support internal scrolling when content exceeds available space.</li>
+<li>Remain within the visible viewport whenever possible.</li>
+<li>Automatically reposition near screen boundaries.</li>
+<li>Maintain appropriate stacking order above normal application content.</li>
+</ol>
+<p><strong>IMPORTANT:</strong></p>
+<p>Dropdowns must NEVER push the page, canvas, workspace, navigation bars, or other elements downward.</p>
+<hr>
+<h3 id="4-icon-and-toolbar-behavior">4. ICON AND TOOLBAR BEHAVIOR</h3>
+<p>Apply the same principles to interactive icons.</p>
+<p>Examples include:</p>
+<ul>
+<li>Settings icons</li>
+<li>Search icons</li>
+<li>User profile icons</li>
+<li>Notification icons</li>
+<li>Tool selectors</li>
+<li>Drawing tools</li>
+<li>Engineering commands</li>
+<li>Formatting controls</li>
+<li>Filter icons</li>
+<li>Context menus</li>
+<li>Additional options menus</li>
+</ul>
+<p>When an icon opens a temporary panel:</p>
+<ul>
+<li>The panel must appear near its associated icon.</li>
+<li>It must float above the interface.</li>
+<li>It must not change the position of surrounding elements.</li>
+<li>It must close using the defined interaction rules.</li>
+<li>Its existing functionality must remain intact.</li>
+</ul>
+<p>Do not apply automatic closing to persistent panels, active editing dialogs, or workflows requiring ongoing user interaction unless explicitly designed for that behavior.</p>
+<hr>
+<h3 id="5-strict-no-layout-shift-rule">5. STRICT NO-LAYOUT-SHIFT RULE</h3>
+<p><strong>THIS RULE IS MANDATORY.</strong></p>
+<p>Opening or closing any transient menu, dropdown, or icon panel must not cause:</p>
+<ul>
+<li>Page movement</li>
+<li>Canvas displacement</li>
+<li>Workspace resizing</li>
+<li>Toolbar shifting</li>
+<li>Sidebar movement</li>
+<li>Unexpected scrolling</li>
+<li>Content jumping</li>
+<li>Unnecessary component reflow</li>
+<li>Loss of user selection</li>
+<li>Changes to application data</li>
+</ul>
+<p><strong>Expected behavior:</strong></p>
+<p>Click → Panel opens above existing content → User interacts → Panel closes.</p>
+<p><strong>Everything underneath remains stationary.</strong></p>
+<hr>
+<h3 id="6-technical-implementation-standard">6. TECHNICAL IMPLEMENTATION STANDARD</h3>
+<p>Use lightweight, maintainable solutions.</p>
+<p>Recommended approaches:</p>
+<ul>
+<li>CSS absolute or fixed positioning</li>
+<li>React portals or equivalent framework mechanisms when necessary</li>
+<li>Correct stacking contexts and z-index</li>
+<li>Pointer and click event handling</li>
+<li>Mouseleave handling for desktop</li>
+<li>Click-outside detection</li>
+<li>Escape-key handling</li>
+<li>Appropriate focus management</li>
+<li>Viewport-aware positioning</li>
+<li>Internal overflow scrolling</li>
+</ul>
+<p>Avoid unnecessary heavy UI libraries.</p>
+<p>Prefer reusable components and shared interaction logic.</p>
+<p>Prevent event propagation problems, accidental panel closure, focus loss, and conflicts between nested menus.</p>
+<p>For accessibility, support appropriate ARIA attributes, visible focus indicators, keyboard navigation, and focus restoration.</p>
+<hr>
+<h3 id="7-global-consistency-requirement">7. GLOBAL CONSISTENCY REQUIREMENT</h3>
+<p>All applicable menus and icons across a product must follow the same interaction standard.</p>
+<p>Do not implement different opening and closing behaviors without a documented UX reason.</p>
+<p>Create or reuse a shared menu/popover component where appropriate.</p>
+<p>The same global standard must apply across multiple projects while allowing each product to retain its own branding, visual design, and functionality.</p>
+<hr>
+<h3 id="8-verification-and-acceptance-tests">8. VERIFICATION AND ACCEPTANCE TESTS</h3>
+<p>Before considering implementation complete, verify:</p>
+<ul>
+<li>Click opens the correct panel.</li>
+<li>Clicking the same trigger closes it.</li>
+<li>Clicking another trigger switches panels.</li>
+<li>Only one transient panel is open at a time.</li>
+<li>Mouse movement into the panel does not close it.</li>
+<li>Mouseleave closes the panel correctly.</li>
+<li>Clicking outside closes it.</li>
+<li>Escape closes it.</li>
+<li>Touch interactions work correctly.</li>
+<li>Keyboard navigation works correctly.</li>
+<li>Panels remain inside the viewport where possible.</li>
+<li>Long menus scroll internally.</li>
+<li>No underlying layout movement occurs.</li>
+<li>All existing commands remain functional.</li>
+<li>No application data is modified unexpectedly.</li>
+<li>No regression is introduced.</li>
+</ul>
+<p>Test desktop, mobile, and tablet viewport sizes.</p>
+<hr>
+<h3 id="9-implementation-merge-and-deployment">9. IMPLEMENTATION, MERGE AND DEPLOYMENT</h3>
+<p>For every project adopting this standard:</p>
+<ol>
+<li>Inspect the existing menu and icon implementations.</li>
+<li>Identify inconsistent behavior.</li>
+<li>Implement the shared interaction standard.</li>
+<li>Preserve existing application functionality.</li>
+<li>Run relevant automated and browser tests.</li>
+<li>Fix verified regressions.</li>
+<li>Commit the verified changes.</li>
+<li>Merge into the approved main branch.</li>
+<li>Deploy using the project&#x27;s existing deployment workflow.</li>
+<li>Verify the deployed application.</li>
+</ol>
+<p>Do not claim successful deployment without verification.</p>
+<p>Do not proceed with unrelated development until the required menu correction and its verification are complete.</p>
+<hr>
+<h3 id="10-permanent-repository-reference">10. PERMANENT REPOSITORY REFERENCE</h3>
+<p>Store this document in the project&#x27;s designated goals, governance, or standards repository.</p>
+<p><strong>Recommended filename:</strong></p>
+<p><code>GLOBAL_UI_UX_MENU_ICON_STANDARD.md</code></p>
+<p><strong>Rule identifier:</strong></p>
+<p><code>GLOBAL-UI-UX-001</code></p>
+<p>Reference this standard from the project&#x27;s <code>AGENTS.md</code> or equivalent development instructions.</p>
+<p>For future projects:</p>
+<ul>
+<li>Load this standard during initial project setup.</li>
+<li>Apply it to all relevant interactive menus and icons.</li>
+<li>Include its acceptance tests in the normal development workflow.</li>
+<li>Reuse existing compliant components where practical.</li>
+<li>Do not unnecessarily rewrite working components.</li>
+</ul>
+<p>This standard remains active until the project owner explicitly approves a revision.</p>
+<hr>
+<h3 id="11-final-codex-directive">11. FINAL CODEX DIRECTIVE</h3>
+<p><strong>CODEX:</strong></p>
+<p>Treat GLOBAL-UI-UX-001 as a reusable, project-independent development standard.</p>
+<p>Apply it consistently to all applicable current and future software projects.</p>
+<p>Never allow transient menus, dropdowns, or icon panels to disturb the underlying interface.</p>
+<p>Preserve existing functionality.</p>
+<p>Implement, test, commit, merge, deploy, and verify changes according to each project&#x27;s authorized workflow.</p>
+<p>Save and reference this rule in the designated goals or standards repository for future development.</p>
+<p><strong>GLOBAL STANDARD:</strong></p>
+<p><strong>CLICK TO OPEN → FLOAT ABOVE CONTENT → INTERACT → AUTO-CLOSE ON MOUSE LEAVE OR OUTSIDE CLICK → ZERO LAYOUT SHIFT.</strong></p>
+<h3 id="1-left-click-functions">1. LEFT-CLICK FUNCTIONS</h3>
+<ol>
+<li>Select Object</li>
+<li>Select Text</li>
+<li>Select Shape</li>
+<li>Select Image</li>
+<li>Select Layer</li>
+<li>Select Tool</li>
+<li>Activate Menu</li>
+<li>Open Dropdown</li>
+<li>Place Object</li>
+<li>Insert Text</li>
+<li>Draw Shape</li>
+<li>Draw Line</li>
+<li>Draw Curve</li>
+<li>Add Point</li>
+<li>Select Node</li>
+<li>Move Cursor</li>
+<li>Activate Input Field</li>
+<li>Select Color</li>
+<li>Apply Fill</li>
+<li>Apply Outline</li>
+<li>Select Page</li>
+<li>Select Slide</li>
+<li>Select Artboard</li>
+<li>Select Component</li>
+<li>Activate Control Point</li>
+<li>Start Drawing</li>
+<li>Start Dragging</li>
+<li>Confirm Placement</li>
+<li>Select Multiple Objects (Shift + Click)</li>
+<li>Toggle Selection (Ctrl + Click)</li>
+</ol>
+<h3 id="2-right-click-functions">2. RIGHT-CLICK FUNCTIONS</h3>
+<ol>
+<li>Open Context Menu</li>
+<li>Copy</li>
+<li>Cut</li>
+<li>Paste</li>
+<li>Delete</li>
+<li>Duplicate</li>
+<li>Rename</li>
+<li>Group</li>
+<li>Ungroup</li>
+<li>Lock Object</li>
+<li>Unlock Object</li>
+<li>Hide Object</li>
+<li>Show Object</li>
+<li>Bring to Front</li>
+<li>Send to Back</li>
+<li>Bring Forward</li>
+<li>Send Backward</li>
+<li>Align Objects</li>
+<li>Distribute Objects</li>
+<li>Rotate Object</li>
+<li>Flip Horizontal</li>
+<li>Flip Vertical</li>
+<li>Resize Object</li>
+<li>Transform Object</li>
+<li>Edit Object</li>
+<li>Edit Text</li>
+<li>Edit Nodes</li>
+<li>Convert to Curves</li>
+<li>Convert to Shape</li>
+<li>Convert to Symbol</li>
+<li>Object Properties</li>
+<li>Format Object</li>
+<li>Change Fill</li>
+<li>Change Outline</li>
+<li>Change Opacity</li>
+<li>Change Layer</li>
+<li>Move to Layer</li>
+<li>Create New Layer</li>
+<li>Merge Layers</li>
+<li>Export Selection</li>
+<li>Save as Component</li>
+<li>Add Hyperlink</li>
+<li>Remove Hyperlink</li>
+<li>Add Comment</li>
+<li>Inspect Object</li>
+<li>Reset Transformation</li>
+<li>Select Similar Objects</li>
+<li>Select All</li>
+<li>Invert Selection</li>
+<li>Deselect All</li>
+</ol>
+<h3 id="3-double-click-functions">3. DOUBLE-CLICK FUNCTIONS</h3>
+<ol>
+<li>Edit Text</li>
+<li>Enter Group</li>
+<li>Edit Shape</li>
+<li>Edit Nodes</li>
+<li>Open Object Properties</li>
+<li>Open Component</li>
+<li>Rename Layer</li>
+<li>Rename Page</li>
+<li>Rename Slide</li>
+<li>Edit Symbol</li>
+<li>Enter Isolation Mode</li>
+<li>Open Image Editor</li>
+<li>Edit Table Cell</li>
+<li>Edit Chart</li>
+<li>Edit Formula</li>
+</ol>
+<h3 id="4-mouse-drag-functions">4. MOUSE DRAG FUNCTIONS</h3>
+<ol>
+<li>Move Object</li>
+<li>Resize Object</li>
+<li>Rotate Object</li>
+<li>Draw Selection Box</li>
+<li>Select Multiple Objects</li>
+<li>Draw Rectangle</li>
+<li>Draw Ellipse</li>
+<li>Draw Freehand Path</li>
+<li>Draw Bezier Curve</li>
+<li>Adjust Control Handles</li>
+<li>Move Anchor Points</li>
+<li>Adjust Gradient</li>
+<li>Adjust Transparency</li>
+<li>Crop Image</li>
+<li>Pan Canvas</li>
+<li>Drag Guide</li>
+<li>Drag Ruler</li>
+<li>Rearrange Layers</li>
+<li>Rearrange Slides</li>
+<li>Rearrange Pages</li>
+<li>Rearrange Objects</li>
+<li>Drag and Drop Files</li>
+<li>Drag and Drop Components</li>
+<li>Duplicate by Dragging</li>
+<li>Adjust Object Spacing</li>
+</ol>
+<h3 id="5-mouse-wheel-functions">5. MOUSE WHEEL FUNCTIONS</h3>
+<ol>
+<li>Zoom In</li>
+<li>Zoom Out</li>
+<li>Scroll Up</li>
+<li>Scroll Down</li>
+<li>Horizontal Scroll</li>
+<li>Pan Canvas</li>
+<li>Adjust Brush Size</li>
+<li>Adjust Tool Value</li>
+<li>Navigate Pages</li>
+<li>Navigate Slides</li>
+</ol>
+<h3 id="6-canvas-right-click-functions">6. CANVAS RIGHT-CLICK FUNCTIONS</h3>
+<ol>
+<li>Paste</li>
+<li>Paste Special</li>
+<li>Select All</li>
+<li>Deselect All</li>
+<li>Add New Object</li>
+<li>Insert Image</li>
+<li>Insert Text</li>
+<li>Insert Shape</li>
+<li>Insert Table</li>
+<li>Insert Chart</li>
+<li>Add Guide</li>
+<li>Remove Guides</li>
+<li>Show Grid</li>
+<li>Hide Grid</li>
+<li>Snap to Grid</li>
+<li>Snap to Objects</li>
+<li>Snap to Guides</li>
+<li>Change Canvas Color</li>
+<li>Change Page Size</li>
+<li>Change Orientation</li>
+<li>Canvas Properties</li>
+<li>Page Properties</li>
+<li>Zoom to Fit</li>
+<li>Zoom to Selection</li>
+<li>Reset View</li>
+<li>Show Rulers</li>
+<li>Hide Rulers</li>
+<li>Lock Guides</li>
+<li>Unlock Guides</li>
+<li>Export Canvas</li>
+</ol>
+<h3 id="7-toolbar-right-click-functions">7. TOOLBAR RIGHT-CLICK FUNCTIONS</h3>
+<ol>
+<li>Customize Toolbar</li>
+<li>Show Toolbar</li>
+<li>Hide Toolbar</li>
+<li>Reset Toolbar</li>
+<li>Add Tool</li>
+<li>Remove Tool</li>
+<li>Rearrange Tools</li>
+<li>Pin Tool</li>
+<li>Unpin Tool</li>
+<li>Tool Settings</li>
+<li>Tool Properties</li>
+<li>Reset Tool</li>
+<li>Assign Shortcut</li>
+<li>Change Tool Icon</li>
+<li>Expand Tool Group</li>
+<li>Collapse Tool Group</li>
+<li>Show Tool Labels</li>
+<li>Hide Tool Labels</li>
+<li>Dock Toolbar</li>
+<li>Undock Toolbar</li>
+</ol>
+<h3 id="8-layer-panel-mouse-functions">8. LAYER PANEL MOUSE FUNCTIONS</h3>
+<ol>
+<li>Select Layer</li>
+<li>Create Layer</li>
+<li>Delete Layer</li>
+<li>Duplicate Layer</li>
+<li>Rename Layer</li>
+<li>Lock Layer</li>
+<li>Unlock Layer</li>
+<li>Hide Layer</li>
+<li>Show Layer</li>
+<li>Reorder Layer</li>
+<li>Merge Layer</li>
+<li>Flatten Layer</li>
+<li>Group Layers</li>
+<li>Ungroup Layers</li>
+<li>Change Layer Opacity</li>
+<li>Change Layer Color</li>
+<li>Move Object Between Layers</li>
+<li>Expand Layer</li>
+<li>Collapse Layer</li>
+<li>Export Layer</li>
+</ol>
+<h3 id="9-advanced-cad--vector-functions">9. ADVANCED CAD / VECTOR FUNCTIONS</h3>
+<ol>
+<li>Trim</li>
+<li>Extend</li>
+<li>Offset</li>
+<li>Fillet</li>
+<li>Chamfer</li>
+<li>Weld</li>
+<li>Intersect</li>
+<li>Subtract</li>
+<li>Combine</li>
+<li>Break Apart</li>
+<li>Join Paths</li>
+<li>Split Path</li>
+<li>Close Path</li>
+<li>Simplify Path</li>
+<li>Smooth Nodes</li>
+<li>Convert Node Type</li>
+<li>Add Dimension</li>
+<li>Edit Dimension</li>
+<li>Measure Distance</li>
+<li>Measure Angle</li>
+<li>Measure Area</li>
+<li>Set Origin</li>
+<li>Set Pivot Point</li>
+<li>Mirror Object</li>
+<li>Create Array</li>
+<li>Create Pattern</li>
+<li>Apply Boolean Operation</li>
+<li>Extrude Object</li>
+<li>Apply Perspective</li>
+<li>Create Clipping Mask</li>
+</ol>
+<h3 id="10-powerpoint--presentation-functions">10. POWERPOINT / PRESENTATION FUNCTIONS</h3>
+<ol>
+<li>Add Slide</li>
+<li>Duplicate Slide</li>
+<li>Delete Slide</li>
+<li>Hide Slide</li>
+<li>Change Slide Layout</li>
+<li>Change Slide Background</li>
+<li>Add Animation</li>
+<li>Edit Animation</li>
+<li>Add Transition</li>
+<li>Edit Transition</li>
+<li>Insert Media</li>
+<li>Insert Chart</li>
+<li>Insert SmartArt</li>
+<li>Insert Text Box</li>
+<li>Add Speaker Notes</li>
+<li>Start Presentation</li>
+<li>Preview Animation</li>
+<li>Arrange Slide Objects</li>
+<li>Group Slide Objects</li>
+<li>Export Slide</li>
+</ol>
+<h3 id="11-additional-professional-mouse-functions">11. ADDITIONAL PROFESSIONAL MOUSE FUNCTIONS</h3>
+<ol>
+<li>Undo</li>
+<li>Redo</li>
+<li>Repeat Last Action</li>
+<li>Open Quick Actions</li>
+<li>Open Command Search</li>
+<li>Open Object Inspector</li>
+<li>Open Properties Panel</li>
+<li>Open Color Picker</li>
+<li>Open Font Picker</li>
+<li>Open Stroke Settings</li>
+<li>Open Fill Settings</li>
+<li>Open Effects Panel</li>
+<li>Open Animation Panel</li>
+<li>Open History Panel</li>
+<li>Open Asset Library</li>
+<li>Open Symbol Library</li>
+<li>Open Templates</li>
+<li>Open Plugins</li>
+<li>Open Help</li>
+<li>Open Keyboard Shortcuts</li>
+<li>Copy Style</li>
+<li>Paste Style</li>
+<li>Clear Formatting</li>
+<li>Reset Object</li>
+<li>Replace Image</li>
+<li>Relink Asset</li>
+<li>Embed Asset</li>
+<li>Detach Component</li>
+<li>Create Component</li>
+<li>Preview Object</li>
+</ol>
+<p><strong>TOTAL: 280 MOUSE-INTERACTION FUNCTIONS.</strong></p>
+<h2 id="component-functions-inside-an-engineering-design-canvas">COMPONENT FUNCTIONS INSIDE AN ENGINEERING DESIGN CANVAS</h2>
+<p><strong>CAD | Electrical Design | Circuit Design | PCB | Mechanical Design | CorelDRAW | PowerPoint | Diagram Editors</strong></p>
+<h3 id="1-component-selection">1. COMPONENT SELECTION</h3>
+<ol>
+<li>Select Component</li>
+<li>Multi-Select Components</li>
+<li>Select All Components</li>
+<li>Deselect Components</li>
+<li>Select Connected Components</li>
+<li>Select Similar Components</li>
+<li>Select Components by Type</li>
+<li>Select Components by Layer</li>
+<li>Select Components by Name</li>
+<li>Invert Selection</li>
+</ol>
+<h3 id="2-component-movement">2. COMPONENT MOVEMENT</h3>
+<ol>
+<li>Move Component</li>
+<li>Drag Component</li>
+<li>Reposition Component</li>
+<li>Move Multiple Components</li>
+<li>Move Connected Components</li>
+<li>Move Component Horizontally</li>
+<li>Move Component Vertically</li>
+<li>Move Component Freely</li>
+<li>Move Component by Coordinates</li>
+<li>Move Component with Arrow Keys</li>
+<li>Snap Component to Grid</li>
+<li>Snap Component to Another Component</li>
+<li>Align Component to Guide</li>
+<li>Lock Component Position</li>
+<li>Unlock Component Position</li>
+</ol>
+<h3 id="3-component-connection">3. COMPONENT CONNECTION</h3>
+<ol>
+<li>Connect Two Components</li>
+<li>Connect Multiple Components</li>
+<li>Connect Component Pins</li>
+<li>Connect Input to Output</li>
+<li>Connect Output to Input</li>
+<li>Connect Power Pins</li>
+<li>Connect Ground Pins</li>
+<li>Connect Signal Pins</li>
+<li>Connect Data Ports</li>
+<li>Connect Control Ports</li>
+<li>Connect Mechanical Joints</li>
+<li>Connect Hydraulic Ports</li>
+<li>Connect Pneumatic Ports</li>
+<li>Connect Optical Ports</li>
+<li>Connect Network Ports</li>
+<li>Auto-Connect Components</li>
+<li>Disconnect Components</li>
+<li>Reconnect Components</li>
+<li>Replace Existing Connection</li>
+<li>Validate Connection</li>
+<li>Highlight Connected Components</li>
+<li>Trace Component Connections</li>
+<li>Show Connection Path</li>
+<li>Hide Connection Path</li>
+<li>Detect Unconnected Components</li>
+</ol>
+<h3 id="4-wiring-functions">4. WIRING FUNCTIONS</h3>
+<ol>
+<li>Start Wire</li>
+<li>Draw Wire</li>
+<li>End Wire</li>
+<li>Connect Wire to Pin</li>
+<li>Connect Wire to Terminal</li>
+<li>Connect Wire to Another Wire</li>
+<li>Extend Wire</li>
+<li>Shorten Wire</li>
+<li>Move Wire</li>
+<li>Drag Wire</li>
+<li>Bend Wire</li>
+<li>Split Wire</li>
+<li>Join Wires</li>
+<li>Merge Wires</li>
+<li>Delete Wire</li>
+<li>Duplicate Wire</li>
+<li>Copy Wire</li>
+<li>Paste Wire</li>
+<li>Rotate Wire</li>
+<li>Change Wire Direction</li>
+<li>Change Wire Thickness</li>
+<li>Change Wire Color</li>
+<li>Change Wire Style</li>
+<li>Change Wire Type</li>
+<li>Change Wire Material</li>
+<li>Change Wire Label</li>
+<li>Add Wire Junction</li>
+<li>Remove Wire Junction</li>
+<li>Add Wire Node</li>
+<li>Remove Wire Node</li>
+<li>Auto-Route Wire</li>
+<li>Manual-Route Wire</li>
+<li>Orthogonal Wire Routing</li>
+<li>Curved Wire Routing</li>
+<li>Straight Wire Routing</li>
+<li>Avoid Wire Crossing</li>
+<li>Detect Wire Crossing</li>
+<li>Detect Wire Short Circuit</li>
+<li>Highlight Wire Path</li>
+<li>Trace Wire Connection</li>
+</ol>
+<h3 id="5-component-rotation">5. COMPONENT ROTATION</h3>
+<ol>
+<li>Rotate Component</li>
+<li>Rotate 90 Degrees</li>
+<li>Rotate 180 Degrees</li>
+<li>Rotate 270 Degrees</li>
+<li>Rotate Clockwise</li>
+<li>Rotate Counterclockwise</li>
+<li>Free Rotation</li>
+<li>Rotate Around Center</li>
+<li>Rotate Around Custom Pivot</li>
+<li>Reset Rotation</li>
+</ol>
+<h3 id="6-component-transformation">6. COMPONENT TRANSFORMATION</h3>
+<ol>
+<li>Resize Component</li>
+<li>Scale Component</li>
+<li>Stretch Component</li>
+<li>Flip Horizontally</li>
+<li>Flip Vertically</li>
+<li>Mirror Component</li>
+<li>Skew Component</li>
+<li>Change Component Orientation</li>
+<li>Change Component Dimensions</li>
+<li>Reset Transformation</li>
+</ol>
+<h3 id="7-component-editing">7. COMPONENT EDITING</h3>
+<ol>
+<li>Edit Component</li>
+<li>Edit Component Properties</li>
+<li>Edit Component Name</li>
+<li>Edit Component Label</li>
+<li>Edit Component Value</li>
+<li>Edit Component Description</li>
+<li>Edit Component Parameters</li>
+<li>Edit Component Dimensions</li>
+<li>Edit Component Material</li>
+<li>Edit Component Color</li>
+<li>Edit Component Shape</li>
+<li>Edit Component Symbol</li>
+<li>Edit Component Footprint</li>
+<li>Edit Component Pins</li>
+<li>Edit Component Terminals</li>
+<li>Edit Component Ports</li>
+<li>Edit Component Metadata</li>
+<li>Edit Component Reference ID</li>
+<li>Edit Component Orientation</li>
+<li>Reset Component Properties</li>
+</ol>
+<h3 id="8-component-duplication">8. COMPONENT DUPLICATION</h3>
+<ol>
+<li>Copy Component</li>
+<li>Cut Component</li>
+<li>Paste Component</li>
+<li>Duplicate Component</li>
+<li>Clone Component</li>
+<li>Duplicate Connected Components</li>
+<li>Duplicate Component with Wiring</li>
+<li>Duplicate Component without Wiring</li>
+<li>Create Component Array</li>
+<li>Create Repeated Component Pattern</li>
+</ol>
+<h3 id="9-component-grouping">9. COMPONENT GROUPING</h3>
+<ol>
+<li>Group Components</li>
+<li>Ungroup Components</li>
+<li>Create Component Assembly</li>
+<li>Break Component Assembly</li>
+<li>Add Component to Group</li>
+<li>Remove Component from Group</li>
+<li>Move Group</li>
+<li>Rotate Group</li>
+<li>Resize Group</li>
+<li>Lock Group</li>
+<li>Unlock Group</li>
+<li>Duplicate Group</li>
+<li>Connect Component Groups</li>
+<li>Save Group as Module</li>
+<li>Convert Group to Reusable Component</li>
+</ol>
+<h3 id="10-component-alignment">10. COMPONENT ALIGNMENT</h3>
+<ol>
+<li>Align Left</li>
+<li>Align Right</li>
+<li>Align Top</li>
+<li>Align Bottom</li>
+<li>Align Center</li>
+<li>Align Horizontally</li>
+<li>Align Vertically</li>
+<li>Distribute Horizontally</li>
+<li>Distribute Vertically</li>
+<li>Equalize Spacing</li>
+<li>Snap to Grid</li>
+<li>Snap to Component</li>
+<li>Snap to Connection Point</li>
+<li>Auto-Align Components</li>
+<li>Auto-Arrange Components</li>
+</ol>
+<h3 id="11-component-pin-and-terminal-functions">11. COMPONENT PIN AND TERMINAL FUNCTIONS</h3>
+<ol>
+<li>Select Pin</li>
+<li>Move Pin</li>
+<li>Add Pin</li>
+<li>Delete Pin</li>
+<li>Rename Pin</li>
+<li>Change Pin Number</li>
+<li>Change Pin Type</li>
+<li>Change Pin Direction</li>
+<li>Connect Pin</li>
+<li>Disconnect Pin</li>
+<li>Highlight Pin</li>
+<li>Show Pin Name</li>
+<li>Hide Pin Name</li>
+<li>Show Pin Number</li>
+<li>Hide Pin Number</li>
+<li>Swap Pins</li>
+<li>Lock Pin</li>
+<li>Unlock Pin</li>
+<li>Validate Pin Connection</li>
+<li>Detect Floating Pins</li>
+</ol>
+<h3 id="12-component-layer-functions">12. COMPONENT LAYER FUNCTIONS</h3>
+<ol>
+<li>Move Component to Layer</li>
+<li>Create Component Layer</li>
+<li>Delete Component Layer</li>
+<li>Hide Component Layer</li>
+<li>Show Component Layer</li>
+<li>Lock Component Layer</li>
+<li>Unlock Component Layer</li>
+<li>Change Component Layer</li>
+<li>Bring Component Forward</li>
+<li>Send Component Backward</li>
+<li>Bring Component to Front</li>
+<li>Send Component to Back</li>
+<li>Merge Component Layers</li>
+<li>Duplicate Component Layer</li>
+<li>Isolate Component Layer</li>
+</ol>
+<h3 id="13-component-constraints">13. COMPONENT CONSTRAINTS</h3>
+<ol>
+<li>Lock Component</li>
+<li>Unlock Component</li>
+<li>Fix Component Position</li>
+<li>Apply Distance Constraint</li>
+<li>Apply Angle Constraint</li>
+<li>Apply Alignment Constraint</li>
+<li>Apply Parallel Constraint</li>
+<li>Apply Perpendicular Constraint</li>
+<li>Apply Coincident Constraint</li>
+<li>Apply Tangent Constraint</li>
+<li>Apply Symmetry Constraint</li>
+<li>Apply Rotation Constraint</li>
+<li>Apply Movement Constraint</li>
+<li>Remove Constraint</li>
+<li>Validate Constraints</li>
+</ol>
+<h3 id="14-component-simulation">14. COMPONENT SIMULATION</h3>
+<ol>
+<li>Simulate Component</li>
+<li>Simulate Connected Components</li>
+<li>Start Simulation</li>
+<li>Stop Simulation</li>
+<li>Pause Simulation</li>
+<li>Resume Simulation</li>
+<li>Reset Simulation</li>
+<li>Monitor Component State</li>
+<li>Monitor Component Voltage</li>
+<li>Monitor Component Current</li>
+<li>Monitor Component Power</li>
+<li>Monitor Component Temperature</li>
+<li>Monitor Component Frequency</li>
+<li>Monitor Component Signal</li>
+<li>Display Simulation Results</li>
+<li>Highlight Active Connections</li>
+<li>Detect Simulation Errors</li>
+<li>Inspect Component Behavior</li>
+<li>Animate Component Operation</li>
+<li>Export Simulation Results</li>
+</ol>
+<h3 id="15-component-testing-and-validation">15. COMPONENT TESTING AND VALIDATION</h3>
+<ol>
+<li>Test Component</li>
+<li>Test Connection</li>
+<li>Test Wiring</li>
+<li>Test Circuit</li>
+<li>Check Connectivity</li>
+<li>Check Pin Compatibility</li>
+<li>Check Electrical Rules</li>
+<li>Check Design Rules</li>
+<li>Detect Short Circuits</li>
+<li>Detect Open Circuits</li>
+<li>Detect Overlapping Components</li>
+<li>Detect Invalid Connections</li>
+<li>Detect Missing Connections</li>
+<li>Detect Duplicate Connections</li>
+<li>Detect Component Conflicts</li>
+<li>Highlight Errors</li>
+<li>Show Error Details</li>
+<li>Auto-Fix Supported Errors</li>
+<li>Generate Validation Report</li>
+<li>Clear Validation Results</li>
+</ol>
+<h3 id="16-component-organization">16. COMPONENT ORGANIZATION</h3>
+<ol>
+<li>Rename Component</li>
+<li>Number Component</li>
+<li>Tag Component</li>
+<li>Categorize Component</li>
+<li>Search Component</li>
+<li>Filter Components</li>
+<li>Sort Components</li>
+<li>Hide Component</li>
+<li>Show Component</li>
+<li>Isolate Component</li>
+<li>Highlight Component</li>
+<li>Add Component Notes</li>
+<li>Add Component Comments</li>
+<li>Add Component Documentation</li>
+<li>Assign Component Identifier</li>
+<li>Create Component Hierarchy</li>
+<li>Add Component to Library</li>
+<li>Remove Component from Library</li>
+<li>Save Component Template</li>
+<li>Load Component Template</li>
+</ol>
+<h3 id="17-component-replacement">17. COMPONENT REPLACEMENT</h3>
+<ol>
+<li>Replace Component</li>
+<li>Swap Component</li>
+<li>Change Component Type</li>
+<li>Change Component Model</li>
+<li>Change Component Symbol</li>
+<li>Change Component Footprint</li>
+<li>Replace Component While Preserving Connections</li>
+<li>Replace Component While Preserving Position</li>
+<li>Replace Component While Preserving Properties</li>
+<li>Restore Previous Component</li>
+</ol>
+<h3 id="18-advanced-wiring-and-routing">18. ADVANCED WIRING AND ROUTING</h3>
+<ol>
+<li>Create Wire Bus</li>
+<li>Connect Component to Bus</li>
+<li>Add Bus Entry</li>
+<li>Remove Bus Entry</li>
+<li>Split Bus</li>
+<li>Merge Buses</li>
+<li>Rename Net</li>
+<li>Assign Net Label</li>
+<li>Assign Net Class</li>
+<li>Assign Wire Gauge</li>
+<li>Assign Wire Length</li>
+<li>Calculate Wire Length</li>
+<li>Calculate Wire Resistance</li>
+<li>Calculate Voltage Drop</li>
+<li>Auto-Optimize Wiring</li>
+<li>Route Around Obstacles</li>
+<li>Route Through Waypoints</li>
+<li>Add Wire Waypoint</li>
+<li>Remove Wire Waypoint</li>
+<li>Move Wire Waypoint</li>
+<li>Create Differential Pair</li>
+<li>Route Differential Pair</li>
+<li>Create Wire Harness</li>
+<li>Bundle Wires</li>
+<li>Unbundle Wires</li>
+<li>Create Terminal Block</li>
+<li>Connect to Terminal Block</li>
+<li>Generate Wiring Diagram</li>
+<li>Generate Netlist</li>
+<li>Export Wiring Data</li>
+</ol>
+<h3 id="19-component-interaction-with-the-canvas">19. COMPONENT INTERACTION WITH THE CANVAS</h3>
+<ol>
+<li>Drag Component from Sidebar to Canvas</li>
+<li>Drop Component onto Canvas</li>
+<li>Preview Component Before Placement</li>
+<li>Place Component at Cursor</li>
+<li>Place Multiple Components</li>
+<li>Cancel Component Placement</li>
+<li>Undo Component Placement</li>
+<li>Redo Component Placement</li>
+<li>Show Component Bounding Box</li>
+<li>Show Component Selection Handles</li>
+<li>Show Component Connection Points</li>
+<li>Show Component Alignment Guides</li>
+<li>Show Component Dimensions</li>
+<li>Show Component Coordinates</li>
+<li>Show Component Tooltip</li>
+<li>Open Component Context Menu</li>
+<li>Open Component Properties Panel</li>
+<li>Open Component Quick Actions</li>
+<li>Zoom to Component</li>
+<li>Center Component in View</li>
+</ol>
+<h3 id="20-professional-canvas-interaction-functions">20. PROFESSIONAL CANVAS INTERACTION FUNCTIONS</h3>
+<ol>
+<li>Drag Component Without Disconnecting Wires</li>
+<li>Drag Component and Automatically Reroute Wires</li>
+<li>Move Connected Components Together</li>
+<li>Move Component While Preserving Connection Geometry</li>
+<li>Rotate Component While Maintaining Connections</li>
+<li>Duplicate Component with Existing Connections</li>
+<li>Auto-Snap Wire to Nearest Valid Pin</li>
+<li>Preview Connection Before Completion</li>
+<li>Highlight Valid Connection Targets</li>
+<li>Highlight Invalid Connection Targets</li>
+<li>Prevent Invalid Pin Connections</li>
+<li>Automatically Create Wire Junctions</li>
+<li>Automatically Remove Redundant Junctions</li>
+<li>Automatically Update Connections After Movement</li>
+<li>Automatically Recalculate Wire Paths</li>
+<li>Automatically Update Component Coordinates</li>
+<li>Automatically Update Component Dimensions</li>
+<li>Automatically Update Component Labels</li>
+<li>Automatically Update Netlist</li>
+<li>Automatically Save Canvas Changes</li>
+</ol>
+<h2 id="electrical-engineering-design-library--real-components-for-50-industrial-projects">ELECTRICAL ENGINEERING DESIGN LIBRARY — REAL COMPONENTS FOR 50 INDUSTRIAL PROJECTS</h2>
+<p><strong>Requirement:</strong> Every component must represent a real, commercially available engineering device with an identifiable manufacturer, model number, technical specifications, terminals, and electrical connections.</p>
+<p><strong>No dummy components. No placeholder symbols. No fictional manufacturer part numbers.</strong></p>
+<p>The following is a proposed component library for designing the 50 projects. It is <strong>not a claim that these components are already installed in an accessible CAD library</strong>.</p>
+<h3 id="1-industrial-power-and-distribution-components">1. INDUSTRIAL POWER AND DISTRIBUTION COMPONENTS</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">Real manufacturer / product family</th></tr></thead><tbody>
+<tr><td>1</td><td>Miniature circuit breaker (MCB)</td><td>Siemens SENTRON 5SY</td></tr>
+<tr><td>2</td><td>Molded-case circuit breaker (MCCB)</td><td>Schneider Electric ComPacT NSX</td></tr>
+<tr><td>3</td><td>Air circuit breaker (ACB)</td><td>ABB SACE Emax 2</td></tr>
+<tr><td>4</td><td>Residual-current circuit breaker (RCCB)</td><td>ABB F200</td></tr>
+<tr><td>5</td><td>RCBO</td><td>ABB DS201</td></tr>
+<tr><td>6</td><td>Motor protection circuit breaker</td><td>Siemens SIRIUS 3RV2</td></tr>
+<tr><td>7</td><td>Fuse switch disconnector</td><td>Siemens SENTRON 3NP1</td></tr>
+<tr><td>8</td><td>Industrial fuse</td><td>Eaton Bussmann series</td></tr>
+<tr><td>9</td><td>Fuse holder</td><td>Phoenix Contact</td></tr>
+<tr><td>10</td><td>Switch disconnector</td><td>ABB OT series</td></tr>
+<tr><td>11</td><td>Main isolator</td><td>Schneider Electric TeSys Vario</td></tr>
+<tr><td>12</td><td>Automatic transfer switch</td><td>Socomec ATyS</td></tr>
+<tr><td>13</td><td>Surge protection device</td><td>DEHNguard</td></tr>
+<tr><td>14</td><td>Power distribution block</td><td>Phoenix Contact PTFIX</td></tr>
+<tr><td>15</td><td>Busbar system</td><td>Rittal RiLine</td></tr>
+<tr><td>16</td><td>Current transformer</td><td>Schneider Electric PowerLogic</td></tr>
+<tr><td>17</td><td>Voltage transformer</td><td>ABB instrument transformers</td></tr>
+<tr><td>18</td><td>Multifunction power meter</td><td>Siemens SENTRON PAC</td></tr>
+<tr><td>19</td><td>Energy meter</td><td>Schneider Electric PowerLogic PM5000</td></tr>
+<tr><td>20</td><td>Power quality analyzer</td><td>Janitza UMG 96</td></tr>
+</tbody></table></div>
+<h3 id="2-motor-control-components">2. MOTOR CONTROL COMPONENTS</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">Real manufacturer / product family</th></tr></thead><tbody>
+<tr><td>21</td><td>Three-phase contactor</td><td>Siemens SIRIUS 3RT2</td></tr>
+<tr><td>22</td><td>Reversing contactor assembly</td><td>Schneider Electric TeSys Deca</td></tr>
+<tr><td>23</td><td>Thermal overload relay</td><td>Siemens SIRIUS 3RU2</td></tr>
+<tr><td>24</td><td>Electronic overload relay</td><td>Siemens SIRIUS 3RB3</td></tr>
+<tr><td>25</td><td>Motor starter</td><td>Eaton PKZM0</td></tr>
+<tr><td>26</td><td>Soft starter</td><td>ABB PSTX</td></tr>
+<tr><td>27</td><td>Variable-frequency drive</td><td>Siemens SINAMICS G120</td></tr>
+<tr><td>28</td><td>Compact variable-frequency drive</td><td>ABB ACS580</td></tr>
+<tr><td>29</td><td>Servo drive</td><td>Siemens SINAMICS S210</td></tr>
+<tr><td>30</td><td>Servo motor</td><td>Siemens SIMOTICS S-1FK2</td></tr>
+<tr><td>31</td><td>Three-phase induction motor</td><td>Siemens SIMOTICS GP</td></tr>
+<tr><td>32</td><td>Geared motor</td><td>SEW-EURODRIVE DRN series</td></tr>
+<tr><td>33</td><td>Motor brake</td><td>SEW-EURODRIVE brake systems</td></tr>
+<tr><td>34</td><td>Motor braking resistor</td><td>Siemens SINAMICS accessories</td></tr>
+<tr><td>35</td><td>Motor line reactor</td><td>Schneider Electric Altivar accessories</td></tr>
+<tr><td>36</td><td>EMC filter</td><td>Schaffner FN series</td></tr>
+<tr><td>37</td><td>Motor encoder</td><td>SICK DFS60</td></tr>
+<tr><td>38</td><td>Motor thermistor relay</td><td>Siemens SIRIUS 3RN2</td></tr>
+<tr><td>39</td><td>Motor monitoring relay</td><td>Schneider Electric Harmony Control</td></tr>
+<tr><td>40</td><td>Motor control center</td><td>Siemens SIVACON S8</td></tr>
+</tbody></table></div>
+<h3 id="3-plc-and-industrial-automation-components">3. PLC AND INDUSTRIAL AUTOMATION COMPONENTS</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">Real manufacturer / product family</th></tr></thead><tbody>
+<tr><td>41</td><td>Compact PLC</td><td>Siemens SIMATIC S7-1200</td></tr>
+<tr><td>42</td><td>Modular PLC</td><td>Siemens SIMATIC S7-1500</td></tr>
+<tr><td>43</td><td>Safety PLC</td><td>Siemens SIMATIC S7-1500F</td></tr>
+<tr><td>44</td><td>PLC CPU</td><td>Siemens CPU 1511-1 PN</td></tr>
+<tr><td>45</td><td>Digital input module</td><td>Siemens SM 521</td></tr>
+<tr><td>46</td><td>Digital output module</td><td>Siemens SM 522</td></tr>
+<tr><td>47</td><td>Analog input module</td><td>Siemens SM 531</td></tr>
+<tr><td>48</td><td>Analog output module</td><td>Siemens SM 532</td></tr>
+<tr><td>49</td><td>Remote I/O interface</td><td>Siemens ET 200SP</td></tr>
+<tr><td>50</td><td>Remote I/O station</td><td>WAGO 750 series</td></tr>
+<tr><td>51</td><td>PLC power supply</td><td>Siemens SITOP</td></tr>
+<tr><td>52</td><td>Industrial communication processor</td><td>Siemens SIMATIC CP</td></tr>
+<tr><td>53</td><td>PLC memory card</td><td>Siemens SIMATIC Memory Card</td></tr>
+<tr><td>54</td><td>Industrial Ethernet switch</td><td>Siemens SCALANCE XC</td></tr>
+<tr><td>55</td><td>Industrial router</td><td>Siemens SCALANCE M</td></tr>
+<tr><td>56</td><td>HMI touch panel</td><td>Siemens SIMATIC HMI Unified</td></tr>
+<tr><td>57</td><td>Industrial panel PC</td><td>Siemens SIMATIC IPC</td></tr>
+<tr><td>58</td><td>Industrial edge computer</td><td>Siemens Industrial Edge</td></tr>
+<tr><td>59</td><td>PLC interface relay</td><td>Phoenix Contact PLC-INTERFACE</td></tr>
+<tr><td>60</td><td>Signal conditioner</td><td>Phoenix Contact MINI Analog Pro</td></tr>
+</tbody></table></div>
+<h3 id="4-industrial-sensors">4. INDUSTRIAL SENSORS</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">Real manufacturer / product family</th></tr></thead><tbody>
+<tr><td>61</td><td>Inductive proximity sensor</td><td>SICK IME</td></tr>
+<tr><td>62</td><td>Capacitive proximity sensor</td><td>ifm KI</td></tr>
+<tr><td>63</td><td>Photoelectric sensor</td><td>SICK W4</td></tr>
+<tr><td>64</td><td>Ultrasonic sensor</td><td>Pepperl+Fuchs UC</td></tr>
+<tr><td>65</td><td>Laser distance sensor</td><td>SICK DT</td></tr>
+<tr><td>66</td><td>Magnetic cylinder sensor</td><td>Festo SMT-8M</td></tr>
+<tr><td>67</td><td>Mechanical limit switch</td><td>Schneider Electric XCK</td></tr>
+<tr><td>68</td><td>Rotary encoder</td><td>SICK DFS60</td></tr>
+<tr><td>69</td><td>Linear position sensor</td><td>Balluff BTL</td></tr>
+<tr><td>70</td><td>Pressure transmitter</td><td>Endress+Hauser Cerabar</td></tr>
+<tr><td>71</td><td>Differential pressure transmitter</td><td>Siemens SITRANS P</td></tr>
+<tr><td>72</td><td>Temperature transmitter</td><td>Endress+Hauser iTEMP</td></tr>
+<tr><td>73</td><td>RTD temperature sensor</td><td>WIKA TR series</td></tr>
+<tr><td>74</td><td>Thermocouple</td><td>WIKA TC series</td></tr>
+<tr><td>75</td><td>Flowmeter</td><td>Endress+Hauser Promag</td></tr>
+<tr><td>76</td><td>Level transmitter</td><td>Endress+Hauser Micropilot</td></tr>
+<tr><td>77</td><td>Level switch</td><td>Endress+Hauser Liquiphant</td></tr>
+<tr><td>78</td><td>Conductivity sensor</td><td>Endress+Hauser Memosens</td></tr>
+<tr><td>79</td><td>pH sensor</td><td>Endress+Hauser Memosens CPS</td></tr>
+<tr><td>80</td><td>Vibration sensor</td><td>ifm VSA</td></tr>
+</tbody></table></div>
+<h3 id="5-industrial-control-and-switching">5. INDUSTRIAL CONTROL AND SWITCHING</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">Real manufacturer / product family</th></tr></thead><tbody>
+<tr><td>81</td><td>Start pushbutton</td><td>Schneider Electric Harmony XB5</td></tr>
+<tr><td>82</td><td>Stop pushbutton</td><td>Schneider Electric Harmony XB5</td></tr>
+<tr><td>83</td><td>Emergency-stop device</td><td>Schneider Electric Harmony XB5</td></tr>
+<tr><td>84</td><td>Selector switch</td><td>Schneider Electric Harmony XB5</td></tr>
+<tr><td>85</td><td>Key-operated switch</td><td>Schneider Electric Harmony XB5</td></tr>
+<tr><td>86</td><td>Pilot light</td><td>Schneider Electric Harmony XB5</td></tr>
+<tr><td>87</td><td>Illuminated pushbutton</td><td>Schneider Electric Harmony XB5</td></tr>
+<tr><td>88</td><td>Control relay</td><td>Finder 55 series</td></tr>
+<tr><td>89</td><td>Timer relay</td><td>Siemens SIRIUS 3RP</td></tr>
+<tr><td>90</td><td>Monitoring relay</td><td>Siemens SIRIUS 3UG</td></tr>
+<tr><td>91</td><td>Safety relay</td><td>Pilz PNOZ X</td></tr>
+<tr><td>92</td><td>Safety controller</td><td>Pilz PNOZmulti 2</td></tr>
+<tr><td>93</td><td>Solid-state relay</td><td>Carlo Gavazzi RGC</td></tr>
+<tr><td>94</td><td>Interface relay</td><td>Phoenix Contact PLC-RSC</td></tr>
+<tr><td>95</td><td>Latching relay</td><td>Finder 26 series</td></tr>
+<tr><td>96</td><td>Temperature controller</td><td>Omron E5CC</td></tr>
+<tr><td>97</td><td>PID process controller</td><td>Eurotherm 3200</td></tr>
+<tr><td>98</td><td>Signal isolator</td><td>Phoenix Contact MINI Analog Pro</td></tr>
+<tr><td>99</td><td>Alarm annunciator</td><td>Eaton M22</td></tr>
+<tr><td>100</td><td>Industrial buzzer</td><td>Werma</td></tr>
+</tbody></table></div>
+<h3 id="6-terminals-wiring-and-connection-components">6. TERMINALS, WIRING AND CONNECTION COMPONENTS</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">Real manufacturer / product family</th></tr></thead><tbody>
+<tr><td>101</td><td>Feed-through terminal</td><td>Phoenix Contact UK 5 N</td></tr>
+<tr><td>102</td><td>Ground terminal</td><td>Phoenix Contact USLKG</td></tr>
+<tr><td>103</td><td>Fuse terminal</td><td>Phoenix Contact UK 5-HESI</td></tr>
+<tr><td>104</td><td>Disconnect terminal</td><td>Phoenix Contact UT series</td></tr>
+<tr><td>105</td><td>Sensor terminal</td><td>Phoenix Contact PT series</td></tr>
+<tr><td>106</td><td>Multi-level terminal</td><td>Phoenix Contact ST series</td></tr>
+<tr><td>107</td><td>Terminal jumper</td><td>Phoenix Contact FBS</td></tr>
+<tr><td>108</td><td>Terminal end plate</td><td>Phoenix Contact</td></tr>
+<tr><td>109</td><td>Terminal end clamp</td><td>Phoenix Contact</td></tr>
+<tr><td>110</td><td>DIN rail</td><td>Phoenix Contact NS 35</td></tr>
+<tr><td>111</td><td>Wire duct</td><td>Panduit</td></tr>
+<tr><td>112</td><td>Cable gland</td><td>LAPP SKINTOP</td></tr>
+<tr><td>113</td><td>Cable marker</td><td>Phoenix Contact</td></tr>
+<tr><td>114</td><td>Wire marker</td><td>Weidmüller</td></tr>
+<tr><td>115</td><td>Ferrule</td><td>Weidmüller</td></tr>
+<tr><td>116</td><td>Ring cable lug</td><td>Klauke</td></tr>
+<tr><td>117</td><td>Industrial connector</td><td>Harting Han</td></tr>
+<tr><td>118</td><td>M12 sensor connector</td><td>Phoenix Contact</td></tr>
+<tr><td>119</td><td>Multipole connector</td><td>Harting Han</td></tr>
+<tr><td>120</td><td>Industrial Ethernet connector</td><td>Siemens IE FC RJ45</td></tr>
+</tbody></table></div>
+<h3 id="7-industrial-power-supplies">7. INDUSTRIAL POWER SUPPLIES</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">Real manufacturer / product family</th></tr></thead><tbody>
+<tr><td>121</td><td>24 V DC power supply</td><td>Siemens SITOP PSU6200</td></tr>
+<tr><td>122</td><td>Redundant power supply module</td><td>Siemens SITOP RED</td></tr>
+<tr><td>123</td><td>DC UPS</td><td>Siemens SITOP UPS1600</td></tr>
+<tr><td>124</td><td>Industrial battery module</td><td>Siemens SITOP BAT1600</td></tr>
+<tr><td>125</td><td>DC/DC converter</td><td>Phoenix Contact QUINT</td></tr>
+<tr><td>126</td><td>AC/DC converter</td><td>Mean Well SDR</td></tr>
+<tr><td>127</td><td>Control transformer</td><td>Schneider Electric Phaseo</td></tr>
+<tr><td>128</td><td>Isolation transformer</td><td>BLOCK</td></tr>
+<tr><td>129</td><td>Electronic circuit protector</td><td>Phoenix Contact CAPAROC</td></tr>
+<tr><td>130</td><td>Power monitoring module</td><td>Siemens SITOP</td></tr>
+</tbody></table></div>
+<h3 id="8-pneumatic-and-hydraulic-components">8. PNEUMATIC AND HYDRAULIC COMPONENTS</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">Real manufacturer / product family</th></tr></thead><tbody>
+<tr><td>131</td><td>Pneumatic solenoid valve</td><td>Festo VUVG</td></tr>
+<tr><td>132</td><td>Pneumatic valve terminal</td><td>Festo VTUG</td></tr>
+<tr><td>133</td><td>Pneumatic cylinder</td><td>Festo DSBC</td></tr>
+<tr><td>134</td><td>Compact pneumatic cylinder</td><td>Festo ADN</td></tr>
+<tr><td>135</td><td>Pneumatic gripper</td><td>Festo DHPS</td></tr>
+<tr><td>136</td><td>Air preparation unit</td><td>Festo MS series</td></tr>
+<tr><td>137</td><td>Pressure regulator</td><td>Festo LR</td></tr>
+<tr><td>138</td><td>Pressure sensor</td><td>Festo SPAN</td></tr>
+<tr><td>139</td><td>Flow control valve</td><td>Festo GRLA</td></tr>
+<tr><td>140</td><td>Vacuum generator</td><td>Festo OVEM</td></tr>
+<tr><td>141</td><td>Hydraulic directional valve</td><td>Bosch Rexroth 4WE</td></tr>
+<tr><td>142</td><td>Hydraulic proportional valve</td><td>Bosch Rexroth</td></tr>
+<tr><td>143</td><td>Hydraulic pressure sensor</td><td>Bosch Rexroth</td></tr>
+<tr><td>144</td><td>Hydraulic power unit</td><td>Bosch Rexroth CytroPac</td></tr>
+<tr><td>145</td><td>Hydraulic cylinder</td><td>Bosch Rexroth</td></tr>
+</tbody></table></div>
+<h3 id="9-building-energy-and-power-system-components">9. BUILDING, ENERGY AND POWER SYSTEM COMPONENTS</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">Real manufacturer / product family</th></tr></thead><tbody>
+<tr><td>146</td><td>Solar inverter</td><td>SMA Sunny Tripower</td></tr>
+<tr><td>147</td><td>Hybrid inverter</td><td>Fronius GEN24</td></tr>
+<tr><td>148</td><td>PV DC isolator</td><td>ABB OTDC</td></tr>
+<tr><td>149</td><td>PV surge protector</td><td>DEHNguard</td></tr>
+<tr><td>150</td><td>PV connector</td><td>Stäubli MC4</td></tr>
+<tr><td>151</td><td>Battery inverter</td><td>SMA Sunny Island</td></tr>
+<tr><td>152</td><td>Battery energy storage system</td><td>Tesla Megapack</td></tr>
+<tr><td>153</td><td>EV charging station</td><td>ABB Terra</td></tr>
+<tr><td>154</td><td>EV charging controller</td><td>Phoenix Contact CHARX</td></tr>
+<tr><td>155</td><td>Generator controller</td><td>ComAp InteliLite</td></tr>
+<tr><td>156</td><td>Automatic transfer switch</td><td>Socomec ATyS</td></tr>
+<tr><td>157</td><td>UPS system</td><td>Schneider Electric Galaxy</td></tr>
+<tr><td>158</td><td>Power monitoring meter</td><td>Schneider Electric PowerLogic</td></tr>
+<tr><td>159</td><td>Building automation controller</td><td>Siemens Desigo PXC</td></tr>
+<tr><td>160</td><td>HVAC actuator</td><td>Belimo</td></tr>
+<tr><td>161</td><td>HVAC differential pressure sensor</td><td>Siemens</td></tr>
+<tr><td>162</td><td>Fire alarm interface module</td><td>Siemens Cerberus PRO</td></tr>
+<tr><td>163</td><td>Emergency lighting controller</td><td>Eaton</td></tr>
+<tr><td>164</td><td>Refrigeration controller</td><td>Danfoss AK-CC</td></tr>
+<tr><td>165</td><td>Energy management gateway</td><td>Siemens</td></tr>
+</tbody></table></div>
+<h3 id="10-robotics-and-machine-safety-components">10. ROBOTICS AND MACHINE SAFETY COMPONENTS</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">Real manufacturer / product family</th></tr></thead><tbody>
+<tr><td>166</td><td>Industrial robot</td><td>ABB IRB 1200</td></tr>
+<tr><td>167</td><td>Industrial robot controller</td><td>ABB OmniCore</td></tr>
+<tr><td>168</td><td>Collaborative robot</td><td>Universal Robots UR10e</td></tr>
+<tr><td>169</td><td>Robot gripper</td><td>SCHUNK</td></tr>
+<tr><td>170</td><td>Robot tool changer</td><td>ATI Industrial Automation</td></tr>
+<tr><td>171</td><td>Safety light curtain</td><td>SICK deTec4</td></tr>
+<tr><td>172</td><td>Safety laser scanner</td><td>SICK microScan3</td></tr>
+<tr><td>173</td><td>Safety door switch</td><td>Schmersal AZM</td></tr>
+<tr><td>174</td><td>Safety relay</td><td>Pilz PNOZ</td></tr>
+<tr><td>175</td><td>Safety PLC</td><td>Siemens S7-1500F</td></tr>
+<tr><td>176</td><td>Two-hand control station</td><td>Schneider Electric</td></tr>
+<tr><td>177</td><td>Emergency-stop pushbutton</td><td>Eaton M22</td></tr>
+<tr><td>178</td><td>Safety enabling switch</td><td>EUCHNER</td></tr>
+<tr><td>179</td><td>Safety encoder</td><td>SICK</td></tr>
+<tr><td>180</td><td>Safety-rated drive</td><td>Siemens SINAMICS</td></tr>
+</tbody></table></div>
+<h3 id="11-additional-specialized-components">11. ADDITIONAL SPECIALIZED COMPONENTS</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">#</th><th scope="col">Component</th><th scope="col">Real manufacturer / product family</th></tr></thead><tbody>
+<tr><td>181</td><td>Industrial weighing transmitter</td><td>Siemens SIWAREX</td></tr>
+<tr><td>182</td><td>Load cell</td><td>HBM Z6</td></tr>
+<tr><td>183</td><td>Barcode scanner</td><td>SICK CLV</td></tr>
+<tr><td>184</td><td>RFID reader</td><td>Siemens SIMATIC RF</td></tr>
+<tr><td>185</td><td>Machine vision camera</td><td>Cognex In-Sight</td></tr>
+<tr><td>186</td><td>Industrial lighting</td><td>Banner Engineering</td></tr>
+<tr><td>187</td><td>Industrial network gateway</td><td>HMS Anybus</td></tr>
+<tr><td>188</td><td>Modbus gateway</td><td>Moxa MGate</td></tr>
+<tr><td>189</td><td>Industrial wireless access point</td><td>Siemens SCALANCE W</td></tr>
+<tr><td>190</td><td>Remote telemetry unit</td><td>Schneider Electric SCADAPack</td></tr>
+<tr><td>191</td><td>Data logger</td><td>Campbell Scientific CR1000X</td></tr>
+<tr><td>192</td><td>Industrial alarm dialer</td><td>Ewon</td></tr>
+<tr><td>193</td><td>Industrial vibration monitor</td><td>ifm VSE</td></tr>
+<tr><td>194</td><td>Condition monitoring system</td><td>SKF IMx</td></tr>
+<tr><td>195</td><td>Industrial panel enclosure</td><td>Rittal AX</td></tr>
+<tr><td>196</td><td>Floor-standing enclosure</td><td>Rittal VX25</td></tr>
+<tr><td>197</td><td>Enclosure cooling unit</td><td>Rittal Blue e+</td></tr>
+<tr><td>198</td><td>Enclosure thermostat</td><td>STEGO</td></tr>
+<tr><td>199</td><td>Enclosure heater</td><td>STEGO</td></tr>
+<tr><td>200</td><td>Cabinet fan/filter unit</td><td>Rittal</td></tr>
+</tbody></table></div>
+<hr>
+<h2 id="12-real-project-examples--all-50-projects">12. REAL PROJECT EXAMPLES — ALL 50 PROJECTS</h2>
+<p>Each project below uses real equipment families. The listed equipment is a starting bill of materials, <strong>not a completed or verified electrical design</strong>.</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Project</th><th scope="col">Real components to use</th></tr></thead><tbody>
+<tr><td>01. Reversing motor starter</td><td>Siemens 3RT2, 3RV2, 3RU2, SIMOTICS GP, Harmony XB5</td></tr>
+<tr><td>02. Star–delta starter</td><td>Siemens 3RT2 contactors, 3RP timer, 3RU2 overload, SIMOTICS GP</td></tr>
+<tr><td>03. VFD conveyor</td><td>Siemens S7-1200, SINAMICS G120, SICK W4, SEW DRN</td></tr>
+<tr><td>04. Servo motion cell</td><td>Siemens S7-1500, SINAMICS S210, SIMOTICS S-1FK2, SICK encoders</td></tr>
+<tr><td>05. Duty/standby pump</td><td>ABB PSTX, Siemens S7-1200, Endress+Hauser Cerabar</td></tr>
+<tr><td>06. Segmented MCC</td><td>Siemens SIVACON S8, 3RV2, 3RT2, SENTRON PAC</td></tr>
+<tr><td>07. Industrial fan bank</td><td>ABB ACS580, Siemens S7-1500, SITRANS P</td></tr>
+<tr><td>08. Packaging machine</td><td>Siemens S7-1500, ET 200SP, Festo VUVG, SICK W4</td></tr>
+<tr><td>09. Hoist/crane control</td><td>SEW drives and brakes, Siemens PLC, SICK encoders</td></tr>
+<tr><td>10. Hydraulic power unit</td><td>Bosch Rexroth CytroPac, 4WE valves, Siemens PLC</td></tr>
+<tr><td>11. Modular PLC cabinet</td><td>Siemens S7-1500, ET 200SP, SITOP, SCALANCE</td></tr>
+<tr><td>12. Water-treatment plant</td><td>Siemens S7-1500, Endress+Hauser Memosens, Promag</td></tr>
+<tr><td>13. Wastewater lift station</td><td>Schneider SCADAPack, ABB PSTX, Endress+Hauser Micropilot</td></tr>
+<tr><td>14. Food processing line</td><td>Siemens S7-1500, SEW drives, SICK sensors</td></tr>
+<tr><td>15. Chemical batch reactor</td><td>Siemens S7-1500, Endress+Hauser temperature/pressure instruments</td></tr>
+<tr><td>16. Brewery/CIP skid</td><td>Siemens PLC, Endress+Hauser Promag, Memosens sensors</td></tr>
+<tr><td>17. Industrial oven</td><td>Eurotherm 3200, WIKA thermocouples, Carlo Gavazzi SSR</td></tr>
+<tr><td>18. HVAC AHU</td><td>Siemens Desigo PXC, Belimo actuators, Siemens sensors</td></tr>
+<tr><td>19. Cold storage</td><td>Danfoss AK-CC, pressure sensors, refrigeration actuators</td></tr>
+<tr><td>20. Warehouse sorter</td><td>Siemens S7-1500, SINAMICS G120, SICK scanners</td></tr>
+<tr><td>21. LV distribution board</td><td>ABB SACE Emax 2, ComPacT NSX, PowerLogic</td></tr>
+<tr><td>22. Industrial subdistribution</td><td>Siemens SENTRON, Janitza UMG, Phoenix terminals</td></tr>
+<tr><td>23. Emergency lighting</td><td>Eaton emergency lighting equipment, Socomec ATS</td></tr>
+<tr><td>24. Building automation</td><td>Siemens Desigo PXC, Belimo, Siemens field sensors</td></tr>
+<tr><td>25. Solar PV</td><td>SMA Sunny Tripower, Stäubli MC4, ABB OTDC, DEHN</td></tr>
+<tr><td>26. Battery storage</td><td>Tesla Megapack, Siemens monitoring equipment</td></tr>
+<tr><td>27. EV charging</td><td>ABB Terra, Phoenix Contact CHARX, PowerLogic</td></tr>
+<tr><td>28. Generator ATS</td><td>ComAp InteliLite, Socomec ATyS, SENTRON PAC</td></tr>
+<tr><td>29. UPS bypass</td><td>Schneider Galaxy, Socomec switching, PowerLogic</td></tr>
+<tr><td>30. Data-center alarms</td><td>Siemens PLC, Phoenix Contact relays, Rittal enclosures</td></tr>
+<tr><td>31. Robotic welding</td><td>ABB IRB 1200, OmniCore, Siemens safety PLC</td></tr>
+<tr><td>32. CNC auxiliary controls</td><td>Siemens S7-1500, SINAMICS, SICK sensors</td></tr>
+<tr><td>33. Assembly-line safety</td><td>Pilz PNOZmulti 2, SICK deTec4, Schmersal AZM</td></tr>
+<tr><td>34. Pneumatic pick-and-place</td><td>Festo DSBC, VUVG, SMT-8M, Siemens PLC</td></tr>
+<tr><td>35. Injection molding</td><td>Siemens PLC, Bosch Rexroth hydraulics, WIKA sensors</td></tr>
+<tr><td>36. Printing press</td><td>Siemens SINAMICS S210, S7-1500, SICK encoders</td></tr>
+<tr><td>37. Textile machine</td><td>ABB ACS580, Siemens PLC, SICK sensors</td></tr>
+<tr><td>38. Pharmaceutical filling</td><td>Siemens PLC, Festo pneumatics, Cognex vision</td></tr>
+<tr><td>39. Automated palletizer</td><td>ABB robot, Siemens PLC, SICK scanners</td></tr>
+<tr><td>40. Industrial test bench</td><td>Siemens PLC, HBM load cells, Janitza meters</td></tr>
+<tr><td>41. IEC machine panel</td><td>Siemens SIRIUS, SIMATIC, Phoenix Contact, Rittal</td></tr>
+<tr><td>42. NFPA 79 machine panel</td><td>Rockwell Automation, Allen-Bradley, Panduit</td></tr>
+<tr><td>43. UL 508A panel example</td><td>Rockwell Automation, Eaton, Panduit, Rittal</td></tr>
+<tr><td>44. Marshalling cabinet</td><td>Phoenix Contact terminals, Weidmüller markers, Harting</td></tr>
+<tr><td>45. Marine auxiliary panel</td><td>ABB switching, Siemens monitoring, approved marine equipment</td></tr>
+<tr><td>46. Irrigation automation</td><td>Siemens S7-1200, Festo valves, Endress+Hauser sensors</td></tr>
+<tr><td>47. Railway auxiliary controls</td><td>Siemens PLC, Phoenix Contact terminals, industrial relays</td></tr>
+<tr><td>48. Mining ventilation</td><td>ABB ACS580, Siemens PLC, industrial sensors</td></tr>
+<tr><td>49. Hospital auxiliary alarms</td><td>Siemens monitoring, Phoenix Contact relays, Rittal cabinets</td></tr>
+<tr><td>50. Training laboratory</td><td>Siemens S7-1200, SIRIUS contactors, Festo valves, SICK sensors</td></tr>
+</tbody></table></div>
+<hr>
+<h2 id="13-component-data-required-inside-the-engineering-canvas">13. COMPONENT DATA REQUIRED INSIDE THE ENGINEERING CANVAS</h2>
+<p>Every real component entered into the library should contain these <strong>30 fields</strong>:</p>
+<ol>
+<li>Manufacturer</li>
+<li>Manufacturer part number</li>
+<li>Product family</li>
+<li>Component category</li>
+<li>Component description</li>
+<li>Electrical symbol</li>
+<li>IEC symbol representation</li>
+<li>ANSI/NFPA symbol representation, where applicable</li>
+<li>Rated operating voltage</li>
+<li>Rated operating current</li>
+<li>Rated power</li>
+<li>Operating frequency</li>
+<li>Terminal numbers</li>
+<li>Terminal names</li>
+<li>Pin definitions</li>
+<li>Connection types</li>
+<li>Electrical characteristics</li>
+<li>Mechanical dimensions</li>
+<li>Mounting method</li>
+<li>Protection rating</li>
+<li>Operating temperature</li>
+<li>Manufacturer datasheet</li>
+<li>Manufacturer installation manual</li>
+<li>Wiring diagram</li>
+<li>Connection diagram</li>
+<li>Compatible accessories</li>
+<li>Compatible components</li>
+<li>Component reference designation</li>
+<li>Component revision/version</li>
+<li>Verified source and verification date</li>
+</ol>
+<p><strong>Important:</strong> Not every field applies to every component. A mechanical enclosure, for example, does not have an operating current or electrical pinout.</p>
+<hr>
+<h2 id="14-real-engineering-project-documentation--100-sheets-per-project">14. REAL ENGINEERING PROJECT DOCUMENTATION — 100+ SHEETS PER PROJECT</h2>
+<p>Each of the 50 projects should have its own independent documentation package.</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Sheet range</th><th scope="col">Documentation</th></tr></thead><tbody>
+<tr><td>001–005</td><td>Cover, project information, revision history</td></tr>
+<tr><td>006–010</td><td>Drawing index and standards</td></tr>
+<tr><td>011–020</td><td>Electrical power distribution</td></tr>
+<tr><td>021–030</td><td>Motor and drive circuits</td></tr>
+<tr><td>031–040</td><td>PLC and control circuits</td></tr>
+<tr><td>041–050</td><td>Sensors and instrumentation</td></tr>
+<tr><td>051–060</td><td>Safety and interlocking circuits</td></tr>
+<tr><td>061–070</td><td>Terminal and wiring diagrams</td></tr>
+<tr><td>071–080</td><td>Cable schedules and connections</td></tr>
+<tr><td>081–090</td><td>Equipment layouts and panel drawings</td></tr>
+<tr><td>091–100</td><td>Bills of materials, testing and commissioning</td></tr>
+<tr><td>101–110</td><td>Installation and maintenance documentation</td></tr>
+<tr><td>111–120</td><td>Calculations, verification and project-specific documentation</td></tr>
+</tbody></table></div>
+<p><strong>120 sheets per project × 50 projects = 6,000 sheets.</strong></p>
+<p>These are proposed documentation structures, not completed drawings. Sheet allocation must be adapted to each project&#x27;s actual topology, and every sheet must contain meaningful project-specific information.</p>
+<hr></article></main><footer><strong>HEPHZIBAH BEHULAH</strong><nav aria-label="Our five brands"><a class="brand" title="Elektroniker" aria-label="Elektroniker" href="https://hephzibahbehulah.com/products?brand=Elektroniker"><span aria-hidden="true">⚡</span><span class="brand-name">Elektroniker</span></a><a class="brand" title="Trading" aria-label="Trading" href="https://hephzibahbehulah.com/products?brand=Trading"><span aria-hidden="true">📈</span><span class="brand-name">Trading</span></a><a class="brand" title="AI" aria-label="AI" href="https://hephzibahbehulah.com/products?brand=AI"><span aria-hidden="true">🤖</span><span class="brand-name">AI</span></a><a class="brand" title="Evangelist" aria-label="Evangelist" href="https://hephzibahbehulah.com/products?brand=Evangelist"><span aria-hidden="true">✝️</span><span class="brand-name">Evangelist</span></a><a class="brand" title="Politics" aria-label="Politics" href="https://hephzibahbehulah.com/products?brand=Politics"><span aria-hidden="true">🏛️</span><span class="brand-name">Politics</span></a></nav><nav aria-label="Contact and social links"><a href="https://hephzibahbehulah.com/about">About</a><a href="https://hephzibahbehulah.com/contact">Contact</a><a href="https://hephzibahbehulah.com/">Website</a><a href="https://github.com/HephzibahBehulah">GitHub</a><a href="https://www.facebook.com/Hephzibahbehulah/">Facebook</a><a href="https://x.com/HephzibaBehulah">X</a><a href="https://www.instagram.com/hephzibahbehulah/">Instagram</a><a href="https://www.tiktok.com/@hephzibahbhehulah">TikTok</a><a href="https://www.linkedin.com/in/isaacoluwoleadigun/">LinkedIn</a></nav></footer></body></html>

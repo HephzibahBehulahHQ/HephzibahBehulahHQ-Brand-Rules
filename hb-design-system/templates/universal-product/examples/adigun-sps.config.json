@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 4,
+  "exampleFor": "AdigunSPs",
+  "brandKey": "elektroniker",
+  "product": {
+    "name": "AdigunSPs",
+    "description": "PLC programming application",
+    "repository": "HephzibahBehulahHQ/AdigunSPs",
+    "legacyRepository": "HephzibahBehulah/VoltPro-AdigunSPs"
+  },
+  "references": {
+    "corporateWebsiteRepository": "HephzibahBehulahHQ/HephzibahBehulahHQ.github.io",
+    "designSystemRepository": "HephzibahBehulahHQ/HephzibahBehulahHQ.github.io",
+    "divisionRepository": "HephzibahBehulahHQ/HephzibahBehulahHQ.github.io",
+    "foundationPaths": {
+      "policy": "hb-AI-policy",
+      "design": "hb-design-system",
+      "canvas": "hb-canvas-and-symbols",
+      "navigation": "global-navigation",
+      "studio": "global-studio-interface",
+      "accounts": "global-accounts-and-trials",
+      "media": "global-media-and-content"
+    }
+  },
+  "features": {
+    "languages": [
+      "en",
+      "de",
+      "yo",
+      "pcm"
+    ],
+    "defaultLanguage": "en",
+    "themeSwitcher": true,
+    "adigunBot": {
+      "enabled": true,
+      "displayName": "Adigun BOT",
+      "mode": "product-aware",
+      "actionsRequireConfirmation": true
+    },
+    "accounts": {
+      "enabled": true,
+      "provider": "supabase",
+      "emailPassword": true,
+      "profileAvatar": true,
+      "guestAccess": {
+        "enabled": true,
+        "trialMinutes": 10,
+        "permanentSaving": false
+      }
+    },
+    "projects": {
+      "localSaving": true,
+      "cloudSaving": true,
+      "ownerScopedAccess": true
+    },
+    "administration": {
+      "owner": "Hephzibah Behulah",
+      "serverAuthorizedRoles": true
+    }
+  },
+  "links": {
+    "documentation": null,
+    "support": null
+  },
+  "integrations": {
+    "assistantEndpoint": null,
+    "productActionAdapter": null,
+    "supabaseProject": null,
+    "cloudflareDeployment": null
+  },
+  "branding": {
+    "logoPolicy": "single-corporate-logo",
+    "corporateLogo": {
+      "asset": "assets/corporate/hephzibah-behulah-official.jpg",
+      "status": "uploaded",
+      "source": "user-supplied official logo image",
+      "alt": "Hephzibah Behulah"
+    },
+    "header": {
+      "productWordmark": true,
+      "divisionTextLabel": true,
+      "additionalBrandLogos": false,
+      "profilePosition": "top-right"
+    }
+  },
+  "adoption": {
+    "immutableRevisionRequired": true,
+    "recordInProductRepository": true,
+    "sourceSnapshotManifest": "migration/source-manifest.json"
+  },
+  "requirements": {
+    "guestDurationMs": 240000,
+    "guestStart": "studio-entry",
+    "landingFree": true,
+    "productAccountsIndependent": true,
+    "studioBodyScroll": false,
+    "componentDefaultZoom": 1.0
+  }
+}
