@@ -51,3 +51,11 @@ Every product landing provides working language and theme selection. Place both 
 Language selection changes the supported interface copy, identifies the selected language and persists through navigation and reload when browser storage is available. Offer only genuinely supported languages. Document any original-language engineering references or specialist terminology; do not translate user-authored project data. Theme selection changes actual interface colours, preserves legible text/focus/active states and persists into the same product's Studio. Respect existing system-theme behaviour where supported.
 
 Test the controls using actual mouse, touch and keyboard interactions on phone, short landscape and laptop layouts. Reopen a previously accepted landing if either control is missing, decorative, clipped or covered. Each product owns its preference code and assets; it never fetches a shared notebook script at runtime.
+
+## Four required interface languages
+
+Every product landing and native Studio must provide English (en), German (de), Yorùbá (yo) and Nigerian Pidgin (pcm). Do not remove Yoruba or Nigerian Pidgin when adding a new landing or a shared header. Keep the existing theme, account and search requirements.
+
+Each selection must change real common interface labels, learning instructions and navigation, remain legible on mobile and laptop, and persist across landing/Studio navigation and reload. Test all four choices; a selector that only changes its own label or the HTML language attribute is incomplete. Keep user-authored project text, engineering identifiers and quoted source editions unchanged. Disclose untranslated specialist material honestly.
+
+Reopen a previous release when any of these four languages is absent or nonfunctional. Documentation updates alone do not install translations in independent products.
