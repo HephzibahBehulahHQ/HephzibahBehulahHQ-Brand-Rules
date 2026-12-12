@@ -43,3 +43,11 @@ See the global-navigation, global-studio-interface, global-accounts-and-trials a
 - Complete one product’s brand, genuine promotional card, film/ad media, landing, navigation and native Studio checks before starting another. Record what was actually tested; reopen a completed item when the owner reports a defect. Preserve approved native interfaces and independent repositories.
 
 For landing simulators, reserve a fixed working area: the preview and all controls must remain visible together with the company header and footer. No page or panel scrolling is acceptable to perform the basic simulation. Optional substantive help or films may open in a separate view or accessible panel.
+
+## Required language and appearance controls
+
+Every product landing provides working language and theme selection. Place both in reachable navigation or an accessible, closeable preferences panel without hiding the five brands or covering the content. The visitor can use them before entering a trial.
+
+Language selection changes the supported interface copy, identifies the selected language and persists through navigation and reload when browser storage is available. Offer only genuinely supported languages. Document any original-language engineering references or specialist terminology; do not translate user-authored project data. Theme selection changes actual interface colours, preserves legible text/focus/active states and persists into the same product's Studio. Respect existing system-theme behaviour where supported.
+
+Test the controls using actual mouse, touch and keyboard interactions on phone, short landscape and laptop layouts. Reopen a previously accepted landing if either control is missing, decorative, clipped or covered. Each product owns its preference code and assets; it never fetches a shared notebook script at runtime.
