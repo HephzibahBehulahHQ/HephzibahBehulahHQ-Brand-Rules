@@ -35,6 +35,6 @@ Read [the retirement checklist](migration/RETIREMENT.md) before deleting old rep
 
 ## Validation and publishing
 
-Run `python3 scripts/validate_foundations.py`, `python3 -m unittest discover -s tests`, and `python3 scripts/build_site.py --check`. Run `python3 scripts/build_site.py` to regenerate the committed standards website. The validation workflow does not deploy. The existing GitHub Pages publisher serves the committed website; CNAME is preserved and the source/archive folders are excluded by _config.yml.
+Run `python3 scripts/validate_foundations.py`, `python3 -m unittest discover -s tests`, and `python3 scripts/build_site.py --check`. Run `python3 scripts/build_site.py` to regenerate the committed standards website. The single workflow validates PRs and publishes only validated main commits to the existing GitHub Pages site. Its explicit artifact allowlist includes the 47 HTML pages, approved assets and unchanged CNAME; source prompts and migration snapshots are not website artifacts. Pages already uses the GitHub Actions source setting. Deployment artifacts expire after one day.
 
 [Agent guidance](AGENTS.md) · [Repository scope](docs/repository-scope.md) · [Live standards](standards/index.html)
