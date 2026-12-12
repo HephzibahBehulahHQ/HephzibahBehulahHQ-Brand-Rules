@@ -14,6 +14,7 @@ def stage(destination):
  for file in ('index.html','CNAME'):
   shutil.copy2(ROOT/file,destination/file)
  pages=list(destination.rglob('*.html'))
- if len(pages)!=47:raise ValueError(f'Expected 47 pages; got {len(pages)}')
+ expected=len(list((ROOT/'standards').rglob('index.html')))+1
+ if len(pages)!=expected or expected<2:raise ValueError(f'Expected {expected} pages; got {len(pages)}')
  print(f'Staged {len(pages)} public pages; source snapshots, policies and migration records remain outside the artifact')
 if __name__=='__main__':stage(sys.argv[1])

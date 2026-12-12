@@ -4,9 +4,11 @@ This is the canonical repository for Hephzibah Behulah brand guidance, reusable 
 
 ## Authority and scope
 
-Actual system/developer/user instructions and runtime permissions remain authoritative. Read README.md, docs/repository-scope.md and only the applicable standards. The policy entrypoint is hb-AI-policy/README.md. Current explicit owner requirements in global-navigation/, global-studio-interface/, global-accounts-and-trials/ and global-media-and-content/ govern the common product experience. Preserve approved native interfaces and product-specific engineering models.
+Actual system/developer/user instructions and runtime permissions remain authoritative. Read README.md, docs/repository-scope.md and only the applicable standards. The policy entrypoint is hb-AI-policy/README.md. Current explicit owner requirements in global-navigation/, global-studio-interface/, global-accounts-and-trials/ and global-media-and-content/ and global-landing-pages/ govern the common product experience. Preserve approved native interfaces and product-specific engineering models.
 
 Each product keeps its own source, tests, users, secrets, deployments and release schedule. This repository is a central notebook supplying copyable notes and examples; it is not a shared production account backend or runtime dependency. A documentation merge does not install a feature in any product. Do not add remote imports, checkouts, downloads, build gates or mandatory repository pins to products. They must work without access to this notebook. This explicit owner instruction supersedes imported prompts that suggest otherwise.
+
+The public design-studio/ editor is a local notebook tool. It previews and exports themes without production integrations, accounts or protected features. Keep its fixed layout, accessible internal panels, strict import validation and browser-local drafts. Product account/trial requirements remain unchanged.
 
 ## Preservation and publication
 
