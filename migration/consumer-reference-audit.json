@@ -1,0 +1,794 @@
+{
+  "checkedDate": "2026-12-12",
+  "scope": "GitHub default-branch indexed search across the connected organisation; not a complete unindexed/history/settings audit.",
+  "deletionReady": false,
+  "findings": [
+    {
+      "name": "hb-design-system",
+      "hits": [
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/AGENTS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-elektroniker/blob/1daeed88df067a235b33516fb4cce111350ab80c/AGENTS.md"
+        },
+        {
+          "path": "Policy.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunFreeDocEditor/blob/fdffa273faa575e49ead609f4f3f48bc624e2370/Policy.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-politics/blob/3fb28f5f7f3c7ccd0ad7e6fd90b9cf00659b744c/AGENTS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunCabinLighting/blob/e90f3b7b0782da676566dc4383ba646e8f25a9c1/AGENTS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-trading/blob/65b28cfc20925494b056321d57955e304eb09ac7/AGENTS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-evangelism/blob/239352d924e27af6e8318afba65985e6a67b964a/AGENTS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-artificial-intelligence/blob/4d4eb7e9108f88f6a406cec52e3e9a551eb09bdd/AGENTS.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-elektroniker/blob/1daeed88df067a235b33516fb4cce111350ab80c/README.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-trading/blob/65b28cfc20925494b056321d57955e304eb09ac7/README.md"
+        },
+        {
+          "path": "docs/LICENSING.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/docs/LICENSING.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-artificial-intelligence/blob/4d4eb7e9108f88f6a406cec52e3e9a551eb09bdd/README.md"
+        },
+        {
+          "path": "policies/governance.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/policies/governance.md"
+        },
+        {
+          "path": "assets/brand/README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunSimulator/blob/9fbf992461eb38c4d999e9f4e0ef431388f18392/assets/brand/README.md"
+        },
+        {
+          "path": "docs/REFERENCE_AUDIT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/Adigun-AiBible/blob/5d785728ed36eb1c764000eb1f2459454c060c5d/docs/REFERENCE_AUDIT.md"
+        },
+        {
+          "path": "docs/repository-scope.md",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/docs/repository-scope.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-evangelism/blob/239352d924e27af6e8318afba65985e6a67b964a/README.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-politics/blob/3fb28f5f7f3c7ccd0ad7e6fd90b9cf00659b744c/README.md"
+        },
+        {
+          "path": "docs/BRAND_INTEGRATION.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunFreeDocEditor/blob/fdffa273faa575e49ead609f4f3f48bc624e2370/docs/BRAND_INTEGRATION.md"
+        },
+        {
+          "path": "docs/MILESTONE_0_AUDIT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/MILESTONE_0_AUDIT.md"
+        },
+        {
+          "path": "docs/migration-manifest.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/docs/migration-manifest.md"
+        },
+        {
+          "path": "docs/REFERENCE_MANIFEST.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/docs/REFERENCE_MANIFEST.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/README.md"
+        },
+        {
+          "path": "packages/design-tokens/README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/packages/design-tokens/README.md"
+        },
+        {
+          "path": "standards/repository-ownership.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/standards/repository-ownership.md"
+        },
+        {
+          "path": "src/data/loadCompany.js",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/src/data/loadCompany.js"
+        },
+        {
+          "path": "ASSETS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/ASSETS.md"
+        },
+        {
+          "path": "docs/M0_AUDIT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunLightDesign/blob/fcd780d90ef22f10a87dbe59886375caaaa579aa/docs/M0_AUDIT.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunIoT/blob/d88ceac99d0f6db101b217208d2934210bf188b1/AGENTS.md"
+        },
+        {
+          "path": "Adigun Game bank pursuing goals and template.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/Adigun Game bank pursuing goals and template.md"
+        },
+        {
+          "path": "DESIGN_DECISIONS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/DESIGN_DECISIONS.md"
+        },
+        {
+          "path": "docs/agent/DECISIONS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/agent/DECISIONS.md"
+        },
+        {
+          "path": "docs/STANDARDS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/docs/STANDARDS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/AGENTS.md"
+        },
+        {
+          "path": "game3/README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/game3/README.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunSPs/blob/0393298e6cf10b98fa149a7ce1fc096f88a0a14b/README.md"
+        },
+        {
+          "path": "MASTER_PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/MASTER_PROMPT.md"
+        },
+        {
+          "path": "Plangoals.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunSimulator/blob/9fbf992461eb38c4d999e9f4e0ef431388f18392/Plangoals.md"
+        },
+        {
+          "path": "NEWPROMPT.MD",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunDrawSheet/blob/cbfd1273c5f120a5ead8b178793d2aac38ffbad0/NEWPROMPT.MD"
+        },
+        {
+          "path": "PROPOSED PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunIoT/blob/d88ceac99d0f6db101b217208d2934210bf188b1/PROPOSED PROMPT.md"
+        },
+        {
+          "path": "POWER GRID PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/POWER GRID PROMPT.md"
+        },
+        {
+          "path": "docs/references/global-template-adoption.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/references/global-template-adoption.md"
+        },
+        {
+          "path": "index.html",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/index.html"
+        },
+        {
+          "path": "docs/INTERACTION_DELIVERY.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunSimulator/blob/9fbf992461eb38c4d999e9f4e0ef431388f18392/docs/INTERACTION_DELIVERY.md"
+        },
+        {
+          "path": "docs/CODEX_MASTER_PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunCabinLighting/blob/e90f3b7b0782da676566dc4383ba646e8f25a9c1/docs/CODEX_MASTER_PROMPT.md"
+        },
+        {
+          "path": "docs/MASTER_SPECIFICATION.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/MASTER_SPECIFICATION.md"
+        },
+        {
+          "path": "product.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/Adigun-AiBible/blob/5d785728ed36eb1c764000eb1f2459454c060c5d/product.config.json"
+        },
+        {
+          "path": "product.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/product.config.json"
+        },
+        {
+          "path": "docs/ELECTRICAL_LOAD_CALCULATOR.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/docs/ELECTRICAL_LOAD_CALCULATOR.md"
+        },
+        {
+          "path": "scripts/check-product-template.mjs",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/scripts/check-product-template.mjs"
+        },
+        {
+          "path": "adigunaiautocad pursuing goal.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunAiAutoCad/blob/e2e27d2f231cb544e83099624861ccea9572b168/adigunaiautocad pursuing goal.md"
+        },
+        {
+          "path": "components/AdigunBot/floating-window.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/components/AdigunBot/floating-window.md"
+        },
+        {
+          "path": "product.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunCabinLighting/blob/e90f3b7b0782da676566dc4383ba646e8f25a9c1/product.config.json"
+        },
+        {
+          "path": "AdigunPowerLab  Pursuing Goal prompt.txt",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/AdigunPowerLab  Pursuing Goal prompt.txt"
+        },
+        {
+          "path": "AdidunEplanAI Master PlanGoals",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/AdidunEplanAI Master PlanGoals"
+        },
+        {
+          "path": "product.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/product.config.json"
+        },
+        {
+          "path": "templates/universal-product/product.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/templates/universal-product/product.config.json"
+        },
+        {
+          "path": "templates/universal-product/examples/adigun-sps.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/templates/universal-product/examples/adigun-sps.config.json"
+        },
+        {
+          "path": "templates/universal-product/public-showcase.schema.json",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/templates/universal-product/public-showcase.schema.json"
+        },
+        {
+          "path": "tests/loadCompany.test.js",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/tests/loadCompany.test.js"
+        },
+        {
+          "path": "tests/readme.test.js",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunSPs/blob/0393298e6cf10b98fa149a7ce1fc096f88a0a14b/tests/readme.test.js"
+        }
+      ],
+      "possiblyTruncated": false
+    },
+    {
+      "name": "hb-canvas-and-symbols",
+      "hits": [],
+      "possiblyTruncated": false
+    },
+    {
+      "name": "hb-AI-policy",
+      "hits": [
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/AGENTS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-elektroniker/blob/1daeed88df067a235b33516fb4cce111350ab80c/AGENTS.md"
+        },
+        {
+          "path": "Policy.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunFreeDocEditor/blob/fdffa273faa575e49ead609f4f3f48bc624e2370/Policy.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-politics/blob/3fb28f5f7f3c7ccd0ad7e6fd90b9cf00659b744c/AGENTS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunCabinLighting/blob/e90f3b7b0782da676566dc4383ba646e8f25a9c1/AGENTS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-trading/blob/65b28cfc20925494b056321d57955e304eb09ac7/AGENTS.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/README.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-evangelism/blob/239352d924e27af6e8318afba65985e6a67b964a/AGENTS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/AGENTS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-artificial-intelligence/blob/4d4eb7e9108f88f6a406cec52e3e9a551eb09bdd/AGENTS.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-elektroniker/blob/1daeed88df067a235b33516fb4cce111350ab80c/README.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-trading/blob/65b28cfc20925494b056321d57955e304eb09ac7/README.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/AGENTS.md"
+        },
+        {
+          "path": "CODEX_START_HERE.md",
+          "url": "https://github.com/HephzibahBehulahHQ/Adigun-AiBible/blob/5d785728ed36eb1c764000eb1f2459454c060c5d/CODEX_START_HERE.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-artificial-intelligence/blob/4d4eb7e9108f88f6a406cec52e3e9a551eb09bdd/README.md"
+        },
+        {
+          "path": "policies/governance.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/policies/governance.md"
+        },
+        {
+          "path": "docs/REFERENCE_AUDIT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/Adigun-AiBible/blob/5d785728ed36eb1c764000eb1f2459454c060c5d/docs/REFERENCE_AUDIT.md"
+        },
+        {
+          "path": "docs/repository-scope.md",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/docs/repository-scope.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-evangelism/blob/239352d924e27af6e8318afba65985e6a67b964a/README.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-politics/blob/3fb28f5f7f3c7ccd0ad7e6fd90b9cf00659b744c/README.md"
+        },
+        {
+          "path": "docs/BRAND_INTEGRATION.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunFreeDocEditor/blob/fdffa273faa575e49ead609f4f3f48bc624e2370/docs/BRAND_INTEGRATION.md"
+        },
+        {
+          "path": "docs/migration-manifest.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/docs/migration-manifest.md"
+        },
+        {
+          "path": "templates/product-AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/templates/product-AGENTS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/AGENTS.md"
+        },
+        {
+          "path": "docs/MILESTONE_0_AUDIT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/MILESTONE_0_AUDIT.md"
+        },
+        {
+          "path": "components/AdigunBot/README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/components/AdigunBot/README.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/AGENTS.md"
+        },
+        {
+          "path": "standards/repository-ownership.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/standards/repository-ownership.md"
+        },
+        {
+          "path": "AGENT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/Adigun-AiBible/blob/5d785728ed36eb1c764000eb1f2459454c060c5d/AGENT.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/README.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunIoT/blob/d88ceac99d0f6db101b217208d2934210bf188b1/AGENTS.md"
+        },
+        {
+          "path": "Adigun Game bank pursuing goals and template.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/Adigun Game bank pursuing goals and template.md"
+        },
+        {
+          "path": "DESIGN_DECISIONS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/DESIGN_DECISIONS.md"
+        },
+        {
+          "path": "docs/agent/DECISIONS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/agent/DECISIONS.md"
+        },
+        {
+          "path": "docs/REFERENCE_MANIFEST.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/docs/REFERENCE_MANIFEST.md"
+        },
+        {
+          "path": "docs/STANDARDS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/docs/STANDARDS.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/AGENTS.md"
+        },
+        {
+          "path": "MASTER_PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/MASTER_PROMPT.md"
+        },
+        {
+          "path": "NEWPROMPT.MD",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunDrawSheet/blob/cbfd1273c5f120a5ead8b178793d2aac38ffbad0/NEWPROMPT.MD"
+        },
+        {
+          "path": "game24/README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/game24/README.md"
+        },
+        {
+          "path": "PROPOSED PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunIoT/blob/d88ceac99d0f6db101b217208d2934210bf188b1/PROPOSED PROMPT.md"
+        },
+        {
+          "path": "docs/references/global-template-adoption.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/references/global-template-adoption.md"
+        },
+        {
+          "path": "docs/CODEX_MASTER_PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunCabinLighting/blob/e90f3b7b0782da676566dc4383ba646e8f25a9c1/docs/CODEX_MASTER_PROMPT.md"
+        },
+        {
+          "path": "scripts/check-product-template.mjs",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/scripts/check-product-template.mjs"
+        },
+        {
+          "path": "components/AdigunBot/floating-window.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/components/AdigunBot/floating-window.md"
+        },
+        {
+          "path": "components/AdigunBot/platform-integration-and-verification.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/components/AdigunBot/platform-integration-and-verification.md"
+        },
+        {
+          "path": "AdigunPowerLab  Pursuing Goal prompt.txt",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/AdigunPowerLab  Pursuing Goal prompt.txt"
+        },
+        {
+          "path": "product.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/product.config.json"
+        }
+      ],
+      "possiblyTruncated": false
+    },
+    {
+      "name": "hb-elektroniker",
+      "hits": [
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunCabinLighting/blob/e90f3b7b0782da676566dc4383ba646e8f25a9c1/AGENTS.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-elektroniker/blob/1daeed88df067a235b33516fb4cce111350ab80c/README.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/README.md"
+        },
+        {
+          "path": "policies/governance.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/policies/governance.md"
+        },
+        {
+          "path": "docs/MILESTONE_0_AUDIT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/MILESTONE_0_AUDIT.md"
+        },
+        {
+          "path": "docs/STANDARDS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/docs/STANDARDS.md"
+        },
+        {
+          "path": "docs/migration-manifest.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/docs/migration-manifest.md"
+        },
+        {
+          "path": "docs/M0_AUDIT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunLightDesign/blob/fcd780d90ef22f10a87dbe59886375caaaa579aa/docs/M0_AUDIT.md"
+        },
+        {
+          "path": "docs/agent/DECISIONS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/agent/DECISIONS.md"
+        },
+        {
+          "path": "docs/REFERENCE_MANIFEST.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/docs/REFERENCE_MANIFEST.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/AGENTS.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunSPs/blob/0393298e6cf10b98fa149a7ce1fc096f88a0a14b/README.md"
+        },
+        {
+          "path": "Plangoals.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunSimulator/blob/9fbf992461eb38c4d999e9f4e0ef431388f18392/Plangoals.md"
+        },
+        {
+          "path": "POWER GRID PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/POWER GRID PROMPT.md"
+        },
+        {
+          "path": "docs/references/global-template-adoption.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/references/global-template-adoption.md"
+        },
+        {
+          "path": "index.html",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/index.html"
+        },
+        {
+          "path": "docs/CODEX_MASTER_PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunCabinLighting/blob/e90f3b7b0782da676566dc4383ba646e8f25a9c1/docs/CODEX_MASTER_PROMPT.md"
+        },
+        {
+          "path": "docs/MASTER_SPECIFICATION.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/MASTER_SPECIFICATION.md"
+        },
+        {
+          "path": "tokens/brands.json",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/tokens/brands.json"
+        },
+        {
+          "path": "scripts/check-product-template.mjs",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/scripts/check-product-template.mjs"
+        },
+        {
+          "path": "components/AdigunBot/floating-window.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/components/AdigunBot/floating-window.md"
+        },
+        {
+          "path": "product.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/product.config.json"
+        },
+        {
+          "path": "product.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunCabinLighting/blob/e90f3b7b0782da676566dc4383ba646e8f25a9c1/product.config.json"
+        },
+        {
+          "path": "AdigunPowerLab  Pursuing Goal prompt.txt",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/AdigunPowerLab  Pursuing Goal prompt.txt"
+        },
+        {
+          "path": "AdidunEplanAI Master PlanGoals",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/AdidunEplanAI Master PlanGoals"
+        },
+        {
+          "path": "packages/design-tokens/brands.json",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/packages/design-tokens/brands.json"
+        },
+        {
+          "path": "product.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/product.config.json"
+        },
+        {
+          "path": "templates/universal-product/examples/adigun-sps.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/templates/universal-product/examples/adigun-sps.config.json"
+        },
+        {
+          "path": "tests/tooling/product-template.test.mjs",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/tests/tooling/product-template.test.mjs"
+        },
+        {
+          "path": "tests/readme.test.js",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunSPs/blob/0393298e6cf10b98fa149a7ce1fc096f88a0a14b/tests/readme.test.js"
+        }
+      ],
+      "possiblyTruncated": false
+    },
+    {
+      "name": "hb-trading",
+      "hits": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-trading/blob/65b28cfc20925494b056321d57955e304eb09ac7/README.md"
+        },
+        {
+          "path": "docs/STANDARDS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/docs/STANDARDS.md"
+        },
+        {
+          "path": "policies/governance.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/policies/governance.md"
+        },
+        {
+          "path": "docs/migration-manifest.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/docs/migration-manifest.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/README.md"
+        },
+        {
+          "path": "Adigun Game bank pursuing goals and template.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/Adigun Game bank pursuing goals and template.md"
+        },
+        {
+          "path": "NEWPROMPT.MD",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunDrawSheet/blob/cbfd1273c5f120a5ead8b178793d2aac38ffbad0/NEWPROMPT.MD"
+        },
+        {
+          "path": "index.html",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/index.html"
+        },
+        {
+          "path": "tokens/brands.json",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/tokens/brands.json"
+        },
+        {
+          "path": "packages/design-tokens/brands.json",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/packages/design-tokens/brands.json"
+        }
+      ],
+      "possiblyTruncated": false
+    },
+    {
+      "name": "hb-artificial-intelligence",
+      "hits": [
+        {
+          "path": "policies/governance.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/policies/governance.md"
+        },
+        {
+          "path": "docs/STANDARDS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/docs/STANDARDS.md"
+        },
+        {
+          "path": "docs/migration-manifest.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/docs/migration-manifest.md"
+        },
+        {
+          "path": "AGENTS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunIoT/blob/d88ceac99d0f6db101b217208d2934210bf188b1/AGENTS.md"
+        },
+        {
+          "path": "DESIGN_DECISIONS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/DESIGN_DECISIONS.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/README.md"
+        },
+        {
+          "path": "docs/REFERENCE_MANIFEST.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/docs/REFERENCE_MANIFEST.md"
+        },
+        {
+          "path": "MASTER_PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/MASTER_PROMPT.md"
+        },
+        {
+          "path": "PROPOSED PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunIoT/blob/d88ceac99d0f6db101b217208d2934210bf188b1/PROPOSED PROMPT.md"
+        },
+        {
+          "path": "docs/references/global-template-adoption.md",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/docs/references/global-template-adoption.md"
+        },
+        {
+          "path": "index.html",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/index.html"
+        },
+        {
+          "path": "docs/CODEX_MASTER_PROMPT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunCabinLighting/blob/e90f3b7b0782da676566dc4383ba646e8f25a9c1/docs/CODEX_MASTER_PROMPT.md"
+        },
+        {
+          "path": "tokens/brands.json",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/tokens/brands.json"
+        },
+        {
+          "path": "docs/ELECTRICAL_LOAD_CALCULATOR.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunTokenCalculator/blob/a459f3259c797f0e7a62a470e26d23732603f57f/docs/ELECTRICAL_LOAD_CALCULATOR.md"
+        },
+        {
+          "path": "scripts/check-product-template.mjs",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/scripts/check-product-template.mjs"
+        },
+        {
+          "path": "AdigunPowerLab  Pursuing Goal prompt.txt",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunPowerLab/blob/70f5124748330b124efb39ac14798e45d865f007/AdigunPowerLab  Pursuing Goal prompt.txt"
+        },
+        {
+          "path": "packages/design-tokens/brands.json",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/packages/design-tokens/brands.json"
+        },
+        {
+          "path": "product.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/product.config.json"
+        }
+      ],
+      "possiblyTruncated": false
+    },
+    {
+      "name": "hb-evangelism",
+      "hits": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-evangelism/blob/239352d924e27af6e8318afba65985e6a67b964a/README.md"
+        },
+        {
+          "path": "policies/governance.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/policies/governance.md"
+        },
+        {
+          "path": "docs/REFERENCE_AUDIT.md",
+          "url": "https://github.com/HephzibahBehulahHQ/Adigun-AiBible/blob/5d785728ed36eb1c764000eb1f2459454c060c5d/docs/REFERENCE_AUDIT.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/README.md"
+        },
+        {
+          "path": "docs/STANDARDS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/docs/STANDARDS.md"
+        },
+        {
+          "path": "docs/migration-manifest.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/docs/migration-manifest.md"
+        },
+        {
+          "path": "index.html",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/index.html"
+        },
+        {
+          "path": "tokens/brands.json",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/tokens/brands.json"
+        },
+        {
+          "path": "product.config.json",
+          "url": "https://github.com/HephzibahBehulahHQ/Adigun-AiBible/blob/5d785728ed36eb1c764000eb1f2459454c060c5d/product.config.json"
+        },
+        {
+          "path": "packages/design-tokens/brands.json",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/packages/design-tokens/brands.json"
+        }
+      ],
+      "possiblyTruncated": false
+    },
+    {
+      "name": "hb-politics",
+      "hits": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-politics/blob/3fb28f5f7f3c7ccd0ad7e6fd90b9cf00659b744c/README.md"
+        },
+        {
+          "path": "policies/governance.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/policies/governance.md"
+        },
+        {
+          "path": "docs/STANDARDS.md",
+          "url": "https://github.com/HephzibahBehulahHQ/AdigunGamesBank/blob/4ff3557892ebee1e19fecb27325effbabe95546e/docs/STANDARDS.md"
+        },
+        {
+          "path": "docs/migration-manifest.md",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-AI-policy/blob/d42d4e04ac6ab77ebafa1d4fccb724a4dde8d02e/docs/migration-manifest.md"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/README.md"
+        },
+        {
+          "path": "index.html",
+          "url": "https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/378150cbaae3af800c7706e3a955a2a580b6414c/index.html"
+        },
+        {
+          "path": "tokens/brands.json",
+          "url": "https://github.com/HephzibahBehulahHQ/hb-design-system/blob/a9b35f4739111ca75e9ba0360b303d853e445416/tokens/brands.json"
+        },
+        {
+          "path": "packages/design-tokens/brands.json",
+          "url": "https://github.com/HephzibahBehulahHQ/adigunEplanAI/blob/baa34525f924fa87e6d0de1a48c5618960b2151d/packages/design-tokens/brands.json"
+        }
+      ],
+      "possiblyTruncated": false
+    }
+  ]
+}

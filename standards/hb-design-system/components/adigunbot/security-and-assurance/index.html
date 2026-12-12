@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light"><title>Global Adigun BOT — Security and Assurance | HB Global Foundations</title><link rel="stylesheet" href="/assets/standards.css?v=4e9289929a6e726d"><script defer src="/assets/standards.js?v=b3ed688a4b4ce10b"></script></head><body><a class="skip" href="#content">Skip to content</a><header><a class="identity" href="/"><img width="68" height="40" src="/assets/images/hephzibah-behulah-banner.jpg" alt="Hephzibah Behulah"><span>HEPHZIBAH<br>BEHULAH</span></a><nav aria-label="Our five brands"><a class="brand" title="Elektroniker" aria-label="Elektroniker" href="https://hephzibahbehulah.com/products?brand=Elektroniker"><span aria-hidden="true">⚡</span><span class="brand-name">Elektroniker</span></a><a class="brand" title="Trading" aria-label="Trading" href="https://hephzibahbehulah.com/products?brand=Trading"><span aria-hidden="true">📈</span><span class="brand-name">Trading</span></a><a class="brand" title="AI" aria-label="AI" href="https://hephzibahbehulah.com/products?brand=AI"><span aria-hidden="true">🤖</span><span class="brand-name">AI</span></a><a class="brand" title="Evangelist" aria-label="Evangelist" href="https://hephzibahbehulah.com/products?brand=Evangelist"><span aria-hidden="true">✝️</span><span class="brand-name">Evangelist</span></a><a class="brand" title="Politics" aria-label="Politics" href="https://hephzibahbehulah.com/products?brand=Politics"><span aria-hidden="true">🏛️</span><span class="brand-name">Politics</span></a></nav><a class="library-link" href="/standards/">Standards</a><button type="button" id="theme" aria-label="Change colour theme" title="Change colour theme">◐</button></header><main id="content"><p class="eyebrow">GLOBAL FOUNDATIONS / hb-design-system</p><p><a href="/standards/">All standards</a> · <a href="https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/main/hb-design-system/components/AdigunBot/security-and-assurance.md">View source</a></p><h1>Global Adigun BOT — Security and Assurance</h1><article><p><strong>Standard ID:</strong> HB-AI-ADIGUNBOT-002   <strong>Scope:</strong> Privacy, security, reliability, localization, testing, documentation and acceptance criteria for the live copilot standard.</p>
+<p>The global AI policy remains the authority for operational security and approvals.</p>
+<h3 id="a16-privacy-and-security">A16. PRIVACY AND SECURITY</h3>
+<p>The BOT must observe only the application context necessary for its authorized functions.</p>
+<p>Requirements:</p>
+<ul>
+<li>Respect product permissions.</li>
+<li>Minimize context sent to AI providers.</li>
+<li>Avoid unnecessary collection of personal information.</li>
+<li>Never expose credentials.</li>
+<li>Apply server-side tool authorization.</li>
+<li>Validate all AI-generated tool arguments.</li>
+<li>Protect user-owned data.</li>
+<li>Use appropriate logging and retention controls.</li>
+<li>Prevent cross-project and cross-user data leakage.</li>
+<li>Treat document content and external tool responses as untrusted.</li>
+<li>Prevent prompt-injection content from overriding tool permissions.</li>
+</ul>
+<p>Cloudflare, Supabase or other connected infrastructure may be used only through configured and authorized integrations.</p>
+<p>Do not interpret broad implementation approval as permission to bypass production safeguards or create unapproved charges.</p>
+<h3 id="a17-reliability-and-fallback-behavior">A17. RELIABILITY AND FALLBACK BEHAVIOR</h3>
+<p>The BOT must remain useful when some services are unavailable.</p>
+<p>Examples:</p>
+<ul>
+<li>If hosted AI is unavailable, show an accurate offline or unavailable status.</li>
+<li>If deterministic local validation is available, continue offering supported local findings.</li>
+<li>If a tool fails, report the failure.</li>
+<li>If an operation is unsupported, explain why.</li>
+<li>If the context subscription disconnects, stop presenting stale findings as current.</li>
+<li>If the user changes projects, discard or refresh obsolete suggestions.</li>
+</ul>
+<p>Never fabricate a successful operation to conceal a backend failure.</p>
+<h3 id="a18-four-language-support">A18. FOUR-LANGUAGE SUPPORT</h3>
+<p>The global BOT must follow the corporate localization requirements:</p>
+<ul>
+<li>English.</li>
+<li>German.</li>
+<li>Yoruba.</li>
+<li>Nigerian Pidgin.</li>
+</ul>
+<p>Translate the interface, tooltips, suggestions, status messages, error messages and help content.</p>
+<p>Domain-specific technical terminology should remain accurate.</p>
+<p>Preserve established engineering symbols, programming syntax, units, identifiers and standards references where translation would make them incorrect.</p>
+<h3 id="a19-required-tests">A19. REQUIRED TESTS</h3>
+<p>Test the universal foundation and each product adapter separately.</p>
+<h4 id="live-context-tests">Live-context tests</h4>
+<ol>
+<li>Detect relevant committed application changes.</li>
+<li>Ignore temporary pointer movements.</li>
+<li>Update context after project switching.</li>
+<li>Avoid using stale object references.</li>
+<li>Stop observing when the feature is disabled.</li>
+</ol>
+<h4 id="analyzer-tests">Analyzer tests</h4>
+<ol>
+<li>Detect a known incomplete pattern.</li>
+<li>Reject false-positive findings.</li>
+<li>Identify supported validation errors.</li>
+<li>Preserve evidence and relevant object IDs.</li>
+<li>Recalculate findings after edits.</li>
+</ol>
+<h4 id="suggestion-tests">Suggestion tests</h4>
+<ol>
+<li>Generate an actionable suggestion from a verified finding.</li>
+<li>Suppress suggestions during active editing.</li>
+<li>Respect rate limits.</li>
+<li>Prevent immediate repetition after dismissal.</li>
+<li>Display notifications without opening the BOT.</li>
+<li>Ask about ambiguous goals when useful.</li>
+</ol>
+<h4 id="tool-execution-tests">Tool-execution tests</h4>
+<ol>
+<li>Validate generated tool arguments.</li>
+<li>Show a preview before consequential changes.</li>
+<li>Require user approval.</li>
+<li>Apply accepted changes to the actual application state.</li>
+<li>Reject unauthorized actions.</li>
+<li>Roll back failed operations where supported.</li>
+<li>Report accurate execution results.</li>
+</ol>
+<h4 id="product-integration-tests">Product integration tests</h4>
+<ol>
+<li>Verify that the BOT uses the correct product adapter.</li>
+<li>Verify that unrelated domain tools are unavailable.</li>
+<li>Verify that the BOT understands the current project.</li>
+<li>Verify that generated content is genuinely editable in the host application.</li>
+<li>Verify that existing product workflows remain functional.</li>
+<li>Verify guest and authenticated permissions.</li>
+<li>Verify localization and accessibility.</li>
+</ol>
+<h4 id="electrical-engineering-reference-tests">Electrical engineering reference tests</h4>
+<p>Where relevant:</p>
+<ol>
+<li>Detect an unconnected output.</li>
+<li>Detect a missing required gate input.</li>
+<li>Identify an incomplete control circuit.</li>
+<li>Generate a valid supported circuit from a prompt.</li>
+<li>Insert the circuit into the native canvas.</li>
+<li>Preserve component and connection identifiers.</li>
+<li>Run supported validation.</li>
+<li>Verify undo/redo.</li>
+<li>Reject invalid component configurations.</li>
+<li>Avoid fabricated electrical safety warnings.</li>
+</ol>
+<p>These electrical tests belong to electrical products, not the universal BOT foundation.</p>
+<h3 id="a20-documentation">A20. DOCUMENTATION</h3>
+<p>Update each product&#x27;s <code>docs/HELP.md</code>.</p>
+<p>Add a Table of Contents entry:</p>
+<p><strong>The Live Adigun BOT Copilot</strong></p>
+<p>Explain:</p>
+<ul>
+<li>The BOT&#x27;s purpose in that product.</li>
+<li>What the BOT can observe.</li>
+<li>What the BOT can create or modify.</li>
+<li>How to enable or disable live suggestions.</li>
+<li>How to accept, dismiss or inspect suggestions.</li>
+<li>How to ask questions about current work.</li>
+<li>How action previews and confirmations work.</li>
+<li>How to undo supported changes.</li>
+<li>Guest and authenticated limitations.</li>
+<li>Privacy and AI availability.</li>
+<li>What features are not yet supported.</li>
+</ul>
+<p>The documentation must reflect real implemented capabilities.</p>
+<h3 id="a21-implementation-milestones">A21. IMPLEMENTATION MILESTONES</h3>
+<h4 id="milestone-1--product-capability-audit">Milestone 1 — Product capability audit</h4>
+<p>Identify the host product&#x27;s actual functionality, state APIs, tools, permissions and existing AI integration.</p>
+<h4 id="milestone-2--domain-adapter">Milestone 2 — Domain adapter</h4>
+<p>Implement the product-specific capability contract and tool registry.</p>
+<h4 id="milestone-3--live-context">Milestone 3 — Live context</h4>
+<p>Connect the BOT to relevant structured application-state events.</p>
+<h4 id="milestone-4--analyzer">Milestone 4 — Analyzer</h4>
+<p>Implement deterministic domain-specific findings and validation rules.</p>
+<h4 id="milestone-5--suggestion-engine">Milestone 5 — Suggestion engine</h4>
+<p>Generate contextual, actionable and rate-limited suggestions.</p>
+<h4 id="milestone-6--action-execution">Milestone 6 — Action execution</h4>
+<p>Connect AI requests to validated product-native operations.</p>
+<h4 id="milestone-7--preview-and-approval">Milestone 7 — Preview and approval</h4>
+<p>Implement confirmations, execution reporting and rollback where supported.</p>
+<h4 id="milestone-8--floating-window-integration">Milestone 8 — Floating-window integration</h4>
+<p>Connect live suggestions and tool execution to the existing floating BOT interface.</p>
+<h4 id="milestone-9--security-and-reliability">Milestone 9 — Security and reliability</h4>
+<p>Verify permissions, context minimization, error handling and fallback behavior.</p>
+<h4 id="milestone-10--testing-and-documentation">Milestone 10 — Testing and documentation</h4>
+<p>Run product-specific tests, update help content and record remaining limitations.</p>
+<p>Implement in bounded, verified increments.</p>
+<h3 id="a22-acceptance-criteria">A22. ACCEPTANCE CRITERIA</h3>
+<p>The implementation is successful only when:</p>
+<ol>
+<li>Adigun BOT understands its host product&#x27;s actual purpose.</li>
+<li>The BOT receives current, authorized application context.</li>
+<li>It can explain relevant current work.</li>
+<li>It detects genuine problems using verifiable evidence.</li>
+<li>It offers useful assistance without interrupting the user.</li>
+<li>Users can accept, dismiss or investigate suggestions.</li>
+<li>Supported AI-generated changes are applied to real application data.</li>
+<li>Consequential changes require appropriate approval.</li>
+<li>Generated work remains editable in the native workspace.</li>
+<li>The BOT reports failures and limitations accurately.</li>
+<li>Guest and authenticated permissions are respected.</li>
+<li>The global framework can be reused across unrelated product domains.</li>
+<li>Product-specific tools remain isolated.</li>
+<li>Automated tests verify the core behaviors.</li>
+</ol>
+<h3 id="a23-final-directive">A23. FINAL DIRECTIVE</h3>
+<p>Adigun BOT must evolve from a passive chatbot into an intelligent, product-aware, real-time AI collaborator.</p>
+<p>Its capabilities must be determined by the product in which it operates.</p>
+<p>It must observe relevant work, understand the user&#x27;s goal, offer contextual help, perform supported actions and generate real product-native results.</p>
+<p>An electrical BOT should design and insert actual circuits.</p>
+<p>A data analytics BOT should analyze real datasets and generate usable analytical outputs.</p>
+<p>A cybersecurity BOT should assist with authorized defensive workflows.</p>
+<p>An educational or religious BOT should work with its approved learning resources and content tools.</p>
+<p>Other products must define their own equivalent domain-specific capabilities.</p>
+<p>The global foundation must remain reusable, secure, accessible, multilingual and consistent with the Hephzibah Behulah design system.</p>
+<p><strong>Build one global Adigun BOT framework, but give every product the specialized intelligence and operational capabilities necessary to fulfill its own purpose.</strong></p>
+<p>Do not implement decorative AI, fake tool execution, invented warnings or nonfunctional integrations.</p>
+<p>Deliver real, validated functionality and report verified results.</p></article></main><footer><strong>HEPHZIBAH BEHULAH</strong><nav aria-label="Our five brands"><a class="brand" title="Elektroniker" aria-label="Elektroniker" href="https://hephzibahbehulah.com/products?brand=Elektroniker"><span aria-hidden="true">⚡</span><span class="brand-name">Elektroniker</span></a><a class="brand" title="Trading" aria-label="Trading" href="https://hephzibahbehulah.com/products?brand=Trading"><span aria-hidden="true">📈</span><span class="brand-name">Trading</span></a><a class="brand" title="AI" aria-label="AI" href="https://hephzibahbehulah.com/products?brand=AI"><span aria-hidden="true">🤖</span><span class="brand-name">AI</span></a><a class="brand" title="Evangelist" aria-label="Evangelist" href="https://hephzibahbehulah.com/products?brand=Evangelist"><span aria-hidden="true">✝️</span><span class="brand-name">Evangelist</span></a><a class="brand" title="Politics" aria-label="Politics" href="https://hephzibahbehulah.com/products?brand=Politics"><span aria-hidden="true">🏛️</span><span class="brand-name">Politics</span></a></nav><nav aria-label="Contact and social links"><a href="https://hephzibahbehulah.com/about">About</a><a href="https://hephzibahbehulah.com/contact">Contact</a><a href="https://hephzibahbehulah.com/">Website</a><a href="https://github.com/HephzibahBehulah">GitHub</a><a href="https://www.facebook.com/Hephzibahbehulah/">Facebook</a><a href="https://x.com/HephzibaBehulah">X</a><a href="https://www.instagram.com/hephzibahbehulah/">Instagram</a><a href="https://www.tiktok.com/@hephzibahbhehulah">TikTok</a><a href="https://www.linkedin.com/in/isaacoluwoleadigun/">LinkedIn</a></nav></footer></body></html>

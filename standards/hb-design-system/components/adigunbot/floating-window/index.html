@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light"><title>Global Adigun BOT — Floating AI Copilot Component Standard | HB Global Foundations</title><link rel="stylesheet" href="/assets/standards.css?v=4e9289929a6e726d"><script defer src="/assets/standards.js?v=b3ed688a4b4ce10b"></script></head><body><a class="skip" href="#content">Skip to content</a><header><a class="identity" href="/"><img width="68" height="40" src="/assets/images/hephzibah-behulah-banner.jpg" alt="Hephzibah Behulah"><span>HEPHZIBAH<br>BEHULAH</span></a><nav aria-label="Our five brands"><a class="brand" title="Elektroniker" aria-label="Elektroniker" href="https://hephzibahbehulah.com/products?brand=Elektroniker"><span aria-hidden="true">⚡</span><span class="brand-name">Elektroniker</span></a><a class="brand" title="Trading" aria-label="Trading" href="https://hephzibahbehulah.com/products?brand=Trading"><span aria-hidden="true">📈</span><span class="brand-name">Trading</span></a><a class="brand" title="AI" aria-label="AI" href="https://hephzibahbehulah.com/products?brand=AI"><span aria-hidden="true">🤖</span><span class="brand-name">AI</span></a><a class="brand" title="Evangelist" aria-label="Evangelist" href="https://hephzibahbehulah.com/products?brand=Evangelist"><span aria-hidden="true">✝️</span><span class="brand-name">Evangelist</span></a><a class="brand" title="Politics" aria-label="Politics" href="https://hephzibahbehulah.com/products?brand=Politics"><span aria-hidden="true">🏛️</span><span class="brand-name">Politics</span></a></nav><a class="library-link" href="/standards/">Standards</a><button type="button" id="theme" aria-label="Change colour theme" title="Change colour theme">◐</button></header><main id="content"><p class="eyebrow">GLOBAL FOUNDATIONS / hb-design-system</p><p><a href="/standards/">All standards</a> · <a href="https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/main/hb-design-system/components/AdigunBot/floating-window.md">View source</a></p><h1>Global Adigun BOT — Floating AI Copilot Component Standard</h1><article><p><strong>Standard ID:</strong> HB-UI-ADIGUNBOT-001   <strong>Version:</strong> 1.1   <strong>Scope:</strong> Reusable Adigun BOT component requirements for Hephzibah Behulah products.   <strong>Status:</strong> Mandatory design-system component standard.</p>
+<p>The global AI-agent policy in <a href="https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-AI-policy">hb-AI-policy</a> governs agent operation, security and approvals. These documents govern the reusable component and product-integration contract.</p>
+<h3 id="1-primary-objective">1. PRIMARY OBJECTIVE</h3>
+<p>Replace every existing fixed, blocking or modal-based Adigun BOT chat interface with a professional, floating, draggable, resizable, minimizable, maximizable and persistent AI copilot window.</p>
+<p>The new Adigun BOT must allow users to continue working inside the application while simultaneously communicating with the AI assistant.</p>
+<p>The BOT must behave like a lightweight desktop application window floating above the workspace, rather than a traditional modal dialog.</p>
+<p><strong>Fundamental principle: The user must never lose access to the application workspace simply because Adigun BOT is open.</strong></p>
+<p>This standard must be reusable across all Hephzibah Behulah products without rebuilding the same functionality separately.</p>
+<h3 id="2-global-corporate-integration">2. GLOBAL CORPORATE INTEGRATION</h3>
+<p>Before implementation, inspect and follow the authoritative corporate resources:</p>
+<p>Corporate website: https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io</p>
+<p>Global design system: https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-design-system</p>
+<p>Elektroniker division: https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/tree/main/hb-elektroniker</p>
+<p>Follow the existing corporate branding hierarchy:</p>
+<p><strong>Hephzibah Behulah → Division → Product → Adigun BOT</strong></p>
+<p>Use the official corporate logo, design tokens, typography, theme settings, component conventions and product-specific accent colors.</p>
+<p>For HB Elektroniker products, use the approved electric-cyan division accent where appropriate.</p>
+<p>Do not invent a new corporate logo, unrelated BOT identity or competing visual design system.</p>
+<p>The floating BOT must integrate seamlessly with light mode, dark mode, responsive layouts and the global navigation structure.</p>
+<h3 id="3-required-component-architecture">3. REQUIRED COMPONENT ARCHITECTURE</h3>
+<p>Implement the BOT as a reusable global component with a clear separation between:</p>
+<ol>
+<li>Floating window presentation.</li>
+<li>Window state management.</li>
+<li>Drag-and-resize interaction engine.</li>
+<li>Chat transcript and message composer.</li>
+<li>AI provider and backend integration.</li>
+<li>Product context integration.</li>
+<li>Notification and unread-message handling.</li>
+<li>Persistent user preferences.</li>
+<li>Accessibility and keyboard interactions.</li>
+<li>Security, logging and testing.</li>
+</ol>
+<p>Suggested component structure:</p>
+<p><code>components/AdigunBot/</code></p>
+<ul>
+<li><code>AdigunBotFloatingWindow</code></li>
+<li><code>AdigunBotLauncher</code></li>
+<li><code>AdigunBotHeader</code></li>
+<li><code>AdigunBotConversation</code></li>
+<li><code>AdigunBotComposer</code></li>
+<li><code>AdigunBotWindowControls</code></li>
+<li><code>AdigunBotResizeHandle</code></li>
+<li><code>AdigunBotStatusIndicator</code></li>
+<li><code>AdigunBotNotificationBadge</code></li>
+<li><code>AdigunBotContextFooter</code></li>
+<li><code>AdigunBotSettings</code></li>
+<li><code>useAdigunBotWindow</code></li>
+<li><code>useAdigunBotPersistence</code></li>
+<li><code>useAdigunBotNotifications</code></li>
+<li><code>useAdigunBotContext</code></li>
+</ul>
+<p>Adapt component naming to the actual project framework.</p>
+<p>Avoid introducing unnecessary dependencies or duplicating existing design-system functionality.</p>
+<h3 id="4-floating-non-modal-window">4. FLOATING NON-MODAL WINDOW</h3>
+<p>Clicking the Adigun BOT launcher must open a floating chat window above the active application workspace.</p>
+<p>Requirements:</p>
+<ul>
+<li>Do not use a blocking full-screen modal on desktop.</li>
+<li>Do not render a backdrop that intercepts workspace interactions.</li>
+<li>Do not disable canvas interaction.</li>
+<li>Do not lock page scrolling unless required by the mobile presentation.</li>
+<li>Keep the floating window above ordinary application panels.</li>
+<li>Allow interaction with the workspace outside the BOT window.</li>
+<li>Ensure pointer events inside the BOT window operate normally.</li>
+<li>Ensure pointer events outside the BOT window reach the underlying application.</li>
+<li>Avoid unintended canvas selection or drawing actions when interacting with the BOT.</li>
+<li>Use an appropriate design-system-managed z-index rather than arbitrary extreme values.</li>
+</ul>
+<p>The BOT must feel like a native floating workspace tool.</p>
+<h3 id="5-drag-to-move-functionality">5. DRAG-TO-MOVE FUNCTIONALITY</h3>
+<p>Users must be able to move the BOT window by dragging its header.</p>
+<p>Requirements:</p>
+<ul>
+<li>Dragging begins only from designated header regions.</li>
+<li>Header buttons must remain clickable without starting a drag.</li>
+<li>Use pointer events for consistent mouse, stylus and touch support.</li>
+<li>Update the window position smoothly.</li>
+<li>Prevent text selection during dragging.</li>
+<li>Prevent accidental dragging when typing or selecting messages.</li>
+<li>Constrain the window within the available viewport or workspace bounds.</li>
+<li>Ensure the title bar and window controls remain accessible.</li>
+<li>Recalculate valid coordinates after browser resizing.</li>
+<li>Prevent the window from becoming permanently inaccessible.</li>
+</ul>
+<p>Persist the last valid position after dragging ends.</p>
+<p>Do not perform a database write on every pointer movement.</p>
+<p>Use appropriate animation-frame scheduling or equivalent performance optimization during dragging.</p>
+<h3 id="6-resizable-window">6. RESIZABLE WINDOW</h3>
+<p>Provide a visible but unobtrusive resize affordance, normally at the bottom-right corner.</p>
+<p>Where appropriate, support additional edge or corner resizing.</p>
+<p>Desktop default size:</p>
+<ul>
+<li>Width: approximately 420 px.</li>
+<li>Height: approximately 600 px.</li>
+</ul>
+<p>Recommended minimum size:</p>
+<ul>
+<li>Width: 320 px.</li>
+<li>Height: 400 px.</li>
+</ul>
+<p>Recommended maximum size:</p>
+<ul>
+<li>No greater than the available viewport minus a reasonable margin.</li>
+<li>Allow larger sizes on sufficiently large screens, up to approximately 900 × 800 px by default.</li>
+</ul>
+<p>These values are design defaults, not rigid requirements on smaller viewports.</p>
+<p>Requirements:</p>
+<ul>
+<li>Smooth resize behavior.</li>
+<li>Chat transcript expands or contracts correctly.</li>
+<li>Message composer remains visible.</li>
+<li>No clipped controls.</li>
+<li>No horizontal overflow.</li>
+<li>No broken text wrapping.</li>
+<li>No layout shift in the underlying canvas.</li>
+<li>Preserve the last user-selected size.</li>
+<li>Clamp dimensions after viewport changes.</li>
+<li>Support touch resizing where practical.</li>
+</ul>
+<p>Save the final dimensions after the resize interaction ends.</p>
+<h3 id="7-window-controls">7. WINDOW CONTROLS</h3>
+<p>Display the following controls at the top-right of the BOT header.</p>
+<h4 id="minimize">Minimize</h4>
+<p>Minimize the BOT to a compact header, pill or docked indicator.</p>
+<p>The conversation remains in memory.</p>
+<p>The user can restore it immediately.</p>
+<p>Minimizing must not delete messages or interrupt an in-progress request unnecessarily.</p>
+<h4 id="maximize">Maximize</h4>
+<p>Expand the window to occupy most of the available desktop viewport.</p>
+<p>Maintain an appropriate margin around the window.</p>
+<p>Maximization must not create an inaccessible overlay or permanently disable the underlying workspace.</p>
+<p>Save the previous normal dimensions and coordinates before maximizing.</p>
+<h4 id="restore">Restore</h4>
+<p>Return the window to its previous normal position and size.</p>
+<p>Restoration must work correctly after minimizing or maximizing.</p>
+<h4 id="close">Close</h4>
+<p>Hide the BOT window completely while keeping its launcher accessible.</p>
+<p>Closing must not automatically delete chat history.</p>
+<p>Reopening must restore the last appropriate position and size.</p>
+<h4 id="tooltips">Tooltips</h4>
+<p>All window controls must provide clear localized labels and tooltips.</p>
+<p>Use recognizable icons:</p>
+<ul>
+<li>Minimize: horizontal dash.</li>
+<li>Maximize: square.</li>
+<li>Restore: overlapping squares.</li>
+<li>Close: X.</li>
+</ul>
+<h3 id="8-adigun-bot-launcher">8. ADIGUN BOT LAUNCHER</h3>
+<p>Provide a persistent launcher in the application&#x27;s approved interface location.</p>
+<p>Possible placements:</p>
+<ul>
+<li>Bottom-right floating action button.</li>
+<li>Global toolbar.</li>
+<li>Product navigation bar.</li>
+<li>Existing AI assistant entry point.</li>
+</ul>
+<p>Follow the existing application pattern rather than adding multiple competing launchers.</p>
+<h4 id="launcher-behavior">Launcher behavior</h4>
+<p>When closed:</p>
+<ul>
+<li>Click opens the BOT.</li>
+</ul>
+<p>When minimized:</p>
+<ul>
+<li>Click restores the BOT.</li>
+</ul>
+<p>When already open:</p>
+<ul>
+<li>Click brings the BOT into focus or to the front.</li>
+</ul>
+<p>When maximized:</p>
+<ul>
+<li>Click focuses the existing BOT rather than creating another instance.</li>
+</ul>
+<p>Do not create duplicate windows from repeated launcher clicks.</p>
+<h4 id="notification-indicators">Notification indicators</h4>
+<p>The launcher must display appropriate notification indicators for:</p>
+<ul>
+<li>New assistant messages.</li>
+<li>Pending suggestions.</li>
+<li>Completed background AI operations.</li>
+<li>Actions requiring user review.</li>
+</ul>
+<p>Unread counts must update correctly and clear when the corresponding content is viewed.</p>
+<h3 id="9-persistent-window-state">9. PERSISTENT WINDOW STATE</h3>
+<p>Persist the following state:</p>
+<ul>
+<li>Open or closed.</li>
+<li>Normal window position.</li>
+<li>Normal window dimensions.</li>
+<li>Minimized state.</li>
+<li>Maximized state.</li>
+<li>Previous restore geometry.</li>
+<li>Unread-message count where appropriate.</li>
+<li>Selected conversation.</li>
+<li>Product and project context identifiers.</li>
+</ul>
+<h4 id="guest-users">Guest users</h4>
+<p>Use browser-local storage where appropriate.</p>
+<p>Namespace keys by product, application version and user/session identity to avoid collisions.</p>
+<p>Example logical namespace:</p>
+<p><code>hb:adigun-bot:&lt;product-id&gt;:&lt;user-scope&gt;:window:v1</code></p>
+<p>Do not store confidential AI messages, credentials or sensitive engineering data in unprotected localStorage.</p>
+<h4 id="authenticated-users">Authenticated users</h4>
+<p>Use Supabase-backed preferences when an authenticated account and approved Supabase integration are available.</p>
+<p>Store window preferences separately from chat content.</p>
+<p>Use authenticated, owner-scoped access controls.</p>
+<p>Apply Row Level Security to relevant user-owned tables.</p>
+<p>Do not permit one user to read or modify another user&#x27;s window preferences.</p>
+<h4 id="cross-device-behavior">Cross-device behavior</h4>
+<p>Window dimensions and coordinates are device-specific.</p>
+<p>Do not blindly apply a large desktop window position to a small mobile screen.</p>
+<p>Use device-class or viewport-aware preference handling.</p>
+<p>Clamp restored geometry to the current viewport.</p>
+<h4 id="synchronization">Synchronization</h4>
+<p>Prefer local-first UI updates.</p>
+<p>Synchronize to Supabase asynchronously where supported.</p>
+<p>Handle network failures gracefully.</p>
+<p>If cloud synchronization fails, continue operating with the available local preferences.</p>
+<p>Use a documented conflict-resolution strategy for preferences changed on multiple devices.</p>
+<h3 id="10-supabase-data-model">10. SUPABASE DATA MODEL</h3>
+<p>Where the application already uses Supabase, extend the existing schema carefully.</p>
+<p>Suggested logical table:</p>
+<p><code>user_bot_window_preferences</code></p>
+<p>Suggested fields:</p>
+<ul>
+<li><code>id</code></li>
+<li><code>user_id</code></li>
+<li><code>product_id</code></li>
+<li><code>project_id</code> (nullable)</li>
+<li><code>device_class</code></li>
+<li><code>is_open</code></li>
+<li><code>is_minimized</code></li>
+<li><code>is_maximized</code></li>
+<li><code>position_x</code></li>
+<li><code>position_y</code></li>
+<li><code>width</code></li>
+<li><code>height</code></li>
+<li><code>restore_geometry</code></li>
+<li><code>updated_at</code></li>
+</ul>
+<p>Add an appropriate unique constraint for the selected preference scope.</p>
+<p>Use database migrations rather than manual, undocumented schema edits.</p>
+<p>Implement owner-only policies based on authenticated user identity.</p>
+<p>Do not create unnecessary duplicate preference tables if the project already provides an equivalent settings system.</p>
+<h3 id="11-chat-interface">11. CHAT INTERFACE</h3>
+<p>The floating window must preserve all existing working Adigun BOT functionality.</p>
+<h4 id="header">Header</h4>
+<p>Display:</p>
+<ul>
+<li>Adigun BOT title.</li>
+<li>Product context or division identifier where appropriate.</li>
+<li>AI availability status.</li>
+<li>Minimize, maximize/restore and close controls.</li>
+</ul>
+<h4 id="conversation-area">Conversation area</h4>
+<p>Provide:</p>
+<ul>
+<li>Scrollable message history.</li>
+<li>Clear distinction between user and assistant messages.</li>
+<li>Proper rendering of supported Markdown and code.</li>
+<li>Safe display of engineering results.</li>
+<li>Loading and streaming indicators where supported.</li>
+<li>Error and retry states.</li>
+<li>Auto-scroll behavior that respects users reading older messages.</li>
+<li>Accessible message announcements.</li>
+</ul>
+<h4 id="message-composer">Message composer</h4>
+<p>Provide:</p>
+<ul>
+<li>Multiline text input.</li>
+<li>Send button.</li>
+<li>Keyboard submission behavior.</li>
+<li>Disabled or pending state where appropriate.</li>
+<li>Optional attachment controls only where actually supported.</li>
+<li>Clear feedback for errors.</li>
+</ul>
+<p>Enter may submit a message, while Shift+Enter inserts a newline.</p>
+<p>Prevent accidental duplicate submissions.</p>
+<h4 id="footer">Footer</h4>
+<p>Where useful, display:</p>
+<ul>
+<li>Current product.</li>
+<li>Current project.</li>
+<li>Current drawing or canvas.</li>
+<li>AI connection status.</li>
+<li>Clear conversation action.</li>
+</ul>
+<p>Clearing chat history must require deliberate user action.</p>
+<h3 id="12-live-ai-copilot-integration">12. LIVE AI COPILOT INTEGRATION</h3>
+<p>The floating window is the presentation layer for the existing functional Adigun BOT.</p>
+<p>Do not replace a working AI backend with hardcoded messages or a dummy interface.</p>
+<p>The BOT must remain product-aware.</p>
+<p>Depending on the application, it may assist with:</p>
+<ul>
+<li>Electrical schematic design.</li>
+<li>Component selection.</li>
+<li>Circuit validation.</li>
+<li>Simulation explanation.</li>
+<li>Lighting design.</li>
+<li>PLC-related workflows.</li>
+<li>Engineering calculations.</li>
+<li>Project documentation.</li>
+<li>CAD operations.</li>
+<li>Error interpretation.</li>
+</ul>
+<p>Only expose tools that are actually implemented and authorized.</p>
+<h4 id="proactive-suggestions">Proactive suggestions</h4>
+<p>When the BOT detects a useful suggestion:</p>
+<ol>
+<li>Do not automatically open the chat window.</li>
+<li>Do not steal keyboard focus.</li>
+<li>Do not interrupt an active canvas interaction.</li>
+<li>Update the launcher notification badge.</li>
+<li>Display a nonintrusive toast where appropriate.</li>
+<li>Preserve the suggestion until viewed or dismissed.</li>
+</ol>
+<p>The user controls when to open the BOT.</p>
+<h4 id="ai-actions-affecting-the-workspace">AI actions affecting the workspace</h4>
+<p>For actions such as adding components, editing schematics, modifying geometry or changing project settings:</p>
+<ul>
+<li>Validate tool inputs.</li>
+<li>Show a preview where feasible.</li>
+<li>Explain expected changes.</li>
+<li>Request confirmation before consequential changes.</li>
+<li>Execute through authorized application APIs.</li>
+<li>Preserve undo/redo support.</li>
+<li>Report actual execution results.</li>
+<li>Never claim a modification succeeded without confirmation.</li>
+</ul>
+<h3 id="13-accessibility">13. ACCESSIBILITY</h3>
+<p>Implement keyboard-accessible window controls.</p>
+<p>Requirements:</p>
+<ul>
+<li>Launcher is keyboard reachable.</li>
+<li>Controls have accessible names.</li>
+<li>Focus indicators are visible.</li>
+<li>Focus moves appropriately when the BOT opens.</li>
+<li>Closing returns focus to the launcher when appropriate.</li>
+<li>Tab and Shift+Tab follow a predictable order.</li>
+<li>Escape closes or minimizes the window according to a documented convention.</li>
+<li>Enter sends messages where appropriate.</li>
+<li>Shift+Enter inserts a newline.</li>
+<li>Window status and notifications are announced accessibly.</li>
+<li>Dragging is not the only way to reposition the window.</li>
+</ul>
+<p>Provide keyboard-accessible movement and resizing alternatives, such as an accessible position/size menu or documented keyboard commands.</p>
+<p>Use appropriate non-modal accessibility semantics.</p>
+<p>Do not mark the floating window as modal when the background remains interactive.</p>
+<p>Avoid trapping keyboard focus inside a non-modal panel.</p>
+<p>Use accessible labeling for the title, conversation region, composer and window controls.</p>
+<p>Respect reduced-motion preferences.</p>
+<h3 id="14-mobile-and-touch-behavior">14. MOBILE AND TOUCH BEHAVIOR</h3>
+<p>On smaller screens, use an adaptive presentation.</p>
+<p>Recommended behavior:</p>
+<ul>
+<li>Desktop: floating, draggable, resizable panel.</li>
+<li>Tablet: floating panel where practical, with viewport-aware constraints.</li>
+<li>Mobile: full-screen or near-full-screen chat view.</li>
+</ul>
+<p>On mobile:</p>
+<ul>
+<li>Provide a prominent close button.</li>
+<li>Respect safe-area insets.</li>
+<li>Keep the composer visible above the virtual keyboard.</li>
+<li>Avoid horizontal scrolling.</li>
+<li>Prevent content from being hidden beneath fixed navigation.</li>
+<li>Preserve conversation state during orientation changes.</li>
+<li>Do not require dragging or resizing to access essential functions.</li>
+</ul>
+<p>Support pointer and touch interactions without interfering with the application&#x27;s own touch gestures.</p>
+<h3 id="15-theme-and-visual-design">15. THEME AND VISUAL DESIGN</h3>
+<p>The BOT must use the global Hephzibah Behulah design system.</p>
+<p>Requirements:</p>
+<ul>
+<li>Official corporate branding.</li>
+<li>Approved division accent.</li>
+<li>Existing typography.</li>
+<li>Existing icon conventions.</li>
+<li>Consistent border radius.</li>
+<li>Professional shadows and elevation.</li>
+<li>Light and dark themes.</li>
+<li>Responsive spacing.</li>
+<li>High-contrast focus indicators.</li>
+<li>Clear status colors.</li>
+<li>Smooth but restrained transitions.</li>
+</ul>
+<p>Avoid heavy modal styling.</p>
+<p>Avoid excessive animations, glowing effects or distracting visual elements.</p>
+<p>The interface should feel professional, lightweight and suitable for technical engineering software.</p>
+<h3 id="16-four-language-localization">16. FOUR-LANGUAGE LOCALIZATION</h3>
+<p>Support the corporate languages:</p>
+<ul>
+<li>English (<code>en</code>).</li>
+<li>German (<code>de</code>).</li>
+<li>Yoruba (<code>yo</code>).</li>
+<li>Nigerian Pidgin (<code>pcm</code>).</li>
+</ul>
+<p>Localize:</p>
+<ul>
+<li>Window titles.</li>
+<li>Tooltips.</li>
+<li>Buttons.</li>
+<li>Status indicators.</li>
+<li>Notifications.</li>
+<li>Error messages.</li>
+<li>Settings.</li>
+<li>Help documentation.</li>
+<li>Accessibility labels.</li>
+</ul>
+<p>Reuse the product&#x27;s existing localization infrastructure.</p>
+<p>Do not hardcode English labels into the shared component.</p>
+<p>Ensure translated labels do not overflow controls.</p>
+<h3 id="17-performance-requirements">17. PERFORMANCE REQUIREMENTS</h3>
+<p>The floating BOT must not degrade the performance of engineering canvases, 3D scenes or simulation engines.</p>
+<p>Requirements:</p>
+<ul>
+<li>Avoid unnecessary canvas re-renders during dragging.</li>
+<li>Throttle or schedule pointer-driven updates appropriately.</li>
+<li>Persist state after interactions rather than on every movement.</li>
+<li>Use efficient message rendering for long conversations.</li>
+<li>Clean up event listeners.</li>
+<li>Prevent memory leaks.</li>
+<li>Avoid duplicate AI connections.</li>
+<li>Suspend unnecessary work when the window is hidden.</li>
+<li>Preserve in-progress requests safely when minimized.</li>
+<li>Prevent stacking-context and pointer-event conflicts.</li>
+</ul>
+<p>Use existing tested drag/resize utilities when appropriate and compatible with the design system.</p>
+<h3 id="18-cloudflare-and-supabase-integration">18. CLOUDFLARE AND SUPABASE INTEGRATION</h3>
+<p>The owner authorizes development and configuration of the Adigun BOT integration with the existing Cloudflare and Supabase infrastructure, subject to actual connector access, security controls and the approval boundaries below.</p>
+<h4 id="cloudflare">Cloudflare</h4>
+<p>Where Cloudflare is part of the application architecture:</p>
+<ul>
+<li>Preserve the existing deployment architecture.</li>
+<li>Use appropriate server-side functions or Workers for AI requests where supported.</li>
+<li>Keep provider credentials server-side.</li>
+<li>Apply appropriate request validation and rate limiting.</li>
+<li>Preserve existing environment separation.</li>
+<li>Avoid exposing privileged credentials to browser code.</li>
+<li>Validate deployment compatibility before publishing.</li>
+</ul>
+<h4 id="supabase">Supabase</h4>
+<p>Where Supabase is already used:</p>
+<ul>
+<li>Integrate authenticated user preferences.</li>
+<li>Apply Row Level Security.</li>
+<li>Use safe migrations.</li>
+<li>Maintain owner-scoped project data.</li>
+<li>Reuse existing authentication sessions.</li>
+<li>Validate permission boundaries.</li>
+<li>Avoid unnecessary database duplication.</li>
+</ul>
+<h4 id="authorization-boundaries">Authorization boundaries</h4>
+<p>Approval to develop and integrate these services does not authorize:</p>
+<ul>
+<li>Publishing credentials.</li>
+<li>Disabling authentication or security policies.</li>
+<li>Deleting production data.</li>
+<li>Unreviewed destructive migrations.</li>
+<li>Unapproved paid resource provisioning.</li>
+<li>Changing billing plans.</li>
+<li>Unrestricted production deployment.</li>
+</ul>
+<p>Use the existing authorized project environments and report any required additional access.</p>
+<h3 id="19-required-tests">19. REQUIRED TESTS</h3>
+<p>Implement automated tests where technically feasible, plus documented manual verification for interaction behavior.</p>
+<h4 id="window-interaction-tests">Window interaction tests</h4>
+<ol>
+<li>Open the BOT from its launcher.</li>
+<li>Drag the window to another location.</li>
+<li>Reload and verify restored position.</li>
+<li>Resize the window.</li>
+<li>Reload and verify restored dimensions.</li>
+<li>Minimize and restore.</li>
+<li>Maximize and restore.</li>
+<li>Close and reopen.</li>
+<li>Confirm no duplicate windows appear.</li>
+<li>Confirm the underlying canvas remains interactive outside the BOT.</li>
+</ol>
+<h4 id="persistence-tests">Persistence tests</h4>
+<ol>
+<li>Guest preferences survive reload.</li>
+<li>Authenticated preferences persist correctly.</li>
+<li>One user&#x27;s preferences cannot be accessed by another user.</li>
+<li>Small viewport restoration clamps invalid desktop coordinates.</li>
+<li>Offline preference synchronization fails gracefully.</li>
+</ol>
+<h4 id="ai-behavior-tests">AI behavior tests</h4>
+<ol>
+<li>New suggestions do not force the window open.</li>
+<li>Notification badges update correctly.</li>
+<li>Sending a message reaches the actual configured AI backend.</li>
+<li>AI errors are handled without breaking the window.</li>
+<li>Consequential AI workspace actions require appropriate confirmation.</li>
+<li>Minimizing preserves an active conversation.</li>
+</ol>
+<h4 id="accessibility-tests">Accessibility tests</h4>
+<ol>
+<li>Keyboard-only open, navigate, minimize, close and reopen.</li>
+<li>Accessible window movement and resizing.</li>
+<li>Screen-reader labels and status announcements.</li>
+<li>Correct focus restoration.</li>
+<li>Reduced-motion behavior.</li>
+</ol>
+<h4 id="responsive-tests">Responsive tests</h4>
+<ol>
+<li>Desktop viewport.</li>
+<li>Tablet viewport.</li>
+<li>Mobile viewport.</li>
+<li>Mobile keyboard and orientation changes.</li>
+</ol>
+<h4 id="regression-tests">Regression tests</h4>
+<ol>
+<li>Existing canvas tools still work.</li>
+<li>Existing project saving still works.</li>
+<li>Existing AI tools still work.</li>
+<li>No unintended layout overflow.</li>
+<li>No critical browser-console errors.</li>
+</ol>
+<p>Record actual test outcomes. Do not claim tests passed if they were not executed.</p>
+<h3 id="20-documentation">20. DOCUMENTATION</h3>
+<p>Update the product&#x27;s <code>docs/HELP.md</code>.</p>
+<p>Add a Table of Contents entry:</p>
+<p><strong>Using the Adigun BOT Floating Window</strong></p>
+<p>Document:</p>
+<ul>
+<li>How to open the BOT.</li>
+<li>How to drag the window.</li>
+<li>How to resize it.</li>
+<li>How to minimize.</li>
+<li>How to maximize.</li>
+<li>How to restore.</li>
+<li>How to close.</li>
+<li>How to reopen.</li>
+<li>How notifications work.</li>
+<li>How position and size are remembered.</li>
+<li>How mobile behavior differs.</li>
+<li>How to use keyboard controls.</li>
+<li>How to clear chat history.</li>
+<li>What happens when the AI service is unavailable.</li>
+</ul>
+<p>Where supported, provide localized help content.</p>
+<h3 id="21-deliverables">21. DELIVERABLES</h3>
+<p>The agent must deliver:</p>
+<ol>
+<li>A reusable global floating Adigun BOT component.</li>
+<li>Working drag-and-drop positioning.</li>
+<li>Working resize controls.</li>
+<li>Working minimize, maximize, restore and close actions.</li>
+<li>Reliable launcher and unread-message behavior.</li>
+<li>Local preference persistence.</li>
+<li>Authenticated preference persistence where Supabase is configured.</li>
+<li>Nonintrusive proactive AI notifications.</li>
+<li>Existing functional AI chat and product-context integration.</li>
+<li>Accessibility and mobile support.</li>
+<li>Automated and documented manual tests.</li>
+<li>Updated help documentation.</li>
+<li>Integration instructions for other Hephzibah Behulah products.</li>
+<li>A concise report of actual changes, tests and remaining limitations.</li>
+</ol>
+<h3 id="22-implementation-order">22. IMPLEMENTATION ORDER</h3>
+<p>Implement progressively:</p>
+<p><strong>Phase 1 — Audit:</strong> Inspect the existing BOT, product UI, design system and AI backend.</p>
+<p><strong>Phase 2 — Shared component:</strong> Implement the floating non-modal window and launcher.</p>
+<p><strong>Phase 3 — Window management:</strong> Add dragging, resizing, minimizing, maximizing, restoring and closing.</p>
+<p><strong>Phase 4 — Persistence:</strong> Add local preferences and authenticated Supabase synchronization where applicable.</p>
+<p><strong>Phase 5 — AI integration:</strong> Preserve existing conversations, tool calls, context and proactive suggestions.</p>
+<p><strong>Phase 6 — Accessibility and responsive design:</strong> Complete keyboard, screen-reader, touch and mobile behavior.</p>
+<p><strong>Phase 7 — Verification:</strong> Run functional, regression, security and accessibility tests.</p>
+<p><strong>Phase 8 — Documentation and rollout:</strong> Update help documentation, prepare integration guidance and deploy only through the authorized workflow.</p>
+<p>Do not replace working functionality unnecessarily.</p>
+<p>Do not claim completion based only on the visual appearance of the window.</p>
+<h3 id="23-final-agent-directive">23. FINAL AGENT DIRECTIVE</h3>
+<p>Implement the Adigun BOT as a reusable, production-oriented floating AI copilot across the Hephzibah Behulah ecosystem.</p>
+<p>Preserve the existing AI capabilities.</p>
+<p>Make the workspace interactive while the BOT is open.</p>
+<p>Provide reliable window controls and state persistence.</p>
+<p>Follow corporate branding and four-language requirements.</p>
+<p>Integrate Cloudflare and Supabase securely where applicable.</p>
+<p>Test actual behavior.</p>
+<p>Use isolated Git branches and preserve existing work.</p>
+<p>Report only verified results.</p>
+<p><strong>Adigun BOT must behave like a professional floating engineering assistant, not a blocking chatbot modal or decorative AI button.</strong></p></article></main><footer><strong>HEPHZIBAH BEHULAH</strong><nav aria-label="Our five brands"><a class="brand" title="Elektroniker" aria-label="Elektroniker" href="https://hephzibahbehulah.com/products?brand=Elektroniker"><span aria-hidden="true">⚡</span><span class="brand-name">Elektroniker</span></a><a class="brand" title="Trading" aria-label="Trading" href="https://hephzibahbehulah.com/products?brand=Trading"><span aria-hidden="true">📈</span><span class="brand-name">Trading</span></a><a class="brand" title="AI" aria-label="AI" href="https://hephzibahbehulah.com/products?brand=AI"><span aria-hidden="true">🤖</span><span class="brand-name">AI</span></a><a class="brand" title="Evangelist" aria-label="Evangelist" href="https://hephzibahbehulah.com/products?brand=Evangelist"><span aria-hidden="true">✝️</span><span class="brand-name">Evangelist</span></a><a class="brand" title="Politics" aria-label="Politics" href="https://hephzibahbehulah.com/products?brand=Politics"><span aria-hidden="true">🏛️</span><span class="brand-name">Politics</span></a></nav><nav aria-label="Contact and social links"><a href="https://hephzibahbehulah.com/about">About</a><a href="https://hephzibahbehulah.com/contact">Contact</a><a href="https://hephzibahbehulah.com/">Website</a><a href="https://github.com/HephzibahBehulah">GitHub</a><a href="https://www.facebook.com/Hephzibahbehulah/">Facebook</a><a href="https://x.com/HephzibaBehulah">X</a><a href="https://www.instagram.com/hephzibahbehulah/">Instagram</a><a href="https://www.tiktok.com/@hephzibahbhehulah">TikTok</a><a href="https://www.linkedin.com/in/isaacoluwoleadigun/">LinkedIn</a></nav></footer></body></html>

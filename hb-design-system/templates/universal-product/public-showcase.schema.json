@@ -1,0 +1,365 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/main/hb-design-system/templates/universal-product/public-showcase.schema.json",
+  "title": "Hephzibah Behulah public product showcase contract",
+  "description": "Product-owned, verified content for global and brand catalogs. Publication is explicit; incomplete products stay hidden.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "status",
+    "landingUrl",
+    "workspaceUrl",
+    "content",
+    "media"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "status": {
+      "enum": [
+        "unpublished",
+        "comingSoon",
+        "live"
+      ]
+    },
+    "landingUrl": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "workspaceUrl": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "content": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/content"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "media": {
+      "$ref": "#/$defs/media"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "unpublished"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "landingUrl": {
+            "type": "null"
+          },
+          "workspaceUrl": {
+            "type": "null"
+          },
+          "content": {
+            "type": "null"
+          },
+          "media": {
+            "properties": {
+              "poster": {
+                "type": "null"
+              },
+              "posterAlt": {
+                "type": "null"
+              },
+              "snapshotVideo": {
+                "type": "null"
+              },
+              "comingSoonAdVideo": {
+                "type": "null"
+              },
+              "fallbackVideo": {
+                "type": "null"
+              },
+              "videoCaption": {
+                "type": "null"
+              },
+              "pointerVisible": {
+                "const": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "comingSoon"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "workspaceUrl": {
+            "type": "null"
+          },
+          "content": {
+            "$ref": "#/$defs/content"
+          },
+          "media": {
+            "properties": {
+              "poster": {
+                "$ref": "#/$defs/assetPath"
+              },
+              "posterAlt": {
+                "$ref": "#/$defs/localeCopy"
+              },
+              "snapshotVideo": {
+                "type": "null"
+              },
+              "comingSoonAdVideo": {
+                "$ref": "#/$defs/assetPath"
+              },
+              "fallbackVideo": {
+                "oneOf": [
+                  {
+                    "$ref": "#/$defs/assetPath"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "videoCaption": {
+                "$ref": "#/$defs/localeCopy"
+              },
+              "pointerVisible": {
+                "const": false
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "live"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "landingUrl": {
+            "$ref": "#/$defs/httpsUrl"
+          },
+          "workspaceUrl": {
+            "$ref": "#/$defs/httpsUrl"
+          },
+          "content": {
+            "$ref": "#/$defs/content"
+          },
+          "media": {
+            "properties": {
+              "poster": {
+                "$ref": "#/$defs/assetPath"
+              },
+              "posterAlt": {
+                "$ref": "#/$defs/localeCopy"
+              },
+              "snapshotVideo": {
+                "$ref": "#/$defs/assetPath"
+              },
+              "comingSoonAdVideo": {
+                "type": "null"
+              },
+              "fallbackVideo": {
+                "oneOf": [
+                  {
+                    "$ref": "#/$defs/assetPath"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "videoCaption": {
+                "$ref": "#/$defs/localeCopy"
+              },
+              "pointerVisible": {
+                "const": true
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "httpsUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "minLength": 9,
+      "maxLength": 2048
+    },
+    "assetPath": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\)(?!.*[:?#]).+$"
+    },
+    "localeCopy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en",
+        "de",
+        "yo",
+        "pcm"
+      ],
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "de": {
+          "type": "string",
+          "minLength": 1
+        },
+        "yo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pcm": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "headline",
+        "summary",
+        "primaryAction"
+      ],
+      "properties": {
+        "headline": {
+          "$ref": "#/$defs/localeCopy"
+        },
+        "summary": {
+          "$ref": "#/$defs/localeCopy"
+        },
+        "primaryAction": {
+          "$ref": "#/$defs/localeCopy"
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "poster",
+        "posterAlt",
+        "snapshotVideo",
+        "comingSoonAdVideo",
+        "fallbackVideo",
+        "videoCaption",
+        "pointerVisible"
+      ],
+      "properties": {
+        "poster": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/assetPath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "posterAlt": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/localeCopy"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "snapshotVideo": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/assetPath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "comingSoonAdVideo": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/assetPath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fallbackVideo": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/assetPath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "videoCaption": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/localeCopy"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pointerVisible": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

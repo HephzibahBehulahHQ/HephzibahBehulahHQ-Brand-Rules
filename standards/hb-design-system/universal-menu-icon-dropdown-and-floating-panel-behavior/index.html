@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light"><title>GLOBAL UI/UX STANDARD | HB Global Foundations</title><link rel="stylesheet" href="/assets/standards.css?v=4e9289929a6e726d"><script defer src="/assets/standards.js?v=b3ed688a4b4ce10b"></script></head><body><a class="skip" href="#content">Skip to content</a><header><a class="identity" href="/"><img width="68" height="40" src="/assets/images/hephzibah-behulah-banner.jpg" alt="Hephzibah Behulah"><span>HEPHZIBAH<br>BEHULAH</span></a><nav aria-label="Our five brands"><a class="brand" title="Elektroniker" aria-label="Elektroniker" href="https://hephzibahbehulah.com/products?brand=Elektroniker"><span aria-hidden="true">⚡</span><span class="brand-name">Elektroniker</span></a><a class="brand" title="Trading" aria-label="Trading" href="https://hephzibahbehulah.com/products?brand=Trading"><span aria-hidden="true">📈</span><span class="brand-name">Trading</span></a><a class="brand" title="AI" aria-label="AI" href="https://hephzibahbehulah.com/products?brand=AI"><span aria-hidden="true">🤖</span><span class="brand-name">AI</span></a><a class="brand" title="Evangelist" aria-label="Evangelist" href="https://hephzibahbehulah.com/products?brand=Evangelist"><span aria-hidden="true">✝️</span><span class="brand-name">Evangelist</span></a><a class="brand" title="Politics" aria-label="Politics" href="https://hephzibahbehulah.com/products?brand=Politics"><span aria-hidden="true">🏛️</span><span class="brand-name">Politics</span></a></nav><a class="library-link" href="/standards/">Standards</a><button type="button" id="theme" aria-label="Change colour theme" title="Change colour theme">◐</button></header><main id="content"><p class="eyebrow">GLOBAL FOUNDATIONS / hb-design-system</p><p><a href="/standards/">All standards</a> · <a href="https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io/blob/main/hb-design-system/UNIVERSAL%20MENU%2C%20ICON%2C%20DROPDOWN%20AND%20FLOATING%20PANEL%20BEHAVIOR.md">View source</a></p><h1>GLOBAL UI/UX STANDARD</h1><article><h3 id="universal-menu-icon-dropdown-and-floating-panel-behavior">UNIVERSAL MENU, ICON, DROPDOWN AND FLOATING PANEL BEHAVIOR</h3>
+<p><strong>RULE ID:</strong> GLOBAL-UI-UX-001   <strong>SCOPE:</strong> ALL CURRENT AND FUTURE PROJECTS   <strong>PRIORITY:</strong> Mandatory Global Development Standard   <strong>APPLIES TO:</strong> All repositories, websites, web applications, dashboards, desktop applications, engineering software, CAD systems, and future products.</p>
+<hr>
+<h3 id="1-primary-objective">1. PRIMARY OBJECTIVE</h3>
+<p>Implement consistent, professional, lightweight, and predictable behavior for all interactive menus, icons, dropdowns, popovers, tooltips, and floating panels.</p>
+<p><strong>GOLDEN RULE:</strong></p>
+<p>Opening or closing a menu, icon panel, or dropdown must NEVER push, resize, reposition, or disturb the underlying application content.</p>
+<p>All temporary menus and panels must float above the existing interface.</p>
+<p>The underlying page, canvas, workspace, toolbar, sidebar, and other components must remain stationary.</p>
+<hr>
+<h3 id="2-universal-menu-and-icon-behavior">2. UNIVERSAL MENU AND ICON BEHAVIOR</h3>
+<p>Apply the following interaction rules to all applicable interactive menus and icons.</p>
+<h4 id="a-open-on-click">A. OPEN ON CLICK</h4>
+<ul>
+<li>Click a menu or icon → its associated content opens.</li>
+<li>Click the same menu or icon again → its content closes.</li>
+<li>Click another menu or icon → the currently open panel closes and the newly selected panel opens.</li>
+<li>Only one transient menu or icon panel may remain open at a time within the same menu system.</li>
+<li>Opening a panel must not alter the surrounding layout.</li>
+</ul>
+<h4 id="b-automatic-close-on-mouse-leave">B. AUTOMATIC CLOSE ON MOUSE LEAVE</h4>
+<ul>
+<li>When the mouse leaves the menu trigger and its associated panel, close the panel automatically.</li>
+<li>Moving the mouse from the trigger into its panel must NOT close it.</li>
+<li>Avoid flickering, accidental closing, or reopening loops.</li>
+<li>Use a short delay where necessary to allow natural mouse movement.</li>
+<li>Do not close a panel while the pointer is still interacting with its contents.</li>
+</ul>
+<h4 id="c-click-outside-to-close">C. CLICK OUTSIDE TO CLOSE</h4>
+<ul>
+<li>Clicking outside an open menu or panel closes it.</li>
+<li>Pressing Escape closes the active panel.</li>
+<li>Opening another transient panel closes the previous one.</li>
+<li>Closing a panel must not reset unrelated application state.</li>
+</ul>
+<h4 id="d-touchscreen-behavior">D. TOUCHSCREEN BEHAVIOR</h4>
+<ul>
+<li>Tap a menu or icon to open its content.</li>
+<li>Tap the same trigger to close it.</li>
+<li>Tap another trigger to switch panels.</li>
+<li>Tap outside to close.</li>
+<li>Do not rely on hover or mouseleave for touch devices.</li>
+<li>Support keyboard and accessibility interactions where applicable.</li>
+</ul>
+<hr>
+<h3 id="3-dropdown-display-standard">3. DROPDOWN DISPLAY STANDARD</h3>
+<p>All dropdown menus must:</p>
+<ol>
+<li>Open directly beneath or beside their associated trigger.</li>
+<li>Float above the underlying application interface.</li>
+<li>Display options in a clean, organized layout.</li>
+<li>Support vertical lists and appropriate horizontal arrangements.</li>
+<li>Remain fully interactive while open.</li>
+<li>Close after selecting a completed command, unless the command requires continued interaction.</li>
+<li>Support internal scrolling when content exceeds available space.</li>
+<li>Remain within the visible viewport whenever possible.</li>
+<li>Automatically reposition near screen boundaries.</li>
+<li>Maintain appropriate stacking order above normal application content.</li>
+</ol>
+<p><strong>IMPORTANT:</strong></p>
+<p>Dropdowns must NEVER push the page, canvas, workspace, navigation bars, or other elements downward.</p>
+<hr>
+<h3 id="4-icon-and-toolbar-behavior">4. ICON AND TOOLBAR BEHAVIOR</h3>
+<p>Apply the same principles to interactive icons.</p>
+<p>Examples include:</p>
+<ul>
+<li>Settings icons</li>
+<li>Search icons</li>
+<li>User profile icons</li>
+<li>Notification icons</li>
+<li>Tool selectors</li>
+<li>Drawing tools</li>
+<li>Engineering commands</li>
+<li>Formatting controls</li>
+<li>Filter icons</li>
+<li>Context menus</li>
+<li>Additional options menus</li>
+</ul>
+<p>When an icon opens a temporary panel:</p>
+<ul>
+<li>The panel must appear near its associated icon.</li>
+<li>It must float above the interface.</li>
+<li>It must not change the position of surrounding elements.</li>
+<li>It must close using the defined interaction rules.</li>
+<li>Its existing functionality must remain intact.</li>
+</ul>
+<p>Do not apply automatic closing to persistent panels, active editing dialogs, or workflows requiring ongoing user interaction unless explicitly designed for that behavior.</p>
+<hr>
+<h3 id="5-strict-no-layout-shift-rule">5. STRICT NO-LAYOUT-SHIFT RULE</h3>
+<p><strong>THIS RULE IS MANDATORY.</strong></p>
+<p>Opening or closing any transient menu, dropdown, or icon panel must not cause:</p>
+<ul>
+<li>Page movement</li>
+<li>Canvas displacement</li>
+<li>Workspace resizing</li>
+<li>Toolbar shifting</li>
+<li>Sidebar movement</li>
+<li>Unexpected scrolling</li>
+<li>Content jumping</li>
+<li>Unnecessary component reflow</li>
+<li>Loss of user selection</li>
+<li>Changes to application data</li>
+</ul>
+<p><strong>Expected behavior:</strong></p>
+<p>Click → Panel opens above existing content → User interacts → Panel closes.</p>
+<p><strong>Everything underneath remains stationary.</strong></p>
+<hr>
+<h3 id="6-technical-implementation-standard">6. TECHNICAL IMPLEMENTATION STANDARD</h3>
+<p>Use lightweight, maintainable solutions.</p>
+<p>Recommended approaches:</p>
+<ul>
+<li>CSS absolute or fixed positioning</li>
+<li>React portals or equivalent framework mechanisms when necessary</li>
+<li>Correct stacking contexts and z-index</li>
+<li>Pointer and click event handling</li>
+<li>Mouseleave handling for desktop</li>
+<li>Click-outside detection</li>
+<li>Escape-key handling</li>
+<li>Appropriate focus management</li>
+<li>Viewport-aware positioning</li>
+<li>Internal overflow scrolling</li>
+</ul>
+<p>Avoid unnecessary heavy UI libraries.</p>
+<p>Prefer reusable components and shared interaction logic.</p>
+<p>Prevent event propagation problems, accidental panel closure, focus loss, and conflicts between nested menus.</p>
+<p>For accessibility, support appropriate ARIA attributes, visible focus indicators, keyboard navigation, and focus restoration.</p>
+<hr>
+<h3 id="7-global-consistency-requirement">7. GLOBAL CONSISTENCY REQUIREMENT</h3>
+<p>All applicable menus and icons across a product must follow the same interaction standard.</p>
+<p>Do not implement different opening and closing behaviors without a documented UX reason.</p>
+<p>Create or reuse a shared menu/popover component where appropriate.</p>
+<p>The same global standard must apply across multiple projects while allowing each product to retain its own branding, visual design, and functionality.</p>
+<hr>
+<h3 id="8-verification-and-acceptance-tests">8. VERIFICATION AND ACCEPTANCE TESTS</h3>
+<p>Before considering implementation complete, verify:</p>
+<ul>
+<li>Click opens the correct panel.</li>
+<li>Clicking the same trigger closes it.</li>
+<li>Clicking another trigger switches panels.</li>
+<li>Only one transient panel is open at a time.</li>
+<li>Mouse movement into the panel does not close it.</li>
+<li>Mouseleave closes the panel correctly.</li>
+<li>Clicking outside closes it.</li>
+<li>Escape closes it.</li>
+<li>Touch interactions work correctly.</li>
+<li>Keyboard navigation works correctly.</li>
+<li>Panels remain inside the viewport where possible.</li>
+<li>Long menus scroll internally.</li>
+<li>No underlying layout movement occurs.</li>
+<li>All existing commands remain functional.</li>
+<li>No application data is modified unexpectedly.</li>
+<li>No regression is introduced.</li>
+</ul>
+<p>Test desktop, mobile, and tablet viewport sizes.</p>
+<hr>
+<h3 id="9-implementation-merge-and-deployment">9. IMPLEMENTATION, MERGE AND DEPLOYMENT</h3>
+<p>For every project adopting this standard:</p>
+<ol>
+<li>Inspect the existing menu and icon implementations.</li>
+<li>Identify inconsistent behavior.</li>
+<li>Implement the shared interaction standard.</li>
+<li>Preserve existing application functionality.</li>
+<li>Run relevant automated and browser tests.</li>
+<li>Fix verified regressions.</li>
+<li>Commit the verified changes.</li>
+<li>Merge into the approved main branch.</li>
+<li>Deploy using the project&#x27;s existing deployment workflow.</li>
+<li>Verify the deployed application.</li>
+</ol>
+<p>Do not claim successful deployment without verification.</p>
+<p>Do not proceed with unrelated development until the required menu correction and its verification are complete.</p>
+<hr>
+<h3 id="10-permanent-repository-reference">10. PERMANENT REPOSITORY REFERENCE</h3>
+<p>Store this document in the project&#x27;s designated goals, governance, or standards repository.</p>
+<p><strong>Recommended filename:</strong></p>
+<p><code>GLOBAL_UI_UX_MENU_ICON_STANDARD.md</code></p>
+<p><strong>Rule identifier:</strong></p>
+<p><code>GLOBAL-UI-UX-001</code></p>
+<p>Reference this standard from the project&#x27;s <code>AGENTS.md</code> or equivalent development instructions.</p>
+<p>For future projects:</p>
+<ul>
+<li>Load this standard during initial project setup.</li>
+<li>Apply it to all relevant interactive menus and icons.</li>
+<li>Include its acceptance tests in the normal development workflow.</li>
+<li>Reuse existing compliant components where practical.</li>
+<li>Do not unnecessarily rewrite working components.</li>
+</ul>
+<p>This standard remains active until the project owner explicitly approves a revision.</p>
+<hr>
+<h3 id="11-final-codex-directive">11. FINAL CODEX DIRECTIVE</h3>
+<p><strong>CODEX:</strong></p>
+<p>Treat GLOBAL-UI-UX-001 as a reusable, project-independent development standard.</p>
+<p>Apply it consistently to all applicable current and future software projects.</p>
+<p>Never allow transient menus, dropdowns, or icon panels to disturb the underlying interface.</p>
+<p>Preserve existing functionality.</p>
+<p>Implement, test, commit, merge, deploy, and verify changes according to each project&#x27;s authorized workflow.</p>
+<p>Save and reference this rule in the designated goals or standards repository for future development.</p>
+<p><strong>GLOBAL STANDARD:</strong></p>
+<p><strong>CLICK TO OPEN → FLOAT ABOVE CONTENT → INTERACT → AUTO-CLOSE ON MOUSE LEAVE OR OUTSIDE CLICK → ZERO LAYOUT SHIFT.</strong></p></article></main><footer><strong>HEPHZIBAH BEHULAH</strong><nav aria-label="Our five brands"><a class="brand" title="Elektroniker" aria-label="Elektroniker" href="https://hephzibahbehulah.com/products?brand=Elektroniker"><span aria-hidden="true">⚡</span><span class="brand-name">Elektroniker</span></a><a class="brand" title="Trading" aria-label="Trading" href="https://hephzibahbehulah.com/products?brand=Trading"><span aria-hidden="true">📈</span><span class="brand-name">Trading</span></a><a class="brand" title="AI" aria-label="AI" href="https://hephzibahbehulah.com/products?brand=AI"><span aria-hidden="true">🤖</span><span class="brand-name">AI</span></a><a class="brand" title="Evangelist" aria-label="Evangelist" href="https://hephzibahbehulah.com/products?brand=Evangelist"><span aria-hidden="true">✝️</span><span class="brand-name">Evangelist</span></a><a class="brand" title="Politics" aria-label="Politics" href="https://hephzibahbehulah.com/products?brand=Politics"><span aria-hidden="true">🏛️</span><span class="brand-name">Politics</span></a></nav><nav aria-label="Contact and social links"><a href="https://hephzibahbehulah.com/about">About</a><a href="https://hephzibahbehulah.com/contact">Contact</a><a href="https://hephzibahbehulah.com/">Website</a><a href="https://github.com/HephzibahBehulah">GitHub</a><a href="https://www.facebook.com/Hephzibahbehulah/">Facebook</a><a href="https://x.com/HephzibaBehulah">X</a><a href="https://www.instagram.com/hephzibahbehulah/">Instagram</a><a href="https://www.tiktok.com/@hephzibahbhehulah">TikTok</a><a href="https://www.linkedin.com/in/isaacoluwoleadigun/">LinkedIn</a></nav></footer></body></html>

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "brandKey": null,
+  "product": {
+    "name": null,
+    "description": null,
+    "repository": null,
+    "legacyRepository": null
+  },
+  "references": {
+    "corporateWebsiteRepository": "HephzibahBehulahHQ/HephzibahBehulahHQ.github.io",
+    "designSystemRepository": "HephzibahBehulahHQ/hb-design-system",
+    "divisionRepository": null
+  },
+  "features": {
+    "languages": [
+      "en",
+      "de",
+      "yo",
+      "pcm"
+    ],
+    "defaultLanguage": "en",
+    "themeSwitcher": false,
+    "adigunBot": {
+      "enabled": false,
+      "displayName": "Adigun BOT",
+      "mode": null,
+      "actionsRequireConfirmation": true
+    },
+    "accounts": {
+      "enabled": false,
+      "provider": null,
+      "emailPassword": false,
+      "profileAvatar": false,
+      "guestAccess": {
+        "enabled": false,
+        "trialMinutes": null,
+        "permanentSaving": false
+      }
+    },
+    "projects": {
+      "localSaving": false,
+      "cloudSaving": false,
+      "ownerScopedAccess": false
+    },
+    "administration": {
+      "owner": "Hephzibah Behulah",
+      "serverAuthorizedRoles": false
+    }
+  },
+  "links": {
+    "documentation": null,
+    "support": null
+  },
+  "integrations": {
+    "assistantEndpoint": null,
+    "productActionAdapter": null,
+    "supabaseProject": null,
+    "cloudflareDeployment": null
+  },
+  "branding": {
+    "logoPolicy": "single-corporate-logo",
+    "corporateLogo": {
+      "asset": "assets/corporate/hephzibah-behulah-official.jpg",
+      "status": "uploaded",
+      "source": "user-supplied official logo image",
+      "alt": "Hephzibah Behulah"
+    },
+    "header": {
+      "productWordmark": true,
+      "divisionTextLabel": true,
+      "additionalBrandLogos": false,
+      "profilePosition": "top-right"
+    }
+  },
+  "publicShowcase": {
+    "schemaVersion": 1,
+    "status": "unpublished",
+    "landingUrl": null,
+    "workspaceUrl": null,
+    "content": null,
+    "media": {
+      "poster": null,
+      "posterAlt": null,
+      "snapshotVideo": null,
+      "comingSoonAdVideo": null,
+      "fallbackVideo": null,
+      "videoCaption": null,
+      "pointerVisible": false
+    }
+  }
+}
