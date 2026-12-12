@@ -6,7 +6,7 @@ Every public product must have its own useful, working landing page before its S
 
 Use one company header: the approved HB identity with five clickable brands beside it, in this order: ⚡ Elektroniker, 📈 Trading, 🤖 AI, ✝️ Evangelist, 🏛️ Politics. Preserve the same header and official contact/social footer across the product's public pages. Avoid duplicate bars, giant banners, clipped theme controls and inaccessible final menu entries. Keep the product name visible and place an explicit **Open Studio →** control at the right of the navigation, accessible on narrow screens too.
 
-The landing can scroll. The Studio must fit the viewport without whole-page scrolling. Hash/history navigation preserves the visitor's work. Product routes already in use stay compatible; new Studio entry uses /#studio unless the owner approved another route. Do not mix public guidance and privileged administration.
+The landing should fit the viewport by default. Allow scrolling only when real, useful content needs it; prefer a bounded central content panel while keeping navigation reachable. The Studio must fit the viewport without whole-page scrolling. Hash/history navigation preserves the visitor's work. Product routes already in use stay compatible; new Studio entry uses /#studio unless the owner approved another route. Do not mix public guidance and privileged administration.
 
 ## Required content
 
@@ -34,3 +34,12 @@ The HQ design notebook's theme Studio is a public, local reference editor, not a
 Exercise a real task on phone and laptop, including short and wide screens, landscape, touch and keyboard. Verify every menu and CTA, the completed interaction's numerical or visual result, retained drafts across navigation, media playback/downloads, contrast and focus. Check document overflow, final sidebar controls, old-cache upgrades and console/network errors. Merge only the verified candidate and confirm the actual live page. A screenshot or a green build alone is insufficient.
 
 See the global-navigation, global-studio-interface, global-accounts-and-trials and global-media-and-content folders for the detailed companion notes. Use the [design Studio](https://hephzibahbehulahhq.hephzibahbehulah.com/#studio) to test a palette before implementation.
+
+## Owner correction — real product, no overlap
+
+- Never invent a separate simplified simulator, generic node diagram or imitation editor as a replacement for the product’s native Studio. Reuse the product’s actual engine/components and supported project data for a live preview. If that cannot be done without changing the native application, show a clearly identified genuine full-viewport recording or capture and link to the real Studio. Do not describe a recording or static image as a live simulation.
+- Place header, content and footer in non-overlapping layout rows. Reserve footer space at its actual expanded and collapsed height; do not cover the last content row with a fixed bar. Where a footer/contact panel expands, provide a working, visible keyboard-accessible close/collapse control.
+- Verify actual visible content, not only document scroll dimensions. Scroll to the last useful content, expand and collapse the footer, wait for layout animations/fonts, and inspect bounds plus pointer hit testing at all four edges. Repeat on phones, landscape, laptops and browser zoom. An obscured control or covered paragraph is a failure even when the document fits the viewport.
+- Complete one product’s brand, genuine promotional card, film/ad media, landing, navigation and native Studio checks before starting another. Record what was actually tested; reopen a completed item when the owner reports a defect. Preserve approved native interfaces and independent repositories.
+
+For landing simulators, reserve a fixed working area: the preview and all controls must remain visible together with the company header and footer. No page or panel scrolling is acceptable to perform the basic simulation. Optional substantive help or films may open in a separate view or accessible panel.
