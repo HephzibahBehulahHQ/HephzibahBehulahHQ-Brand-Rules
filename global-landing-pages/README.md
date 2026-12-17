@@ -14,6 +14,14 @@ The exact company pillars remain **⚡ Elektroniker | 📈 Trading | 🤖 AI | �
 
 Use a subtle scrim only where legibility needs it. The scene must remain visible and sharp, not hidden under an opaque website-sized card. Header, content and footer occupy separate layout rows; a background layer never captures pointer input intended for content.
 
+## Resting-scene acceptance — clarified owner rule
+
+The first screen shows only the official identity/product name, one unmistakable native entry action and one sparse edge menu for secondary actions. Remove resting taglines, lesson paragraphs, cards, dense control clusters and duplicate brand/footer strips. Keep lessons, search, complete films, preferences and company navigation functional on demand; keep one deliberate brand navigation location. Optional corporate links may open a separate tab and must never become a required build/runtime dependency.
+
+When using product-native footage as the background, capture only its actual canvas/viewport pixels. Do not film the entire editor GUI, menus, acquisition controls, property panels or metric/readout paragraphs behind the entrance. Exclude recorded pointers/cursors by clean capture or a truthful native crop; never invent replacement model output. Intrinsic native component/pin labels are acceptable. Keep the complete genuine product film available on demand, with provenance and honest crop/resolution limits.
+
+Verify the actual resting scene at desktop and phone sizes, including the bare preview URL and explicit Studio routes. An opt-in query must not be required for an owner-private review link to show the intended design. Screenshot/layout approval is separate from owner interactive/content approval and live account/privacy evidence; no gate IDs or pending statuses are waived by this clarification.
+
 ## Motion and play
 
 Give visitors useful ways to play with the entrance: choose a scene or visual mode, pause/resume motion, optionally enable sound, and restore their preferences. Keep these controls compact and closeable. A product does not need every decorative mode from another product; each available option must work.
