@@ -53,3 +53,7 @@ All products must satisfy global-landing-pages/release-review-gate.md before new
 ## FIRST landing layout — latest owner-approved AdigunSPs reference
 
 Apply global-landing-pages/README.md#approved-adigunsps-resting-layout--latest-owner-reference: top identity plus five working brand links, centre product name/entry arrow, bottom-centred compact media/content icon dock and slim icon footer over suitable licensed cinematic video. Do not substitute a single-corner-menu layout. Details/native lessons/search/resources stay on demand. Licensed atmospheric footage is allowed; native-only footage is not required. Vendor all template/media/font/licence assets locally; no SPs runtime dependency. Verify comparative desktop/phone and bare-preview/Studio routes. No gate IDs or pending evidence are waived. This supersedes our prior single-menu/native-only wording.
+
+## Product-related cinematic films — latest owner addition
+
+Match each default film to its actual product and brand: electrical/automation/lighting; coding/robotics/computing; church/prayer/worship; market/economic activity; or the actual game subject (for example football). Preserve the approved clean SPs frame and every working feature. Follow `global-landing-pages/cinematic-brand-directions.md` for source rights, independent local media packaging, credits and real playback checks. Never use one unrelated skyline for every product. Do not equate public access to footage with permission to reuse it.
