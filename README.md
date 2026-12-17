@@ -4,6 +4,10 @@
 
 A central notebook for the company's brand standards, engineering guidance and copyable product templates. Product applications retain independent repositories, accounts and deployments. The principal public product website remains https://hephzibahbehulah.com/; the existing HQ documentation domain is unchanged.
 
+## Cinematic product landing direction
+
+The owner's 17 December 2026 direction is now recorded in the [cinematic landing contract](global-landing-pages/README.md) and [five brand directions](global-landing-pages/cinematic-brand-directions.md): full-screen moving backgrounds, floating identity, compact working icons and a clean resting screen. Native Studios, learning views, existing features and four-language/theme preferences remain intact. Each product adopts the design separately after a real website preview; updating this notebook does not deploy it to products. The [dated rollout inventory](docs/product-landing-rollout.json) tracks 23 current live products, not a claim that 23 redesigns are complete.
+
 ## Fixed homepage and design Studio
 
 The HQ homepage is a fixed-screen workspace: Overview, Five Brands, Standards and How We Build. Read the full guidance in its internal reader without leaving the page. Panels handle long content; the page itself stays fixed on phone, landscape and laptop screens.
@@ -22,12 +26,16 @@ Open `/#studio` to preview a landing, sample working interface and components wh
 | [hb-artificial-intelligence](hb-artificial-intelligence/README.md) | AI, responsible technology and defensive learning guidance |
 | [hb-evangelism](hb-evangelism/README.md) | Evangelist brand, scripture and content guidance |
 | [hb-politics](hb-politics/README.md) | Civic education and editorial guidance |
-| [global-landing-pages](global-landing-pages/README.md) | Useful educational landings, real demonstrations, responsive interaction and Studio entry |
+| [global-landing-pages](global-landing-pages/README.md) | Clean cinematic entrances, genuine on-demand learning/media and preserved native Studio entry |
 | [design-studio](design-studio/README.md) | Local palette, font and style workbench with JSON/CSS export |
 | [global-navigation](global-navigation/README.md) | Company header, five brand links, footer and responsive menus |
 | [global-studio-interface](global-studio-interface/README.md) | Fixed device/workspace interface and accessible internal panels |
 | [global-accounts-and-trials](global-accounts-and-trials/README.md) | Independent accounts and server-authorised 240-second Studio trial |
 | [global-media-and-content](global-media-and-content/README.md) | Genuine recordings, educational landings, captions, downloads and rights |
+
+## Standalone product ownership
+
+Every product owns its complete landing, native Studio, code and content/media/assets/fonts locally. Deleting another company repository must not affect its build or core runtime. [Verify deletion independence](global-landing-pages/product-independence.md) without actually deleting repositories or user data. Brand Rules supplies development guidance only; products never fetch it or another owned product for required implementation or media.
 
 ## Using this notebook
 

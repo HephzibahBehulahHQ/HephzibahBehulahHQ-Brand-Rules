@@ -1,61 +1,53 @@
-# Global product landing pages
+# Cinematic product landing pages
 
-Every public product must have its own useful, working landing page before its Studio. The landing teaches what the product does, lets visitors try a relevant interaction, and makes the next step clear. Each product remains independent. This folder is a notebook for engineers; no product imports this repository.
+The owner's 17 December 2026 direction makes the first product screen a clean, full-viewport cinematic entrance: high-quality moving imagery behind floating identity, compact controls and a clear native Studio entry. This supersedes older guidance that put an explanatory hero, learning controls and large cards on the default first screen. It does not remove those useful features: move them into deliberate, accessible views.
 
-## Identity and navigation
+The exact company pillars remain **⚡ Elektroniker | 📈 Trading | 🤖 AI | ✝️ Evangelist | 🏛️ Politics**. Elektroniker is the brand name; do not replace it with Engineering. Keep approved logos, official destinations, accents and each product's independent application, account, engineering model and deployment.
 
-Use one company header: the approved HB identity with five clickable brands beside it, in this order: ⚡ Elektroniker, 📈 Trading, 🤖 AI, ✝️ Evangelist, 🏛️ Politics. Preserve the same header and official contact/social footer across the product's public pages. Avoid duplicate bars, giant banners, clipped theme controls and inaccessible final menu entries. Keep the product name visible and place an explicit **Open Studio →** control at the right of the navigation, accessible on narrow screens too.
+## Clean first screen
 
-The landing should fit the viewport by default. Allow scrolling only when real, useful content needs it; prefer a bounded central content panel while keeping navigation reachable. The Studio must fit the viewport without whole-page scrolling. Hash/history navigation preserves the visitor's work. Product routes already in use stay compatible; new Studio entry uses /#studio unless the owner approved another route. Do not mix public guidance and privileged administration.
+- Fill the viewport with a product-appropriate video, image sequence or real animation. Prefer a wide cinematic camera and clear detail. Use a genuine product recording when showing the product; use licensed footage or original artwork for atmosphere. Identify their different origins in an unobtrusive credits view.
+- Float the product identity and primary Studio action above the scene. The resting screen needs no marketing paragraphs, descriptions on every card, large control dashboard, invented counters or production labels. Useful information stays available through help, learning, examples, films or preferences icons.
+- Keep five working brand links in their exact order. Labels may become icons on a small screen; retain real destinations, translated accessible names, keyboard focus and tooltips. Use the approved identity without repainting or distorting it.
+- Replace verbose repeated actions with compact, recognisable functional icons. The Studio icon opens the product's actual existing Studio route; the film icon plays a genuine product film. A hover label alone is insufficient on touch: provide an accessible name and a clear action in the opened view.
+- Keep the company footer in one tidy horizontal rail with official destinations. Reserve its real height; it must not cover the last control or content. Fit mobile links without a horizontal document scrollbar. If an internal rail is necessary, make every link reachable by keyboard and touch and verify the final target.
 
-## Required content
+Use a subtle scrim only where legibility needs it. The scene must remain visible and sharp, not hidden under an opaque website-sized card. Header, content and footer occupy separate layout rows; a background layer never captures pointer input intended for content.
 
-- Explain the product in plain language: who it helps, the task it completes and the output the visitor can obtain. Use actual supported capabilities and correct brand placement.
-- Include one complete, relevant learning interaction. For a calculator, change inputs and display real calculated outputs; for a signal tool, change a waveform and measure it; for a lighting tool, keep scene controls and the changed scene visible together. Every displayed control works.
-- Provide a short practical lesson or challenge with feedback and multiple relevant questions where appropriate. Avoid meaningless points, invented live activity and decorative controls that do nothing.
-- Show a genuine example made in that product, with assumptions, units and model limits where these affect the result. Unavailable features are labelled honestly. An unfinished feature must not make a working product look entirely unavailable.
-- Add real full-viewport recordings where they explain the workflow better than text. Show the cursor, actual clicks, a starting state and a completed outcome. Captions and speech match the screen; playback stays in its own card. Provide downloads only for media actually available and approved for reuse.
-- End with a clear path to the Studio, an appropriate example and concise help. Do not turn the landing into a duplicate product catalogue, film directory or internal changelog.
+## Motion and play
 
-## Interaction and performance
+Give visitors useful ways to play with the entrance: choose a scene or visual mode, pause/resume motion, optionally enable sound, and restore their preferences. Keep these controls compact and closeable. A product does not need every decorative mode from another product; each available option must work.
 
-Keep preview and controls together on laptops and phones. A visitor must see the effect of an adjustment without scrolling back up. Use accessible drawers or compact internal panels where space is limited. Keep essential controls visible, with labelled inputs, keyboard operation, touch targets, visible focus and meaningful status feedback. Honour reduced motion. Do not autoplay audio.
+Muted inline video may autoplay where the browser permits it. Audio starts only after a deliberate user action. Honour reduced motion, data-saving preferences and autoplay restrictions with an attractive still and reachable play control. Pause unnecessary media/render loops when the landing is hidden or the Studio is entered. Load the selected scene first and defer other films; do not download an entire movie collection on arrival. Measure actual files and playback before claiming HD, 4K or real-time performance.
 
-Use the approved sci-fi identity through deliberate typography, contrast, restrained accents and genuine product visuals. No stock imagery pretending to be the product, fake dashboards, unsupported AI claims or generic filler. A static picture must not masquerade as an interactive tool. Bundle practical assets locally and fingerprint changed files.
+Sci-fi and futuristic styling is an artistic direction, not permission to invent live market data, working AI, electrical behaviour, real geography, Scripture, account services or engineering certification. A recording remains a recording; animated artwork remains artwork. Do not copy third-party game assets or use a generated image as evidence of a finished product.
 
-## Accounts and privacy
+## Existing functionality stays
 
-The educational landing is free to explore. Product account identity belongs to that product's Studio. Production product trials use the server-authorised 240-second Studio-entry contract in global-accounts-and-trials; an introductory landing must not spend that trial. Never invent authentication, a universal account or client-only access control.
+Preserve every working entry point and feature, including the native Studio, real learning interaction, examples, help, films, language/theme controls, local project access and supported account services. Keep existing deep links, browser history and return-to-landing behaviour compatible. New Studio entry normally uses `/#studio`; retain another route where already approved. A visual redesign does not replace a native editor with an imitation.
 
-The HQ design notebook's theme Studio is a public, local reference editor, not a separately registered product. It contains no customer accounts, privileged actions or paid capabilities. It therefore does not pretend to implement a product sign-in/trial service. Product adoption of its exported theme does not waive that product's real account requirements.
+Reuse actual product components and its real engine for an interactive learning view. If that cannot be done without changing the native application, use an honestly identified genuine full-viewport recording or capture and a working Studio link. Never create a generic replacement simulator. When a learning view is open, its preview, adjustment controls, result, header and footer fit together without scrolling to see the effect of an adjustment. Optional substantial help or films may use a bounded, closeable panel.
 
-## Release acceptance
+Do not remove the current useful content to obtain a clean screen. Move explanations, assumptions, units and model limits to the appropriate on-demand view, with focus return, Escape/backdrop closing where suitable and a visible close control. Do not expose developer labels such as placeholder, unimplemented rollout or repository audit status to visitors. Do not hide a genuine capability limit or pretend an unavailable service works.
 
-Exercise a real task on phone and laptop, including short and wide screens, landscape, touch and keyboard. Verify every menu and CTA, the completed interaction's numerical or visual result, retained drafts across navigation, media playback/downloads, contrast and focus. Check document overflow, final sidebar controls, old-cache upgrades and console/network errors. Merge only the verified candidate and confirm the actual live page. A screenshot or a green build alone is insufficient.
+## Four languages, theme and accessibility
 
-See the global-navigation, global-studio-interface, global-accounts-and-trials and global-media-and-content folders for the detailed companion notes. Use the [design Studio](https://hephzibahbehulahhq.hephzibahbehulah.com/#studio) to test a palette before implementation.
+English (`en`), German (`de`), Yorùbá (`yo`) and Nigerian Pidgin (`pcm`) remain required on product landings and Studios. A preference selection changes actual common labels, instructions, controls and navigation, not merely the selector or HTML attribute. Persist language and theme through landing/Studio navigation and reload when storage is available. Preserve user-authored text, engineering identifiers and quoted source editions. Record untranslated specialist material honestly.
 
-## Owner correction — real product, no overlap
+Preferences may open from one compact icon. Theme changes real interface colours with readable contrast and focus states; it does not recolour approved logo files. Keep sound, motion, scene and playback states understandable to assistive technology. Provide keyboard and touch operation, useful focus order, adequate pointer targets and no hover-only essential action. A closed panel returns focus to its opener. All primary controls remain reachable on short landscape and phone layouts.
 
-- Never invent a separate simplified simulator, generic node diagram or imitation editor as a replacement for the product’s native Studio. Reuse the product’s actual engine/components and supported project data for a live preview. If that cannot be done without changing the native application, show a clearly identified genuine full-viewport recording or capture and link to the real Studio. Do not describe a recording or static image as a live simulation.
-- Place header, content and footer in non-overlapping layout rows. Reserve footer space at its actual expanded and collapsed height; do not cover the last content row with a fixed bar. Where a footer/contact panel expands, provide a working, visible keyboard-accessible close/collapse control.
-- Verify actual visible content, not only document scroll dimensions. Scroll to the last useful content, expand and collapse the footer, wait for layout animations/fonts, and inspect bounds plus pointer hit testing at all four edges. Repeat on phones, landscape, laptops and browser zoom. An obscured control or covered paragraph is a failure even when the document fits the viewport.
-- Complete one product’s brand, genuine promotional card, film/ad media, landing, navigation and native Studio checks before starting another. Record what was actually tested; reopen a completed item when the owner reports a defect. Preserve approved native interfaces and independent repositories.
+## Product independence and privacy
 
-For landing simulators, reserve a fixed working area: the preview and all controls must remain visible together with the company header and footer. No page or panel scrolling is acceptable to perform the basic simulation. Optional substantive help or films may open in a separate view or accessible panel.
+The [standalone deletion-independence rule](product-independence.md) is mandatory. Each product contains its own complete landing, Studio implementation, code and content/media/assets/fonts. Deleting any other owned repository must not break its build or core runtime. Do not redirect to another product, use cross-repository symlinks/submodules, or fetch required company templates/assets/content remotely. Copy/vendor licensed local implementation and verify the product with other owned repositories and hosts unavailable.
 
-## Required language and appearance controls
+This repository supplies copyable guidance, not a production dependency. Every product owns its local code, assets, preferences, tests and release. No runtime fetch, mandatory checkout or build pin to this notebook is required. Do not merge product account stores or change another product's engineering models.
 
-Every product landing provides working language and theme selection. Place both in reachable navigation or an accessible, closeable preferences panel without hiding the five brands or covering the content. The visitor can use them before entering a trial.
+The landing remains free to explore and does not spend the server-authorised Studio trial. Real accounts and any 240-second trial remain governed by [the account contract](../global-accounts-and-trials/README.md). Never add fake sign-in, a client-only access gate or invented activity. Use original synthetic examples in recordings and lessons; exclude customer projects, personal files, credentials, private accounts and administration screens.
 
-Language selection changes the supported interface copy, identifies the selected language and persists through navigation and reload when browser storage is available. Offer only genuinely supported languages. Document any original-language engineering references or specialist terminology; do not translate user-authored project data. Theme selection changes actual interface colours, preserves legible text/focus/active states and persists into the same product's Studio. Respect existing system-theme behaviour where supported.
+## One product at a time
 
-Test the controls using actual mouse, touch and keyboard interactions on phone, short landscape and laptop layouts. Reopen a previously accepted landing if either control is missing, decorative, clipped or covered. Each product owns its preference code and assets; it never fetches a shared notebook script at runtime.
+For each product: audit its actual landing and Studio; retain its approved brand and capabilities; implement the cinematic candidate; exercise its real interactions; provide an actual interactive website preview for owner review before merging that new design; then run the product's required checks and publish through its existing pipeline. Verify the exact deployed revision and public page before reporting it live. A PNG or green build is not a website preview or publication proof.
 
-## Four required interface languages
+Review all five [brand directions](cinematic-brand-directions.md), then complete one product's brand, genuine media/card, cinematic landing, navigation and native Studio checks before moving to the next. The [rollout inventory](../docs/product-landing-rollout.json) records implementation state for engineers only. A notebook update does not redesign any product by itself. Keep old Global entrance/home routes and independently approved product routes intact.
 
-Every product landing and native Studio must provide English (en), German (de), Yorùbá (yo) and Nigerian Pidgin (pcm). Do not remove Yoruba or Nigerian Pidgin when adding a new landing or a shared header. Keep the existing theme, account and search requirements.
-
-Each selection must change real common interface labels, learning instructions and navigation, remain legible on mobile and laptop, and persist across landing/Studio navigation and reload. Test all four choices; a selector that only changes its own label or the HTML language attribute is incomplete. Keep user-authored project text, engineering identifiers and quoted source editions unchanged. Disclose untranslated specialist material honestly.
-
-Reopen a previous release when any of these four languages is absent or nonfunctional. Documentation updates alone do not install translations in independent products.
+Acceptance includes phone and laptop, short landscape, wide screens, zoom, all four languages/themes, real touch/keyboard actions, pause/play, scene switching, dialogs, footer hit testing, native Studio entry/return, retained drafts/preferences, warm old-cache navigation and console/network errors. Verify actual visible bounds and pointer targets after fonts and animations settle, not just document scroll dimensions. Preserve the existing single publisher and do not purchase a new service to satisfy the visual direction.

@@ -4,7 +4,7 @@ from urllib.parse import urlsplit,unquote,quote
 import re,html,json,sys,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 SECTIONS=['hb-design-system','hb-canvas-and-symbols','hb-AI-policy','hb-elektroniker','hb-trading','hb-artificial-intelligence','hb-evangelism','hb-politics','global-navigation','global-studio-interface','global-accounts-and-trials','global-media-and-content','global-landing-pages','design-studio']
-REPO='https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ.github.io'
+REPO='https://github.com/HephzibahBehulahHQ/HephzibahBehulahHQ-Brand-Rules'
 def route(path):
  p=Path(path);parts=p.with_suffix('').parts
  if parts[-1].lower()=='readme':parts=parts[:-1]
