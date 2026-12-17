@@ -235,5 +235,7 @@
       "state": "coordinate-with-game-owner",
       "redesignPublished": false
     }
-  ]
+  ],
+  "isolationInventory": "docs/product-landing-isolation.json",
+  "isolationInventoryScope": "Read-only selected source inventory of remaining 22 live products; not deletion-independence sign-off."
 }
