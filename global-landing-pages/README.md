@@ -77,3 +77,9 @@ Keep all required lesson code, instructions, examples, canvas/engine assets, med
 Review educational revisions in the actual interactive preview. Approval of the cinematic appearance does not approve unseen lesson changes or unverified account/backend functions. Audit other products selectively and complete their real native integration one at a time.
 
 The [mandatory review/release gate](release-review-gate.md) applies across every product and brand. Copy its evidence validator locally and enforce it in each product's own publisher; pending native, educational, review, privacy or backend evidence blocks release. Subjective and service checks remain explicit human/real-workflow gates, not invented automated passes.
+
+## Owner-delegated release approval
+
+The owner has explicitly authorised the lead representative to review agent work, approve on the owner’s behalf, merge, deploy and verify it live once the owner’s rules are met. Do not repeatedly request the same owner approval. Keep the actual interactive preview and representative review before release, record the reviewer and delegated authority honestly, and release the exact reviewed candidate after required checks. This is approval delegation, not permission to invent test results, remove features, change approved films/defaults or claim unverified services. Product repositories, content, media and release evidence stay independent.
+
+Record outstanding account/backend, cross-user privacy, hardware or language-review limits accurately; appearance/media approval does not certify them. A reviewed frontend-only increment must not introduce unrelated service/authentication changes or silently weaken the normal release validator. Preserve the existing source-bound scope of any explicitly authorised release record.
