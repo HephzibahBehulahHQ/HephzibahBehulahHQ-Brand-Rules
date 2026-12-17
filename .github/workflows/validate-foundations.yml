@@ -18,6 +18,7 @@ jobs:
       - run: python3 scripts/validate_foundations.py
       - run: python3 -m unittest discover -s tests
       - run: node tests/test_design_studio.cjs
+      - run: node --test tests/product-release-gate.test.mjs
       - run: python3 scripts/build_site.py --check
   publish:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
