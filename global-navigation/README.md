@@ -4,13 +4,13 @@ Every product landing page and Studio uses the same corporate identity and desti
 
 ## Header
 
-Place the official HB identity and name beside the five clickable brands, in this order: ⚡ Elektroniker | 📈 Trading | 🤖 AI | ✝️ Evangelist | 🏛️ Politics. Each links to the matching brand on the principal product website. Prefer a single row; collapse labels to accessible icons when space is constrained. Supply visible keyboard focus, a name/tooltip and an adequate touch target. Do not add a duplicate corporate top bar.
+Place the official HB identity and name beside the five clickable brands, in this order: ⚡ Elektroniker | 📈 Trading | 🤖 AI | ✝️ Evangelist | 🏛️ Politics. For product landings and Studios, each opens a locally owned brand-information view. The owner's latest deletion-independence rule supersedes older cross-repository/company-site navigation: do not redirect to Global or another product to supply this information. Prefer a single row; collapse labels to accessible icons when space is constrained. Supply visible keyboard focus, a name/tooltip and an adequate touch target. Do not add a duplicate corporate top bar.
 
-Place the real Open Studio arrow at the right on product landings, using the existing native Studio route. Account/avatar/sign-in belongs in the Studio's existing account slot. Theme/language controls must remain reachable without overlap; offer only implemented choices.
+Place a real compact Open Studio icon at the right on product landings, using the existing native Studio route, a translated accessible name and a tooltip. The primary floating product identity may also lead to that same native entry. Account/avatar/sign-in belongs in the Studio's existing account slot. Theme/language controls must remain reachable without overlap; offer only implemented choices.
 
 ## Footer
 
-Use the official company identity, five brands and contact/social destinations from navigation.config.json. Do not repeat private email/location blocks from Admin. Preserve access to every footer link; move or dock floating BOT controls when they cover a real target. Verify expanded menus at the bottom of short screens, not just their closed state.
+Use the official company identity and ordinary contact/social references in one clean horizontal footer rail. The existing navigation.config.json records historical corporate destinations for this standards site; products implement About, Contact information and company/product-home views locally, rather than copying Global-site redirects. Preserve required licence/source attribution. The five brand links remain reachable in the shared header; do not duplicate large brand banners to fill the footer. Do not repeat private email/location blocks from Admin. Preserve access to every footer link; move or dock floating BOT controls when they cover a real target. Verify expanded menus at the bottom of short screens, not just their closed state.
 
 ## Behaviour
 
@@ -21,3 +21,7 @@ Clean page routes use a path or a meaningful hash. Keep product files/download e
 ## Acceptance
 
 Check 320, 390, 1280, 1920 and 2048px widths, short 568px screens, landscape, Chrome and WebKit, keyboard/touch, theme/language states and active dropdowns. Use responsive layouts, never a horizontal document scrollbar. Validate warm old-cache navigation into the new header/style/module graph.
+
+## Cinematic presentation
+
+The [17 December cinematic landing contract](../global-landing-pages/README.md) governs the clean resting screen. Preserve all destinations when labels become icons. Reserve actual footer space and verify every end target after scene changes, preferences, language changes and resize. Product Studios retain their approved native controls.

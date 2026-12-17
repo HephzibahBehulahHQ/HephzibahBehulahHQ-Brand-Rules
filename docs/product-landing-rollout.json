@@ -1,0 +1,239 @@
+{
+  "asOf": "2026-12-17",
+  "scope": "Dated engineering rollout inventory, not runtime product configuration or a completion claim",
+  "standard": "global-landing-pages/README.md",
+  "sourceCatalogBlob": "53ab8603c1dd059478daaf29c855139dc8697eb1",
+  "liveProducts": 23,
+  "redesignsPublished": 0,
+  "previewCandidate": "AdigunSPs",
+  "brandCounts": {
+    "Elektroniker": 13,
+    "Trading": 5,
+    "AI": 3,
+    "Evangelist": 2,
+    "Politics": 0
+  },
+  "excludedProducts": [
+    "AdigunControl",
+    "hallo",
+    "HephzibahBehulahUniversity"
+  ],
+  "standardsRepositoryIsNotAProduct": true,
+  "separateLaunchPending": [
+    {
+      "repository": "AdigunFIFA2027",
+      "brand": null,
+      "redesignPublished": false,
+      "state": "awaiting verified public launch and owner-approved brand"
+    }
+  ],
+  "products": [
+    {
+      "order": 1,
+      "product": "AdigunSPs",
+      "repository": "AdigunSPs",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adigunsps.hephzibahbehulah.com/",
+      "state": "candidate-in-progress",
+      "redesignPublished": false
+    },
+    {
+      "order": 2,
+      "product": "adigunEplanAI",
+      "repository": "adigunEplanAI",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adiguneplanai.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 3,
+      "product": "AdigunSimulator",
+      "repository": "AdigunSimulator",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adigunsimulator.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 4,
+      "product": "AdigunLightDesign",
+      "repository": "AdigunLightDesign",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adigunlightdesign.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 5,
+      "product": "AdigunCabinLighting",
+      "repository": "AdigunCabinLighting",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adiguncabinlighting.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 6,
+      "product": "AdigunElectroCAD",
+      "repository": "AdigunElectroCAD",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adigunelectrocad.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 7,
+      "product": "AdigunPowerLab",
+      "repository": "AdigunPowerLab",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adigunpowerlab.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 8,
+      "product": "AdigunAiAutoCad",
+      "repository": "AdigunAiAutoCad",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adigunaiautocad.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 9,
+      "product": "AdigunTokenCalculator",
+      "repository": "AdigunTokenCalculator",
+      "brand": "AI",
+      "liveUrl": "https://adiguntokencalculator.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 10,
+      "product": "AdigunOscilloscope",
+      "repository": "AdigunOscilloscope",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adigunoscilloscope.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 11,
+      "product": "Adigun FreeDocEditor",
+      "repository": "adigunFreeDocEditor",
+      "brand": "Trading",
+      "liveUrl": "https://adigunfreedoceditor.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 12,
+      "product": "Adigun GamesBank",
+      "repository": "AdigunGamesBank",
+      "brand": "Trading",
+      "liveUrl": "https://adigungamesbank.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 13,
+      "product": "AdigunBible",
+      "repository": "AdigunBible",
+      "brand": "Evangelist",
+      "liveUrl": "https://adigunbible.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 14,
+      "product": "Adigun-AiBible",
+      "repository": "Adigun-AiBible",
+      "brand": "Evangelist",
+      "liveUrl": "https://adigun-aibible.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 15,
+      "product": "AdigunCyberSpace",
+      "repository": "AdigunCyberSpace",
+      "brand": "AI",
+      "liveUrl": "https://adiguncyberspace.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 16,
+      "product": "AdigunMachineLearning",
+      "repository": "AdigunMachineLearning",
+      "brand": "AI",
+      "liveUrl": "https://adigunmachinelearning.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 17,
+      "product": "AdigunDrawSheet",
+      "repository": "AdigunDrawSheet",
+      "brand": "Trading",
+      "liveUrl": "https://adigundrawsheet.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 18,
+      "product": "AdigunPanelMaster",
+      "repository": "AdigunPanelMaster",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adigunpanelmaster.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 19,
+      "product": "AdigunMultiEditor",
+      "repository": "AdigunMultiEditor",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adigunmultieditor.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 20,
+      "product": "AdigunIoT",
+      "repository": "AdigunIoT",
+      "brand": "Trading",
+      "liveUrl": "https://adiguniot.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 21,
+      "product": "AdigunSpice",
+      "repository": "AdigunSpice",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adigunspice.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 22,
+      "product": "AdigunElectPlan",
+      "repository": "AdigunElectPlan",
+      "brand": "Elektroniker",
+      "liveUrl": "https://adigunelectplan.hephzibahbehulah.com/",
+      "state": "not-started",
+      "redesignPublished": false
+    },
+    {
+      "order": 23,
+      "product": "AdigunGTA2027",
+      "repository": "AdigunGTA2027",
+      "brand": "Trading",
+      "liveUrl": "https://adigungta2027.hephzibahbehulah.com/",
+      "state": "coordinate-with-game-owner",
+      "redesignPublished": false
+    }
+  ]
+}
