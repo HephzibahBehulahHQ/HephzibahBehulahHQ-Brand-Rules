@@ -14,13 +14,15 @@ The exact company pillars remain **⚡ Elektroniker | 📈 Trading | 🤖 AI | �
 
 Use a subtle scrim only where legibility needs it. The scene must remain visible and sharp, not hidden under an opaque website-sized card. Header, content and footer occupy separate layout rows; a background layer never captures pointer input intended for content.
 
-## Resting-scene acceptance — clarified owner rule
+## Approved AdigunSPs resting layout — latest owner reference
 
-The first screen shows only the official identity/product name, one unmistakable native entry action and one sparse edge menu for secondary actions. Remove resting taglines, lesson paragraphs, cards, dense control clusters and duplicate brand/footer strips. Keep lessons, search, complete films, preferences and company navigation functional on demand; keep one deliberate brand navigation location. Optional corporate links may open a separate tab and must never become a required build/runtime dependency.
+Use the approved AdigunSPs structure for product entrances: full-screen suitable cinematic video; compact top official identity and five functional brand links; central product name and clear entry arrow; bottom-centred compact icon dock for media/content controls; and a slim company icon footer. Clean does **not** mean hiding all actions in one corner menu. Keep descriptions, native lessons/canvas, search, resources, preferences and company detail on demand through these icons. Do not copy all explanatory content onto the resting scene.
 
-When using product-native footage as the background, capture only its actual canvas/viewport pixels. Do not film the entire editor GUI, menus, acquisition controls, property panels or metric/readout paragraphs behind the entrance. Exclude recorded pointers/cursors by clean capture or a truthful native crop; never invent replacement model output. Intrinsic native component/pin labels are acceptable. Keep the complete genuine product film available on demand, with provenance and honest crop/resolution limits.
+Suitable licensed atmospheric footage is expressly permitted; native-only footage is not mandatory. Preserve provenance, licences, attribution and honest scene/resolution claims, and avoid dense full-editor GUI footage as a default backdrop. Keep genuine native learning/editor/engine and original guards available on demand, never a generic imitation or fake session. Recorded pointer/editor chrome is unnecessary background clutter; use a clean scene or truthful clean capture.
 
-Verify the actual resting scene at desktop and phone sizes, including the bare preview URL and explicit Studio routes. An opt-in query must not be required for an owner-private review link to show the intended design. Screenshot/layout approval is separate from owner interactive/content approval and live account/privacy evidence; no gate IDs or pending statuses are waived by this clarification.
+Vendor the necessary template code, media, fonts and licences independently into each product. The AdigunSPs repository is a development reference, never a required runtime/build/Studio dependency. Corporate links may open safe new tabs and do not provide runtime code or data.
+
+Check desktop/phone structure against the approved SPs reference before updating the real owner-private preview. Its bare URL must show the intended design, with explicit Studio routes preserved. This supersedes the earlier single-edge-menu/native-only interpretation; it changes no release gate IDs or pending account/content/privacy evidence. Product production still requires its applicable approval/gates.
 
 ## Motion and play
 
