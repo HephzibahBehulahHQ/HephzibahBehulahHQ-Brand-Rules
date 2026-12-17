@@ -8,7 +8,7 @@ The owner explicitly requires each product to remain buildable and functional if
 - Copy or vendor the appropriately licensed implementation, identity files, fonts, content and media the product needs. Include provenance and licences locally. Do not fetch a mutable template, rule, catalogue, film, logo or font from another owned repository/site at build or runtime.
 - Keep build scripts, lockfiles, deployment configuration and required product-specific server source local. Do not use another owned checkout, submodule, cross-repository symlink, required shared package or mandatory reference-repository pin. Standard third-party dependencies may be pinned normally; they do not justify a dependency on another company product.
 - Each product owns its own accounts, backend contract, storage and secrets. Do not merge identity stores or use another product's credentials. A local landing must not invent sign-in or a browser-only replacement for a real backend.
-- Do not direct a visitor to another product to obtain the promised local capability. External reference/contact destinations are distinct from required functionality; document and resolve the owner's navigation policy before changing approved corporate destinations.
+- Do not direct a visitor to another product to obtain the promised local capability. Keep the five brand icons and company information functional in local information views. Do not send visitors to the Global site or another owned product/repository to supply those views. Required legal/licence attribution and ordinary contact/social references remain informational; preserve licence obligations.
 
 ## Verification
 

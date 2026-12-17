@@ -39,3 +39,5 @@ Implement independently in one product at a time. Show an actual interactive web
 ## Standalone deletion independence — explicit owner addition, 17 December 2026
 
 Every product must keep its own complete landing, native Studio, code, content, media/assets/fonts, build configuration and lockfiles. Deleting any other owned repository must not affect its build or core runtime. No cross-repository symlinks/submodules, required shared packages, remote template/rule/asset fetching or product-to-product redirects to supply a missing capability. Brand Rules is a development reference only: copy/vendor a locally owned, appropriately licensed implementation. Read global-landing-pages/product-independence.md and verify isolation without deleting any repository or user data. Product account stores and credentials remain independent.
+
+Product brand icons and company information must open local views, not Global or another owned product. This latest direction overrides older mandatory cross-repository corporate navigation. Ordinary contact/social references and required licence attribution remain informational; do not remove licence obligations.
