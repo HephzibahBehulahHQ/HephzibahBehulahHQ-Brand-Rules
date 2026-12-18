@@ -2,6 +2,8 @@
 
 The owner's 17 December 2026 direction makes the first product screen a clean, full-viewport cinematic entrance: high-quality moving imagery behind floating identity, compact controls and a clear native Studio entry. This supersedes older guidance that put an explanatory hero, learning controls and large cards on the default first screen. It does not remove those useful features: move them into deliberate, accessible views.
 
+All game products belong under **📈 Trading**, including AdigunGTA2027, AdigunFIFA2027 and AdigunGamesBank. Use the actual game subject for cinematic media and apply the classification consistently across catalogues.
+
 The exact company pillars remain **⚡ Elektroniker | 📈 Trading | 🤖 AI | ✝️ Evangelist | 🏛️ Politics**. Elektroniker is the brand name; do not replace it with Engineering. Keep approved logos, official destinations, accents and each product's independent application, account, engineering model and deployment.
 
 ## Clean first screen

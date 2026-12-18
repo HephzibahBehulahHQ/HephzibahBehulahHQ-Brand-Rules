@@ -61,3 +61,7 @@ Preserve every existing approved film, cinema, selectable scene and default. Add
 Before choosing media, verify the current Products catalogue division and the product’s specific native purpose. Never infer brand from an AI suffix. EplanAI is Elektroniker electrical planning/CAD; its newly proposed generic robot/carving scenes were rejected. Follow the catalogue-first check in `global-landing-pages/cinematic-brand-directions.md`; preserve approved existing films/defaults.
 
 The owner delegates approval to the lead representative: after actual preview review and required checks, approve agent work, merge, deploy and verify live without another owner confirmation. Record delegated review accurately; never relabel pending service/privacy/hardware/native-language checks as passed. CabinLighting means aircraft-interior lighting; PowerLab means electrical power generation/transmission/distribution and renewables. Verify these specific purposes before media review.
+
+## Game classification — explicit owner addition
+
+All game products belong under 📈 Trading, including AdigunGTA2027, AdigunFIFA2027 and AdigunGamesBank. Apply this classification consistently in product, brand and film catalogues. Media must represent the specific game and its actual current implementation; a financial backdrop is not required merely because games belong to Trading. This repository remains development guidance, never a product runtime dependency.
