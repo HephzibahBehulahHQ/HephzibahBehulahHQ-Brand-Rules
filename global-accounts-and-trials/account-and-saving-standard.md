@@ -1,6 +1,6 @@
 # HB account, saving and shared-computer isolation standard
 
-**Version 1 — explicit owner direction, 20 December 2026. Mandatory for all 24 product repositories.**
+**Version 2 — explicit owner direction, 20 December 2026. Mandatory for all 24 product repositories.**
 
 Every product must offer the same account behaviour and clear saving choices. A person who signs in after another person signs out must never see that previous person's projects through the application, even on the same computer, browser profile or tab. A screenshot, hidden menu or one successful login does not establish this guarantee.
 
@@ -24,9 +24,10 @@ An unnamed draft may exist while the user works. Its first manual Save must ask 
 
 | Common action | Required meaning |
 | --- | --- |
-| Save on this device | Browser/device storage owned by the current verified account, or an explicitly identified guest continuity. This is not a downloaded computer file. |
+| Save in this browser | Store the project in this browser profile for the current owner. Explain that clearing site data can remove it. For page-only guests, warn before saving that reloading or closing the page prevents reopening. |
+| Save on this device… | Open the system Save As dialog so the user can choose the folder and filename for a native file. Show this action only when a file picker is supported. |
 | Save to my cloud | Actual private product storage authorised for this account and project. A sign-in requirement or unavailable backend must be explained truthfully. |
-| Download a file | A real file in the product's supported native/export format, with the chosen filename and correct extension. |
+| Download a file | Use this label instead of the device picker action on unsupported browsers. Explain before saving that browser settings control whether a folder prompt appears. |
 | Open a file | An explicit user-selected file, validated by the real native importer. |
 | Rename | Updates actual project metadata and associated owner-scoped lists; it does not create an unrelated project identity. |
 | Save as a separate copy | Creates an independent native project identity only when explicitly selected. |
@@ -35,9 +36,11 @@ Use consistent labels and semantics across products. Keep native formats and eng
 
 The visible project title, native metadata, Recent entry, cloud entry and exported filename must remain consistent after save, rename, reload and reopen. A name must not change only the downloaded filename while leaving the actual project “Untitled”.
 
-Write only to the destination the user selected. A file download must not secretly perform a second explicit device/cloud save. Legitimate automatic progress/recovery saving is separate, accurately labelled and owner-isolated; it is not a substitute for the requested manual save.
+Write only to the destination the user selected. A file save must not silently write a browser or cloud copy. Legitimate automatic progress/recovery saving is separate, accurately labelled and owner-isolated; it is not a substitute for the requested manual save.
 
 Show Saving, Saved, Offline, Failed or Unsaved according to the actual operation. Announce success only after durable acknowledgement. An ordinary browser download request does not prove a file was written to a particular operating-system folder. Use a genuine supported file picker when available; otherwise offer a real download with truthful browser-controlled destination wording.
+
+For browser apps, invoke showSaveFilePicker directly from the user’s confirmation gesture, before asynchronous serialization. Suggest the chosen Unicode name and native extension. Cancel must leave the project unchanged and must never trigger a download or a second destination. Report a successful file write only after the writable stream closes. Do not retain or reopen file handles across account changes.
 
 Cloud list/read/create/update/delete and file/avatar operations must enforce stable authenticated user ID, product scope and project/object ownership server-side. Never trust a client-supplied owner or email, or rely on filtering the visible list. Preserve revision/conflict handling; never silently overwrite another project.
 
@@ -75,6 +78,7 @@ Use two controlled accounts A and B. Separate fixture, real database and real pr
 | --- | --- |
 | A names and saves a native project to each supported destination | Real metadata, correct format/destination, truthful success; no unselected extra save. |
 | Rename, reload and reopen | Chosen title and native content survive; no accidental identity/copy or unrelated overwrite. |
+| Computer file chooser | Choose a folder, save, reopen the native file, and check its contents. Cancel a second save and confirm no alternate write. In an unsupported browser verify the download explanation. |
 | Cancel, offline, storage quota and backend failure | Work remains recoverable; no false Saved; destination is not silently changed. |
 | Same ordinary browser: A saves → logs out → B signs in | B sees no A canvas, tabs, projects, Recent entries, previews, profile, history or private results. |
 | B tries A's direct project/object ID | Server denies list/read/update/delete/upload access, not merely UI filtering. |
