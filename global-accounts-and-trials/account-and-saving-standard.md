@@ -54,7 +54,9 @@ On logout, account change, revocation or loss of verified authority:
 4. Remove access to that account's in-memory keys and cached private responses. Never render an old user's work while a new identity is still loading.
 5. Preserve the previous user's saved work and recoverable draft only in that user's scope. Restore it only after that same user is verified again and chooses to reopen it.
 
-Every device project, Recent record, recovery draft, bookmark/note, native tool state and private cache must have an explicit owner/continuity. Partition by stable user ID and product, never by mutable email or an unverified local “signed in” flag. A logout must not turn a member's private workspace into a guest workspace.
+A deliberately saved computer file follows operating system permissions. Anyone who can read the file may explicitly choose Open or Import, including a different signed-in user. Opening it does not grant access to the original owner’s browser workspace, cloud records, credentials or save history. Never auto-open or list another account’s files or retain its file handles.
+
+Every browser project, Recent record, recovery draft, bookmark/note, native tool state and private cache must have an explicit owner/continuity. Partition by stable user ID and product, never by mutable email or an unverified local “signed in” flag. A logout must not turn a member's private workspace into a guest workspace.
 
 Capture the initiating owner and identity generation for asynchronous operations. The sequence A → B → A must still reject an old A response that could overwrite A's newer state. A stale completion must never save into B or announce A's save in B's interface.
 
@@ -78,6 +80,7 @@ Use two controlled accounts A and B. Separate fixture, real database and real pr
 | --- | --- |
 | A names and saves a native project to each supported destination | Real metadata, correct format/destination, truthful success; no unselected extra save. |
 | Rename, reload and reopen | Chosen title and native content survive; no accidental identity/copy or unrelated overwrite. |
+| A saves a native file and signs out | B starts with a clean workspace and no reference to A’s file. B can explicitly select and import the file if the operating system permits access. B still cannot access A’s cloud project. |
 | Computer file chooser | Choose a folder, save, reopen the native file, and check its contents. Cancel a second save and confirm no alternate write. In an unsupported browser verify the download explanation. |
 | Cancel, offline, storage quota and backend failure | Work remains recoverable; no false Saved; destination is not silently changed. |
 | Same ordinary browser: A saves → logs out → B signs in | B sees no A canvas, tabs, projects, Recent entries, previews, profile, history or private results. |

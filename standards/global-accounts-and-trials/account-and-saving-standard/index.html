@@ -34,7 +34,8 @@
 <li>Remove access to that account&#x27;s in-memory keys and cached private responses. Never render an old user&#x27;s work while a new identity is still loading.</li>
 <li>Preserve the previous user&#x27;s saved work and recoverable draft only in that user&#x27;s scope. Restore it only after that same user is verified again and chooses to reopen it.</li>
 </ol>
-<p>Every device project, Recent record, recovery draft, bookmark/note, native tool state and private cache must have an explicit owner/continuity. Partition by stable user ID and product, never by mutable email or an unverified local “signed in” flag. A logout must not turn a member&#x27;s private workspace into a guest workspace.</p>
+<p>A deliberately saved computer file follows operating system permissions. Anyone who can read the file may explicitly choose Open or Import, including a different signed-in user. Opening it does not grant access to the original owner’s browser workspace, cloud records, credentials or save history. Never auto-open or list another account’s files or retain its file handles.</p>
+<p>Every browser project, Recent record, recovery draft, bookmark/note, native tool state and private cache must have an explicit owner/continuity. Partition by stable user ID and product, never by mutable email or an unverified local “signed in” flag. A logout must not turn a member&#x27;s private workspace into a guest workspace.</p>
 <p>Capture the initiating owner and identity generation for asynchronous operations. The sequence A → B → A must still reject an old A response that could overwrite A&#x27;s newer state. A stale completion must never save into B or announce A&#x27;s save in B&#x27;s interface.</p>
 <p>Other tabs, Back/Forward cache restoration, page show/hide, focus, visibility changes, reload, offline restoration and session expiry must not reveal stale private content. Conceal stale surfaces and revalidate identity. Cross-tab messages request verification; they do not grant authority. Do not reset the four-minute guest lease during these transitions.</p>
 <h3 id="4-guest-and-legacy-recovery-cannot-leak-previous-work">4. Guest and legacy recovery cannot leak previous work</h3>
@@ -47,6 +48,7 @@
 <div class="table-scroll"><table><thead><tr><th scope="col">Test</th><th scope="col">Required result</th></tr></thead><tbody>
 <tr><td>A names and saves a native project to each supported destination</td><td>Real metadata, correct format/destination, truthful success; no unselected extra save.</td></tr>
 <tr><td>Rename, reload and reopen</td><td>Chosen title and native content survive; no accidental identity/copy or unrelated overwrite.</td></tr>
+<tr><td>A saves a native file and signs out</td><td>B starts with a clean workspace and no reference to A’s file. B can explicitly select and import the file if the operating system permits access. B still cannot access A’s cloud project.</td></tr>
 <tr><td>Computer file chooser</td><td>Choose a folder, save, reopen the native file, and check its contents. Cancel a second save and confirm no alternate write. In an unsupported browser verify the download explanation.</td></tr>
 <tr><td>Cancel, offline, storage quota and backend failure</td><td>Work remains recoverable; no false Saved; destination is not silently changed.</td></tr>
 <tr><td>Same ordinary browser: A saves → logs out → B signs in</td><td>B sees no A canvas, tabs, projects, Recent entries, previews, profile, history or private results.</td></tr>
