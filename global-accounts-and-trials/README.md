@@ -23,3 +23,11 @@ Registered users, evidenced active sessions, paused future sign-ins and revoked 
 Verify real server 240,000 ms issuance and real elapsed expiry; replay/reload/tab/direct-entry no-reset; actual workspace/pending-task lock; verified resume/draft preservation; sign-out and stale-response failures. Separately label fixture tests and actual provider/hosted tests. A source candidate or passing fixture is not a deployed account service. Do not send real-user OTPs during automated acceptance or enable a prepared gate before its backend works.
 
 A created or unverified account alone is not authority: only a real product-server verified access grant unlocks the Studio.
+
+## Latest mandatory account, saving and same-computer standard — 20 December 2026
+
+Follow the [HB account, saving and shared-computer isolation standard](account-and-saving-standard.md) in every product. The owner explicitly requires one consistent functional account experience across all 24 products, meaningful project naming/renaming, explicit browser-device/cloud/file destinations and no previous-user projects visible after logout—even on the same computer/browser.
+
+Clear prior-owner surfaces and fence stale work; preserve saved projects only for their verified owner. A generic guest/legacy import confirmation is not proof of ownership and must not expose another user's draft. Run the same-browser A → logout → B, direct-ID, delayed-response, cross-tab and recovery tests in the standard before certification. Public lessons remain free and the original server-authoritative four-minute trial remains unchanged.
+
+This notebook records the rule only. Products implement it independently and report their own actual verification; no shared account runtime or automatic consumer adoption is created here.
